@@ -1,0 +1,72 @@
+name: Emre Career Autopilot
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: emre-career-autopilot
+  cancel-in-progress: true
+
+jobs:
+  run-career:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 pytest
+
+      - name: Compile check
+        run: |
+          python -m compileall emre_career_engine.py emre_career_enhancer.py
+
+      - name: Run tests
+        run: |
+          pytest -q
+
+      - name: Run career engine
+        run: |
+          python emre_career_engine.py
+
+      - name: Run enhancer
+        run: |
+          python emre_career_enhancer.py
+
+      - name: Upload outputs as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: emre-career-outputs
+          path: |
+            product_outputs/**
+            emre_profile.json
+            emre_queries.json
+            emre_blacklist.txt
+            README.md
+            EMRE_CAREER_SETUP.md
+            pytest.ini
+            emre_career_engine.py
+            emre_career_enhancer.py
+            tests/test_emre_career.py
+
+      - name: Commit refreshed outputs
+        run: |
+          git config user.name "Emre Career Bot"
+          git config user.email "bot@emre-career-autopilot.local"
+          git add emre_profile.json emre_queries.json emre_blacklist.txt README.md EMRE_CAREER_SETUP.md pytest.ini emre_career_engine.py emre_career_enhancer.py tests/test_emre_career.py product_outputs/emre_job_feed.json product_outputs/emre_job_queue.csv product_outputs/emre_application_packets.json product_outputs/emre_application_plan.csv product_outputs/emre_daily_report.json product_outputs/emre_daily_report.md product_outputs/emre_metrics.json product_outputs/emre_memory.json product_outputs/emre_seen_jobs.json product_outputs/emre_whatsapp_note.md product_outputs/emre_application_answers.json product_outputs/emre_application_answers.md product_outputs/emre_ats_bundle.json product_outputs/emre_ats_profile.md product_outputs/emre_cover_letters.md product_outputs/emre_question_bank.json product_outputs/emre_question_bank.md product_outputs/emre_humanized_templates.md product_outputs/emre_enhancer_summary.json
+          git diff --staged --quiet || git commit -m "chore: refresh emre career autopilot"
+          git push origin HEAD:main
