@@ -1,0 +1,58 @@
+{
+  "candidate_name": "Emre Coşa",
+  "location": "Pendik / İstanbul",
+  "city": "İstanbul",
+  "district": "Pendik",
+  "remote_ok": true,
+  "hybrid_ok": true,
+  "onsite_ok": true,
+  "target_companies": ["kurumsal firmalar", "üretim firmaları", "lojistik", "operasyon merkezleri"],
+  "preferred_roles": [
+    "Kurumsal Operasyon Uzmanı",
+    "Operasyon Asistanı",
+    "Ofis Destek Uzmanı",
+    "Teknik Destek Uzmanı",
+    "Lojistik / Planlama Asistanı",
+    "Kalite Kontrol Destek",
+    "Müşteri Destek Uzmanı",
+    "Satınalma / Tedarik Destek"
+  ],
+  "preferred_work_styles": [
+    "hafta sonu tatili olan",
+    "maaşı düzenli ödenen",
+    "işe alım süreci güvenilir",
+    "kurumsal kültürü güçlü",
+    "temiz ve masa başı işlere açık",
+    "uzaktan veya hibrit seçenekli",
+    "Pendik ve çevresine ulaşımı kolay"
+  ],
+  "contact_email": "cosaemre@gmail.com",
+  "contact_phone": "0530 073 3558",
+  "contact_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
+  "whatsapp_preferred": true,
+  "language": "Turkish native; English A2",
+  "education": "İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)",
+  "license": "B sınıfı",
+  "salary_preferences": {
+    "TRY": {"floor": 32000, "target": 45000, "ceiling": 65000}
+  },
+  "strengths": [
+    "güvenli sürüş ve zaman yönetimi",
+    "kurumsal temsil ve gizlilik disiplini",
+    "ekip koordinasyonu",
+    "saha disiplini ve teknik destek",
+    "montaj ve üretim süreçlerinde dikkat",
+    "Excel, Word, PowerPoint ve Outlook kullanımı"
+  ],
+  "experience_summary": [
+    "Milli Savunma Bakanlığı - Koruma / Makam Şoförü",
+    "KARACA - Montaj Personeli",
+    "Dürümle - Mutfak Personeli",
+    "KFC - Mutfak Personeli",
+    "Norse Shipyard - Teknik Personel",
+    "Seltas Shipyard - Tersane İşçisi",
+    "Sak Denizcilik - Teknik Personel"
+  ],
+  "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
+  "summary": "Kurumsal operasyonlar, makam şoförlüğü, montaj ve teknik saha deneyimi olan; Pendik/İstanbul merkezli, Türkçe ana dil, A2 İngilizce seviyesinde, düzenli ve güvenilir kurumsal işlere uygun aday."
+}
