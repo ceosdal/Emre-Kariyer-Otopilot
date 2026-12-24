@@ -1,2 +1,2 @@
-generated_at,candidate,report_sent,report_recipient,smtp_ready,send_report_enabled
-2026-12-24T20:47:03.261724+00:00,Emre Coşa,False,cosaemre@gmail.com,False,True
+generated_at,candidate,report_sent,report_recipient,smtp_ready,send_report_enabled,apply_threshold
+2026-12-24T20:55:59.536603+00:00,Emre Coşa,False,cosaemre@gmail.com,False,True,60
