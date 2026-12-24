@@ -27,7 +27,10 @@ DEFAULT_PROFILE: dict[str, Any] = {
     "candidate_name": "Emre Coşa",
     "contact_email": "cosaemre@gmail.com",
     "contact_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
-    "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
+    "whatsapp_message_template": (
+        "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden "
+        "iletişime geçmenizi rica ederim."
+    ),
 }
 
 
@@ -132,7 +135,7 @@ def send_email(to_email: str, subject: str, body: str, attachments: list[tuple[s
         return False
 
 
-def build_application_email(packet: dict[str, Any], profile: dict[str, Any], resume: dict[str, Any] | None = None) -> tuple[str, str]:
+def build_application_email(packet: dict[str, Any], profile: dict[str, Any], resume: dict[str, Any] | None = None) -> tuple[str, str, list[tuple[str, str, str]]]:
     candidate = clean(profile.get("candidate_name") or "Emre Coşa")
     company = clean(packet.get("company") or "the company")
     title = clean(packet.get("title") or "the role")
@@ -155,7 +158,11 @@ def build_application_email(packet: dict[str, Any], profile: dict[str, Any], res
         f"Please note: {note} {whatsapp}\n\n"
         f"Best,\n{candidate}"
     )
-    return subject, body
+    attachments: list[tuple[str, str, str]] = []
+    if resume and resume.get("resume_md"):
+        attachment_name = f"{candidate.replace(' ', '_')}_{clean(company).replace(' ', '_')}_{clean(title).replace(' ', '_')}_CV.md"
+        attachments.append((attachment_name, str(resume.get("resume_md") or ""), "text/markdown"))
+    return subject, body, attachments
 
 
 def build_report_email(profile: dict[str, Any], report_md: str) -> tuple[str, str]:
@@ -173,6 +180,7 @@ def main() -> None:
     auto_apply = clean(os.getenv("EMRE_AUTO_APPLY", "1")) == "1"
     send_report = clean(os.getenv("EMRE_SEND_REPORT_EMAIL", "1")) == "1"
     dry_run = clean(os.getenv("EMRE_DRY_RUN", "0")) == "1"
+    apply_threshold = int(clean(os.getenv("EMRE_APPLY_THRESHOLD", "60")) or "60")
 
     application_rows: list[dict[str, Any]] = []
     application_statuses: list[dict[str, Any]] = []
@@ -183,12 +191,8 @@ def main() -> None:
         title = clean(packet.get("title") or "")
         company = clean(packet.get("company") or "")
         resume = resumes.get(clean(packet.get("job_id") or ""))
-        if auto_apply and not dry_run and contact_email and score >= 70:
-            subject, body = build_application_email(packet, profile, resume)
-            attachments: list[tuple[str, str, str]] = []
-            if resume and resume.get("resume_md"):
-                attachment_name = f"{candidate_safe(profile)}_{safe(company)}_{safe(title)}_CV.md"
-                attachments.append((attachment_name, str(resume.get("resume_md") or ""), "text/markdown"))
+        if auto_apply and not dry_run and contact_email and score >= apply_threshold:
+            subject, body, attachments = build_application_email(packet, profile, resume)
             sent = send_email(contact_email, subject, body, attachments)
             status = "sent" if sent else "failed"
         else:
@@ -207,6 +211,7 @@ def main() -> None:
                 "sent": sent,
                 "generated_at": now(),
                 "resume_attached": bool(resume),
+                "apply_threshold": apply_threshold,
             }
         )
         application_statuses.append(
@@ -218,6 +223,7 @@ def main() -> None:
                 "contact_email": contact_email,
                 "score": score,
                 "resume_attached": bool(resume),
+                "apply_threshold": apply_threshold,
             }
         )
 
@@ -228,6 +234,7 @@ def main() -> None:
         "report_recipient": profile.get("contact_email", ""),
         "smtp_ready": smtp_ready(),
         "send_report_enabled": send_report,
+        "apply_threshold": apply_threshold,
     }
     if send_report and report_md and smtp_ready():
         subject, body = build_report_email(profile, report_md)
@@ -240,18 +247,6 @@ def main() -> None:
     write_json(APP_LOG_JSON, {"generated_at": now(), "applications": application_statuses})
     write_csv(REPORT_LOG_CSV, [report_status])
     write_json(REPORT_LOG_JSON, {"generated_at": now(), "report": report_status, "report_meta": report_json})
-
-
-def safe(value: str) -> str:
-    return re.sub(r"[^A-Za-z0-9._-]+", "_", value).strip("_") or "file"
-
-
-def candidate_safe(profile: dict[str, Any]) -> str:
-    return safe(clean(profile.get("candidate_name") or "Emre_Cosa"))
-
-
-def safe(value: str) -> str:
-    return re.sub(r"[^A-Za-z0-9._-]+", "_", value).strip("_") or "file"
 
 
 if __name__ == "__main__":
