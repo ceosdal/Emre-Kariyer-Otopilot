@@ -48,6 +48,7 @@ jobs:
           EMRE_AUTO_APPLY: '1'
           EMRE_DRY_RUN: '0'
           EMRE_SEND_REPORT_EMAIL: '1'
+          EMRE_APPLY_THRESHOLD: '55'
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           EMAIL_USER: ${{ secrets.EMAIL_USER }}
@@ -69,6 +70,7 @@ jobs:
           EMRE_AUTO_APPLY: '1'
           EMRE_DRY_RUN: '0'
           EMRE_SEND_REPORT_EMAIL: '1'
+          EMRE_APPLY_THRESHOLD: '55'
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           EMAIL_USER: ${{ secrets.EMAIL_USER }}
