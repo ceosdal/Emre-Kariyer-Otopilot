@@ -156,7 +156,7 @@ def build_application_email(packet: dict[str, Any], profile: dict[str, Any], res
     attachments: list[tuple[str, str, str]] = []
     if resume and resume.get("resume_md"):
         attachment_name = f"{candidate.replace(' ', '_')}_{clean(company).replace(' ', '_')}_{clean(title).replace(' ', '_')}_CV.md"
-        attachments.append((attachment_name, clean(resume.get("resume_md") or ""), "text/markdown"))
+        attachments.append((attachment_name, str(resume.get("resume_md") or ""), "text/markdown"))
     if tailored_note:
         body += f"\nRole bucket: {tailored_note}\n"
     return subject, body, attachments
