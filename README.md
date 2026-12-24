@@ -4,7 +4,7 @@ Emre Coşa için Türkçe odaklı kariyer otomasyonu.
 
 Bu repo şunları üretir:
 - İstanbul/Pendik ve çevresi için uygun ilan keşfi
-- Uzaktan ve hibrit işler için tarama
+- Uzaktan, hibrit ve yakın çevre masa başı işler için tarama
 - Masa başı, temiz ve güvenilir firmalara öncelik verme
 - CV uyarlama, ATS özeti, kapak yazısı ve humanized cevap bankası
 - WhatsApp iletişim notu (telefon araması ve SMS güvenilir olmadığı için)
@@ -12,7 +12,7 @@ Bu repo şunları üretir:
 
 ## Önemli not
 
-Repo şu anda dışa e-posta gönderimi için secret istemez. Varsayılan çalışma biçimi, ilanları bulmak, puanlamak, başvuru paketlerini ve günlük raporu üretmektir. İleride SMTP secret eklenirse, rapor e-postası da otomatik gönderilebilir.
+Varsayılan çalışma biçimi, ilanları bulmak, puanlamak, başvuru paketlerini ve günlük raporu üretmektir. Rapor `product_outputs/` içine yazılır. İleride SMTP secret eklenirse, rapor e-postası da otomatik gönderilebilir; şu anki sürümde dışa e-posta gönderimi zorunlu değildir.
 
 ## Ana dosyalar
 
@@ -22,4 +22,27 @@ Repo şu anda dışa e-posta gönderimi için secret istemez. Varsayılan çalı
 - `emre_queries.json`
 - `emre_blacklist.txt`
 - `EMRE_CAREER_SETUP.md`
+- `pytest.ini`
 - `.github/workflows/emre_career_autopilot.yml`
+
+## Üretilen çıktılar
+
+- `product_outputs/emre_job_feed.json`
+- `product_outputs/emre_job_queue.csv`
+- `product_outputs/emre_application_packets.json`
+- `product_outputs/emre_application_plan.csv`
+- `product_outputs/emre_daily_report.json`
+- `product_outputs/emre_daily_report.md`
+- `product_outputs/emre_metrics.json`
+- `product_outputs/emre_memory.json`
+- `product_outputs/emre_seen_jobs.json`
+- `product_outputs/emre_whatsapp_note.md`
+- `product_outputs/emre_application_answers.json`
+- `product_outputs/emre_application_answers.md`
+- `product_outputs/emre_ats_bundle.json`
+- `product_outputs/emre_ats_profile.md`
+- `product_outputs/emre_cover_letters.md`
+- `product_outputs/emre_question_bank.json`
+- `product_outputs/emre_question_bank.md`
+- `product_outputs/emre_humanized_templates.md`
+- `product_outputs/emre_enhancer_summary.json`
