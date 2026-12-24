@@ -9,15 +9,17 @@ Bu repo şunları üretir:
 - CV uyarlama, ATS özeti, kapak yazısı ve humanized cevap bankası
 - WhatsApp iletişim notu (telefon araması ve SMS güvenilir olmadığı için)
 - Gün sonu raporu: hangi şirkete, hangi pozisyona, hangi puanla başvuruldu
+- Opsiyonel başvuru gönderimi ve günlük rapor e-postası (SMTP secret varsa)
 
 ## Önemli not
 
-Varsayılan çalışma biçimi, ilanları bulmak, puanlamak, başvuru paketlerini ve günlük raporu üretmektir. Rapor `product_outputs/` içine yazılır. İleride SMTP secret eklenirse, rapor e-postası da otomatik gönderilebilir; şu anki sürümde dışa e-posta gönderimi zorunlu değildir.
+Varsayılan çalışma biçimi, ilanları bulmak, puanlamak, başvuru paketlerini ve günlük raporu üretmektir. Rapor `product_outputs/` içine yazılır. SMTP secret eklenirse sistem başvuruları ve günlük raporu e-posta ile de gönderebilir.
 
 ## Ana dosyalar
 
 - `emre_career_engine.py`
 - `emre_career_enhancer.py`
+- `emre_delivery.py`
 - `emre_profile.json`
 - `emre_queries.json`
 - `emre_blacklist.txt`
@@ -46,3 +48,7 @@ Varsayılan çalışma biçimi, ilanları bulmak, puanlamak, başvuru paketlerin
 - `product_outputs/emre_question_bank.md`
 - `product_outputs/emre_humanized_templates.md`
 - `product_outputs/emre_enhancer_summary.json`
+- `product_outputs/emre_application_dispatch_log.csv`
+- `product_outputs/emre_application_dispatch_log.json`
+- `product_outputs/emre_report_dispatch_log.csv`
+- `product_outputs/emre_report_dispatch_log.json`
