@@ -1,0 +1,28 @@
+{
+  "job_queries": [
+    "site:linkedin.com/jobs Emre Coşa Pendik İstanbul operasyon uzmanı",
+    "site:linkedin.com/jobs İstanbul Anadolu operasyon asistanı kurumsal",
+    "site:linkedin.com/jobs Pendik ofis destek uzmanı",
+    "site:linkedin.com/jobs İstanbul müşteri destek Türkçe remote",
+    "site:linkedin.com/jobs Türkiye uzaktan müşteri temsilcisi Türkçe",
+    "site:linkedin.com/jobs İstanbul lojistik planlama asistanı",
+    "site:linkedin.com/jobs İstanbul teknik destek uzmanı kurumsal",
+    "site:linkedin.com/jobs İstanbul kalite kontrol destek üretim",
+    "site:linkedin.com/jobs Pendik veri girişi ofis",
+    "site:linkedin.com/jobs İstanbul operasyon koordinatörü"
+  ],
+  "rules": {
+    "query_limit": 12,
+    "max_results_per_query": 8,
+    "min_score": 70,
+    "max_apply_per_run": 8,
+    "followup_days": 5,
+    "prefer_remote": true,
+    "prefer_hybrid": true,
+    "prefer_pendik_radius": true,
+    "prefer_weekend_off": true,
+    "prefer_curated_companies": true,
+    "prefer_corporate_culture": true,
+    "require_whatsapp_or_email_contact": true
+  }
+}
