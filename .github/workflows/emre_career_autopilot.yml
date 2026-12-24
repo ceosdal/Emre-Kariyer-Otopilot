@@ -33,19 +33,41 @@ jobs:
 
       - name: Compile check
         run: |
-          python -m compileall emre_career_engine.py emre_career_enhancer.py
+          python -m compileall emre_career_engine.py emre_career_enhancer.py emre_delivery.py
 
       - name: Run tests
         run: |
           pytest -q
 
       - name: Run career engine
+        env:
+          EMRE_AUTO_APPLY: '1'
+          EMRE_DRY_RUN: '0'
+          EMRE_SEND_REPORT_EMAIL: '1'
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
+          REPORT_RECIPIENT: ${{ secrets.REPORT_RECIPIENT }}
         run: |
           python emre_career_engine.py
 
       - name: Run enhancer
         run: |
           python emre_career_enhancer.py
+
+      - name: Run delivery
+        env:
+          EMRE_AUTO_APPLY: '1'
+          EMRE_DRY_RUN: '0'
+          EMRE_SEND_REPORT_EMAIL: '1'
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
+          REPORT_RECIPIENT: ${{ secrets.REPORT_RECIPIENT }}
+        run: |
+          python emre_delivery.py
 
       - name: Upload outputs as artifact
         uses: actions/upload-artifact@v4
@@ -61,12 +83,14 @@ jobs:
             pytest.ini
             emre_career_engine.py
             emre_career_enhancer.py
+            emre_delivery.py
             tests/test_emre_career.py
+            tests/test_emre_delivery.py
 
       - name: Commit refreshed outputs
         run: |
           git config user.name "Emre Career Bot"
           git config user.email "bot@emre-career-autopilot.local"
-          git add emre_profile.json emre_queries.json emre_blacklist.txt README.md EMRE_CAREER_SETUP.md pytest.ini emre_career_engine.py emre_career_enhancer.py tests/test_emre_career.py product_outputs/emre_job_feed.json product_outputs/emre_job_queue.csv product_outputs/emre_application_packets.json product_outputs/emre_application_plan.csv product_outputs/emre_daily_report.json product_outputs/emre_daily_report.md product_outputs/emre_metrics.json product_outputs/emre_memory.json product_outputs/emre_seen_jobs.json product_outputs/emre_whatsapp_note.md product_outputs/emre_application_answers.json product_outputs/emre_application_answers.md product_outputs/emre_ats_bundle.json product_outputs/emre_ats_profile.md product_outputs/emre_cover_letters.md product_outputs/emre_question_bank.json product_outputs/emre_question_bank.md product_outputs/emre_humanized_templates.md product_outputs/emre_enhancer_summary.json
+          git add emre_profile.json emre_queries.json emre_blacklist.txt README.md EMRE_CAREER_SETUP.md pytest.ini emre_career_engine.py emre_career_enhancer.py emre_delivery.py tests/test_emre_career.py tests/test_emre_delivery.py product_outputs/emre_job_feed.json product_outputs/emre_job_queue.csv product_outputs/emre_application_packets.json product_outputs/emre_application_plan.csv product_outputs/emre_daily_report.json product_outputs/emre_daily_report.md product_outputs/emre_metrics.json product_outputs/emre_memory.json product_outputs/emre_seen_jobs.json product_outputs/emre_whatsapp_note.md product_outputs/emre_application_answers.json product_outputs/emre_application_answers.md product_outputs/emre_ats_bundle.json product_outputs/emre_ats_profile.md product_outputs/emre_cover_letters.md product_outputs/emre_question_bank.json product_outputs/emre_question_bank.md product_outputs/emre_humanized_templates.md product_outputs/emre_enhancer_summary.json product_outputs/emre_application_dispatch_log.csv product_outputs/emre_application_dispatch_log.json product_outputs/emre_report_dispatch_log.csv product_outputs/emre_report_dispatch_log.json
           git diff --staged --quiet || git commit -m "chore: refresh emre career autopilot"
           git push origin HEAD:main
