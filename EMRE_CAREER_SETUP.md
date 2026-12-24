@@ -9,6 +9,7 @@
 - It adds a clear contact note: phone line has a temporary issue, so recruiters should use WhatsApp or e-mail
 - It writes a daily report with company / role / score / channel details into `product_outputs/`
 - `emre_career_enhancer.py` turns packets into ATS bundles, cover letters, and humanized answers
+- `emre_resume_builder.py` produces a tailored resume for every queued application and stores the files in `product_outputs/emre_tailored_resumes.*`
 - `emre_delivery.py` can optionally send application e-mails and the daily report if SMTP credentials are provided
 - GitHub Actions runs tests, uploads artifacts, and commits refreshed outputs back to `main`
 
@@ -22,6 +23,7 @@
 python emre_discovery.py
 python emre_career_engine.py
 python emre_career_enhancer.py
+python emre_resume_builder.py
 python emre_delivery.py
 ```
 
@@ -31,7 +33,7 @@ No secret key is required for the default mode.
 
 ## Optional future e-mail dispatch
 
-The repo currently writes the daily report locally. If SMTP credentials are added later, `emre_delivery.py` can send both application e-mails and the report by e-mail.
+The repo currently writes the daily report locally. If SMTP credentials are added later, `emre_delivery.py` can send both application e-mails and the report by e-mail, and it can attach the tailored resume that `emre_resume_builder.py` generated for that job.
 
 ## Generated outputs
 
@@ -60,6 +62,9 @@ The repo currently writes the daily report locally. If SMTP credentials are adde
 - `product_outputs/emre_question_bank.md`
 - `product_outputs/emre_humanized_templates.md`
 - `product_outputs/emre_enhancer_summary.json`
+- `product_outputs/emre_tailored_resumes.json`
+- `product_outputs/emre_tailored_resumes.md`
+- `product_outputs/emre_tailored_resume_index.json`
 - `product_outputs/emre_application_dispatch_log.csv`
 - `product_outputs/emre_application_dispatch_log.json`
 - `product_outputs/emre_report_dispatch_log.csv`
