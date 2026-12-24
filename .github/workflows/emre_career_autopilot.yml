@@ -33,7 +33,7 @@ jobs:
 
       - name: Compile check
         run: |
-          python -m compileall emre_discovery.py emre_career_engine.py emre_career_enhancer.py emre_resume_builder.py emre_delivery.py
+          python -m compileall emre_discovery.py emre_career_engine.py emre_career_engine_core.py emre_career_enhancer.py emre_resume_builder.py emre_resume_core.py emre_delivery.py emre_delivery_core.py
 
       - name: Run tests
         run: |
@@ -91,9 +91,12 @@ jobs:
             pytest.ini
             emre_discovery.py
             emre_career_engine.py
+            emre_career_engine_core.py
             emre_career_enhancer.py
             emre_resume_builder.py
+            emre_resume_core.py
             emre_delivery.py
+            emre_delivery_core.py
             tests/test_emre_career.py
             tests/test_emre_delivery.py
             tests/test_emre_discovery.py
@@ -103,6 +106,6 @@ jobs:
         run: |
           git config user.name "Emre Career Bot"
           git config user.email "bot@emre-career-autopilot.local"
-          git add emre_profile.json emre_queries.json emre_blacklist.txt README.md EMRE_CAREER_SETUP.md pytest.ini emre_discovery.py emre_career_engine.py emre_career_enhancer.py emre_resume_builder.py emre_delivery.py tests/test_emre_career.py tests/test_emre_delivery.py tests/test_emre_discovery.py tests/test_emre_resume_builder.py product_outputs/emre_source_registry.json product_outputs/emre_discovery_log.json product_outputs/emre_discovery_log.md product_outputs/emre_job_feed.json product_outputs/emre_job_queue.csv product_outputs/emre_application_packets.json product_outputs/emre_application_plan.csv product_outputs/emre_daily_report.json product_outputs/emre_daily_report.md product_outputs/emre_metrics.json product_outputs/emre_memory.json product_outputs/emre_seen_jobs.json product_outputs/emre_whatsapp_note.md product_outputs/emre_application_answers.json product_outputs/emre_application_answers.md product_outputs/emre_ats_bundle.json product_outputs/emre_ats_profile.md product_outputs/emre_cover_letters.md product_outputs/emre_question_bank.json product_outputs/emre_question_bank.md product_outputs/emre_humanized_templates.md product_outputs/emre_enhancer_summary.json product_outputs/emre_tailored_resumes.json product_outputs/emre_tailored_resumes.md product_outputs/emre_tailored_resume_index.json product_outputs/emre_application_dispatch_log.csv product_outputs/emre_application_dispatch_log.json product_outputs/emre_report_dispatch_log.csv product_outputs/emre_report_dispatch_log.json
+          git add emre_profile.json emre_queries.json emre_blacklist.txt README.md EMRE_CAREER_SETUP.md pytest.ini emre_discovery.py emre_career_engine.py emre_career_engine_core.py emre_career_enhancer.py emre_resume_builder.py emre_resume_core.py emre_delivery.py emre_delivery_core.py tests/test_emre_career.py tests/test_emre_delivery.py tests/test_emre_discovery.py tests/test_emre_resume_builder.py product_outputs/emre_source_registry.json product_outputs/emre_discovery_log.json product_outputs/emre_discovery_log.md product_outputs/emre_job_feed.json product_outputs/emre_job_queue.csv product_outputs/emre_application_packets.json product_outputs/emre_application_plan.csv product_outputs/emre_daily_report.json product_outputs/emre_daily_report.md product_outputs/emre_metrics.json product_outputs/emre_memory.json product_outputs/emre_seen_jobs.json product_outputs/emre_whatsapp_note.md product_outputs/emre_application_answers.json product_outputs/emre_application_answers.md product_outputs/emre_ats_bundle.json product_outputs/emre_ats_profile.md product_outputs/emre_cover_letters.md product_outputs/emre_question_bank.json product_outputs/emre_question_bank.md product_outputs/emre_humanized_templates.md product_outputs/emre_enhancer_summary.json product_outputs/emre_tailored_resumes.json product_outputs/emre_tailored_resumes.md product_outputs/emre_tailored_resume_index.json product_outputs/emre_application_dispatch_log.csv product_outputs/emre_application_dispatch_log.json product_outputs/emre_report_dispatch_log.csv product_outputs/emre_report_dispatch_log.json
           git diff --staged --quiet || git commit -m "chore: refresh emre career autopilot"
           git push origin HEAD:main
