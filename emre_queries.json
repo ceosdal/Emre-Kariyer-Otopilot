@@ -9,10 +9,14 @@
     "site:linkedin.com/jobs İstanbul teknik destek uzmanı kurumsal",
     "site:linkedin.com/jobs İstanbul kalite kontrol destek üretim",
     "site:linkedin.com/jobs Pendik veri girişi ofis",
-    "site:linkedin.com/jobs İstanbul operasyon koordinatörü"
+    "site:linkedin.com/jobs İstanbul operasyon koordinatörü",
+    "site:linkedin.com/jobs İstanbul kurumsal operasyon asistanı",
+    "site:linkedin.com/jobs İstanbul ofis destek uzmanı",
+    "site:linkedin.com/jobs İstanbul remote Türkçe destek",
+    "site:linkedin.com/jobs Pendik hibrit operasyon destek"
   ],
   "rules": {
-    "query_limit": 12,
+    "query_limit": 14,
     "max_results_per_query": 8,
     "min_score": 70,
     "max_apply_per_run": 8,
