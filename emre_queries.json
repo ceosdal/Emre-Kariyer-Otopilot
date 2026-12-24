@@ -42,7 +42,6 @@
     "prefer_pendik_radius": true,
     "prefer_weekend_off": true,
     "prefer_curated_companies": true,
-    "prefer_corporate_culture": true,
-    "require_whatsapp_or_email_contact": true
+    "prefer_corporate_culture": true
   }
 }
