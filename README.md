@@ -6,6 +6,7 @@ Bu repo şunları üretir:
 - İstanbul/Pendik ve çevresi için uygun ilan keşfi
 - Uzaktan, hibrit ve yakın çevre masa başı işler için tarama
 - Masa başı, temiz ve güvenilir firmalara öncelik verme
+- Şirket siteleri ve kariyer sayfaları için discovery katmanı
 - CV uyarlama, ATS özeti, kapak yazısı ve humanized cevap bankası
 - WhatsApp iletişim notu (telefon araması ve SMS güvenilir olmadığı için)
 - Gün sonu raporu: hangi şirkete, hangi pozisyona, hangi puanla başvuruldu
@@ -13,10 +14,11 @@ Bu repo şunları üretir:
 
 ## Önemli not
 
-Varsayılan çalışma biçimi, ilanları bulmak, puanlamak, başvuru paketlerini ve günlük raporu üretmektir. Rapor `product_outputs/` içine yazılır. SMTP secret eklenirse sistem başvuruları ve günlük raporu e-posta ile de gönderebilir.
+Varsayılan çalışma biçimi, ilanları bulmak, puanlamak, başvuru paketlerini ve günlük raporu üretmektir. Rapor `product_outputs/` içine yazılır. SMTP secret eklenirse sistem başvuruları ve günlük raporu e-posta ile de gönderebilir. Discovery katmanı şirket sitelerini, kariyer sayfalarını ve başvuru linklerini keşfeder; bulduklarını `product_outputs/emre_source_registry.json` ve `product_outputs/emre_discovery_log.*` içine kaydeder.
 
 ## Ana dosyalar
 
+- `emre_discovery.py`
 - `emre_career_engine.py`
 - `emre_career_enhancer.py`
 - `emre_delivery.py`
@@ -29,6 +31,9 @@ Varsayılan çalışma biçimi, ilanları bulmak, puanlamak, başvuru paketlerin
 
 ## Üretilen çıktılar
 
+- `product_outputs/emre_source_registry.json`
+- `product_outputs/emre_discovery_log.json`
+- `product_outputs/emre_discovery_log.md`
 - `product_outputs/emre_job_feed.json`
 - `product_outputs/emre_job_queue.csv`
 - `product_outputs/emre_application_packets.json`
