@@ -825,6 +825,21 @@
     "snippet": "About Finto Finto is on a mission to reinvent how enterprises run their finance operations. Our AI agents take over the manual work in finance departments. We started with invoice-to-pay, where our first customers process more than 80% of their invoices withou"
   },
   {
+    "job_id": "3c15a5f4018dba",
+    "title": "GTM Associate",
+    "company": "Modal",
+    "location": "London",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448",
+    "contact_email": "",
+    "snippet": "About Us: AI needs a new infrastructure layer. We're building it at Modal. Every era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud. Each time, the company that rebuilt the layer underneat"
+  },
+  {
     "job_id": "9d2a882993dbc1",
     "title": "Data Analyst",
     "company": "Sensor Tower",
@@ -868,21 +883,6 @@
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/dust/recruiting-coordinator-paris-302717",
     "contact_email": "",
     "snippet": "About Dust Work is being rewritten, and the people holding the pen are the ones who actually run it. With enterprise-grade governance, flexible model choice, and a collaborative interface for humans and agents to work together, Dust empowers AI Operators at th"
-  },
-  {
-    "job_id": "122324f67d7103",
-    "title": "Enterprise Customer Success",
-    "company": "2501",
-    "location": "Paris, France",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.fr/jobs/companies/2501/enterprise-customer-success-paris-france-233836",
-    "apply_url": "https://www.arbeitnow.fr/jobs/companies/2501/enterprise-customer-success-paris-france-233836",
-    "contact_email": "",
-    "snippet": "About 2501 2501 builds autonomous AI agents that operate directly in the shell to complete real production tasks - not just synthetic evals. We treat LLMs as pluggable brains, mixing open‑source and flagship models to get the best result. By fusing their outpu"
   },
   {
     "job_id": "1fe7e016842ad9",
@@ -1125,18 +1125,18 @@
     "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
   },
   {
-    "job_id": "3c15a5f4018dba",
-    "title": "GTM Associate",
-    "company": "Modal",
-    "location": "London",
+    "job_id": "122324f67d7103",
+    "title": "Enterprise Customer Success",
+    "company": "2501",
+    "location": "Paris, France",
     "remote": false,
     "currency": "TRY",
     "salary_min": "",
     "salary_max": "",
     "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448",
+    "url": "https://www.arbeitnow.fr/jobs/companies/2501/enterprise-customer-success-paris-france-233836",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/2501/enterprise-customer-success-paris-france-233836",
     "contact_email": "",
-    "snippet": "About Us: AI needs a new infrastructure layer. We're building it at Modal. Every era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud. Each time, the company that rebuilt the layer underneat"
+    "snippet": "About 2501 2501 builds autonomous AI agents that operate directly in the shell to complete real production tasks - not just synthetic evals. We treat LLMs as pluggable brains, mixing open‑source and flagship models to get the best result. By fusing their outpu"
   }
 ]
