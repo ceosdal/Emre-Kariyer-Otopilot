@@ -1,9 +1,54 @@
 {
-  "generated_at": "2026-12-25T19:43:24.221258+00:00",
+  "generated_at": "2026-12-25T19:47:18.848892+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 5,
-  "ready_for_application": 0,
+  "seen_jobs": 42,
+  "ready_for_application": 1,
   "top_jobs": [
+    {
+      "company": "Indeed Türkiye",
+      "title": "Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları",
+      "score": 81,
+      "remote": false,
+      "location": "Pendik / İstanbul",
+      "contact_email": "",
+      "apply_url": "https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html"
+    },
+    {
+      "company": "Pennylane SAS",
+      "title": "Expert Support Technique et Comptable",
+      "score": 64,
+      "remote": false,
+      "location": "All France (remote)",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-paris-5998"
+    },
+    {
+      "company": "Pennylane SAS",
+      "title": "Expert Support Technique et Comptable (Télétravail Normandie / Nord)",
+      "score": 62,
+      "remote": false,
+      "location": "All France (remote)",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-normandie-nord-paris-463883"
+    },
+    {
+      "company": "Pennylane SAS",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Occitanie)",
+      "score": 62,
+      "remote": false,
+      "location": "All France (remote)",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-occitanie-paris-254366"
+    },
+    {
+      "company": "Pennylane SAS",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Grand Est)",
+      "score": 61,
+      "remote": false,
+      "location": "All France (remote)",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-grand-est-paris-57203"
+    },
     {
       "company": "ShyftOff",
       "title": "Customer Service Representative",
@@ -14,40 +59,40 @@
       "apply_url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171"
     },
     {
-      "company": "YNAB",
-      "title": "Relentlessly Curious Payments Operations Specialist",
-      "score": 56,
-      "remote": true,
-      "location": "USA",
-      "contact_email": "accommodations@ynab.com",
-      "apply_url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220"
-    },
-    {
-      "company": "Credit Wellness, LLC",
-      "title": "Inside Sales Contractor",
-      "score": 53,
-      "remote": true,
-      "location": "Worldwide",
-      "contact_email": "",
-      "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540"
-    },
-    {
-      "company": "Checkatrade",
-      "title": "Trade Support Associate",
-      "score": 43,
+      "company": "Pennylane SAS",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Bordeaux / Gironde / Landes)",
+      "score": 60,
       "remote": false,
-      "location": "Lakeside Portsmouth",
+      "location": "All France (remote)",
       "contact_email": "",
-      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/trade-support-associate-lakeside-portsmouth-127038"
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-bordeaux-gironde-landes-paris-88056"
     },
     {
-      "company": "OnTarget Communications",
-      "title": "Aerospace Technical Designer",
-      "score": 41,
+      "company": "Pennylane SAS",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Bretagne)",
+      "score": 60,
       "remote": false,
-      "location": "Auch, Occitanie, France",
+      "location": "All France (remote)",
       "contact_email": "",
-      "apply_url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/aerospace-technical-designer-auch-418560"
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-bretagne-paris-208189"
+    },
+    {
+      "company": "Pennylane SAS",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Pays Basque et Béarn)",
+      "score": 59,
+      "remote": false,
+      "location": "All France (remote)",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-pays-basque-et-bearn-paris-169271"
+    },
+    {
+      "company": "Pennylane SAS",
+      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Auvergne Rhône Alpes & PACA)",
+      "score": 58,
+      "remote": false,
+      "location": "All France (remote)",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-auvergne-rhone-alpes-paca-paris-364233"
     }
   ],
   "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",

@@ -1,10 +1,14 @@
 [
   {
-    "source": "arbeitnow",
-    "discovered_at": "2026-12-25T19:43:24.010414+00:00"
+    "source": "tr_curated",
+    "discovered_at": "2026-12-25T19:47:18.608514+00:00"
   },
   {
-    "source": "remotive",
-    "discovered_at": "2026-12-25T19:43:24.010425+00:00"
+    "source": "arbeitnow_p1_p3",
+    "discovered_at": "2026-12-25T19:47:18.608526+00:00"
+  },
+  {
+    "source": "remotive_multi_category",
+    "discovered_at": "2026-12-25T19:47:18.608528+00:00"
   }
 ]

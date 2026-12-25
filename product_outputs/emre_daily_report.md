@@ -1,14 +1,19 @@
 # Emre Daily Career Report
 
-- Generated: 2026-12-25T19:43:24.221258+00:00
+- Generated: 2026-12-25T19:47:18.848892+00:00
 - Candidate: Emre Coşa
-- Jobs seen: 5
-- Ready for application: 0
+- Jobs seen: 42
+- Ready for application: 1
 - Communication note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
 ## Top Matches
+- Indeed Türkiye — Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları | Score: 81 | Remote: False | Location: Pendik / İstanbul
+- Pennylane SAS — Expert Support Technique et Comptable | Score: 64 | Remote: False | Location: All France (remote)
+- Pennylane SAS — Expert Support Technique et Comptable (Télétravail Normandie / Nord) | Score: 62 | Remote: False | Location: All France (remote)
+- Pennylane SAS — Expert Support Technique et Comptable (Télétravail complet possible - Occitanie) | Score: 62 | Remote: False | Location: All France (remote)
+- Pennylane SAS — Expert Support Technique et Comptable (Télétravail complet possible - Grand Est) | Score: 61 | Remote: False | Location: All France (remote)
 - ShyftOff — Customer Service Representative | Score: 61 | Remote: True | Location: USA
-- YNAB — Relentlessly Curious Payments Operations Specialist | Score: 56 | Remote: True | Location: USA
-- Credit Wellness, LLC — Inside Sales Contractor | Score: 53 | Remote: True | Location: Worldwide
-- Checkatrade — Trade Support Associate | Score: 43 | Remote: False | Location: Lakeside Portsmouth
-- OnTarget Communications — Aerospace Technical Designer | Score: 41 | Remote: False | Location: Auch, Occitanie, France
+- Pennylane SAS — Expert Support Technique et Comptable (Télétravail complet possible - Bordeaux / Gironde / Landes) | Score: 60 | Remote: False | Location: All France (remote)
+- Pennylane SAS — Expert Support Technique et Comptable (Télétravail complet possible - Bretagne) | Score: 60 | Remote: False | Location: All France (remote)
+- Pennylane SAS — Expert Support Technique et Comptable (Télétravail complet possible - Pays Basque et Béarn) | Score: 59 | Remote: False | Location: All France (remote)
+- Pennylane SAS — Expert Support Technique et Comptable (Télétravail complet possible - Auvergne Rhône Alpes & PACA) | Score: 58 | Remote: False | Location: All France (remote)
