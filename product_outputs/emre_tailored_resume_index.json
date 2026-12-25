@@ -1,21 +1,5 @@
 [
   {
-    "job_id": "fc35a9238e3dbc",
-    "title": "Remote Office Assistant",
-    "company": "Coalition Technologies",
-    "bucket": "office",
-    "score": 73,
-    "apply_url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
-  },
-  {
-    "job_id": "f5906ae95e9d1b",
-    "title": "WordPress Theme & Plugin Developer",
-    "company": "Steward Web Development",
-    "bucket": "operations",
-    "score": 65,
-    "apply_url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179"
-  },
-  {
     "job_id": "80fc556b99e944",
     "title": "Customer Service Representative",
     "company": "ShyftOff",
@@ -40,38 +24,6 @@
     "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540"
   },
   {
-    "job_id": "1075c5f4a90d9f",
-    "title": "Teamleider Facilitair en Techniek",
-    "company": "GGZ Oost Brabant",
-    "bucket": "operations",
-    "score": 52,
-    "apply_url": "https://www.arbeitnow.nl/jobs/companies/ggz-oost-brabant/teamleider-facilitair-en-techniek-boekel-84183"
-  },
-  {
-    "job_id": "bad00df8b4305b",
-    "title": "US Remote Patient Care Advocate (Customer Service)",
-    "company": "VXI Global Solutions",
-    "bucket": "customer",
-    "score": 50,
-    "apply_url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168"
-  },
-  {
-    "job_id": "6c0af26323d717",
-    "title": "GTM Engineering Intern | Revenue Operations (d/f/m)",
-    "company": "Luminovo GmbH",
-    "bucket": "operations",
-    "score": 47,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/gtm-engineering-intern-revenue-operations-munich-488117"
-  },
-  {
-    "job_id": "1d5daf6bc81150",
-    "title": "Responsable Réseau retail F/H",
-    "company": "RH Partners",
-    "bucket": "operations",
-    "score": 46,
-    "apply_url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/remote-responsable-reseau-retail-f-h-paris-2452"
-  },
-  {
     "job_id": "a9dac5a05e6e39",
     "title": "Trade Support Associate",
     "company": "Checkatrade",
@@ -86,85 +38,5 @@
     "bucket": "technical",
     "score": 41,
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/aerospace-technical-designer-auch-418560"
-  },
-  {
-    "job_id": "3dff291cb2db9d",
-    "title": "System Engineer",
-    "company": "Northwave Cyber Security",
-    "bucket": "operations",
-    "score": 40,
-    "apply_url": "https://www.arbeitnow.nl/jobs/companies/northwave-cyber-security/system-engineer-utrecht-291495"
-  },
-  {
-    "job_id": "cb4ecf5e783c21",
-    "title": "IT Support Specialist 2nd Level (m/w/d)",
-    "company": "MY Humancapital GmbH",
-    "bucket": "technical",
-    "score": 38,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/it-support-specialist-2nd-level-munich-297476"
-  },
-  {
-    "job_id": "7b57e7369b53e1",
-    "title": "Growth Associate Intern (all genders)",
-    "company": "Lio",
-    "bucket": "operations",
-    "score": 36,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/growth-associate-intern-all-genders-munich-340220"
-  },
-  {
-    "job_id": "504e3d5a877744",
-    "title": "Growth Strategist",
-    "company": "Lio",
-    "bucket": "operations",
-    "score": 35,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844"
-  },
-  {
-    "job_id": "f4d16a101c7a7d",
-    "title": "2027 - Software Engineer, Digital Transformation",
-    "company": "Capstoneinvestmentadvisors",
-    "bucket": "operations",
-    "score": 34,
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/capstoneinvestmentadvisors/2027-software-engineer-digital-transformation-london-207459"
-  },
-  {
-    "job_id": "7774aab221207c",
-    "title": "Mid-Market Account Executive (CEE)",
-    "company": "Datadog",
-    "bucket": "operations",
-    "score": 31,
-    "apply_url": "https://www.arbeitnow.nl/jobs/companies/datadog/mid-market-account-executive-cee-amsterdam-154607"
-  },
-  {
-    "job_id": "6685a3bbd83c92",
-    "title": "Videographer & Creative Producer",
-    "company": "Lio",
-    "bucket": "operations",
-    "score": 30,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/videographer-creative-producer-munich-498356"
-  },
-  {
-    "job_id": "574ae0f9b471e7",
-    "title": "Software Engineer (.NET)",
-    "company": "CCS Connects",
-    "bucket": "operations",
-    "score": 30,
-    "apply_url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-54303"
-  },
-  {
-    "job_id": "453812d99ee35f",
-    "title": "Compliance & Regulatory Coordinator (w/m/d)",
-    "company": "capiton",
-    "bucket": "operations",
-    "score": 29,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/capiton/compliance-regulatory-coordinator-berlin-265297"
-  },
-  {
-    "job_id": "f582d449be8855",
-    "title": "Stage Paris - Startup Program Officer (Chargé.e de projets entrepreneuriat à impact)",
-    "company": "INCO GROUP",
-    "bucket": "office",
-    "score": 28,
-    "apply_url": "https://www.arbeitnow.fr/jobs/companies/inco-group/stage-paris-startup-program-officer-chargee-de-projets-entrepreneuriat-a-impact-396340"
   }
 ]

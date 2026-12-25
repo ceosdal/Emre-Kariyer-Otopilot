@@ -1,27 +1,9 @@
 {
-  "generated_at": "2026-12-25T19:42:29.271852+00:00",
+  "generated_at": "2026-12-25T19:43:24.221258+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 21,
-  "ready_for_application": 1,
+  "seen_jobs": 5,
+  "ready_for_application": 0,
   "top_jobs": [
-    {
-      "company": "Coalition Technologies",
-      "title": "Remote Office Assistant",
-      "score": 73,
-      "remote": true,
-      "location": "Worldwide",
-      "contact_email": "",
-      "apply_url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
-    },
-    {
-      "company": "Steward Web Development",
-      "title": "WordPress Theme & Plugin Developer",
-      "score": 65,
-      "remote": true,
-      "location": "Americas, LATAM, Canada, USA timezones",
-      "contact_email": "",
-      "apply_url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179"
-    },
     {
       "company": "ShyftOff",
       "title": "Customer Service Representative",
@@ -50,42 +32,6 @@
       "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540"
     },
     {
-      "company": "GGZ Oost Brabant",
-      "title": "Teamleider Facilitair en Techniek",
-      "score": 52,
-      "remote": false,
-      "location": "Boekel, Noord-Brabant, Nederland",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.nl/jobs/companies/ggz-oost-brabant/teamleider-facilitair-en-techniek-boekel-84183"
-    },
-    {
-      "company": "VXI Global Solutions",
-      "title": "US Remote Patient Care Advocate (Customer Service)",
-      "score": 50,
-      "remote": true,
-      "location": "USA",
-      "contact_email": "",
-      "apply_url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168"
-    },
-    {
-      "company": "Luminovo GmbH",
-      "title": "GTM Engineering Intern | Revenue Operations (d/f/m)",
-      "score": 47,
-      "remote": false,
-      "location": "🇩🇪 Munich (hybrid)",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/gtm-engineering-intern-revenue-operations-munich-488117"
-    },
-    {
-      "company": "RH Partners",
-      "title": "Responsable Réseau retail F/H",
-      "score": 46,
-      "remote": true,
-      "location": "Poste à distance",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/remote-responsable-reseau-retail-f-h-paris-2452"
-    },
-    {
       "company": "Checkatrade",
       "title": "Trade Support Associate",
       "score": 43,
@@ -93,6 +39,15 @@
       "location": "Lakeside Portsmouth",
       "contact_email": "",
       "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/trade-support-associate-lakeside-portsmouth-127038"
+    },
+    {
+      "company": "OnTarget Communications",
+      "title": "Aerospace Technical Designer",
+      "score": 41,
+      "remote": false,
+      "location": "Auch, Occitanie, France",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/ontarget-communications/aerospace-technical-designer-auch-418560"
     }
   ],
   "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
