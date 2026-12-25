@@ -70,5 +70,13 @@
     "bucket": "customer",
     "score": 37,
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-client-data-and-onboarding-geneve-243777"
+  },
+  {
+    "job_id": "bd3436e5e7425e",
+    "title": "Administrateur système réseau/Administratrice système réseau",
+    "company": "Informadis",
+    "bucket": "office",
+    "score": 34,
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372"
   }
 ]

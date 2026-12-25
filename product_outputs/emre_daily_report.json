@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T22:45:54.708927+00:00",
+  "generated_at": "2026-12-25T23:01:17.272053+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 9,
+  "seen_jobs": 10,
   "ready_for_application": 1,
   "top_jobs": [
     {
@@ -84,6 +84,15 @@
       "location": "Genève, Genève, Switzerland",
       "contact_email": "",
       "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-client-data-and-onboarding-geneve-243777"
+    },
+    {
+      "company": "Informadis",
+      "title": "Administrateur système réseau/Administratrice système réseau",
+      "score": 34,
+      "remote": false,
+      "location": "Les Ulis, Île-de-France, France",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372"
     }
   ],
   "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",

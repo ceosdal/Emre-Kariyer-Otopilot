@@ -1,4 +1,4 @@
-# Emre Coşa - İlana Özel ATS Özgeçmişleri (9 Adet)
+# Emre Coşa - İlana Özel ATS Özgeçmişleri (10 Adet)
 
 ---
 **Başvuru Linki:** https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html
@@ -305,6 +305,42 @@ Müşteri İlişkileri, Etkili İletişim, Problem Çözme, Hızlı Tempo Yönet
 
 ## Diğer Deneyimler
 - KARACA - Montaj Personeli
+- Norse Shipyard - Teknik Personel
+- Seltas Shipyard - Tersane İşçisi
+- Sak Denizcilik - Teknik Personel
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
+**Başvuru Linki:** https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372
+
+# Emre Coşa
+**Administrateur système réseau/Administratrice système réseau Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Informadis bünyesindeki Administrateur système réseau/Administratrice système réseau pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takibi, Zaman Yönetimi, Administrateur, syst, seau/Administratrice, seau
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Kurumsal temsil, gizlilik disiplini ve düzenli iletişim)
+- KARACA - Montaj Personeli (Süreç takibi, kayıt ve iş düzeni)
+- Microsoft Office (Excel, Word, PowerPoint, Outlook) ile günlük operasyon ve dokümantasyon desteği
+
+## Diğer Deneyimler
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
 - Norse Shipyard - Teknik Personel
 - Seltas Shipyard - Tersane İşçisi
 - Sak Denizcilik - Teknik Personel

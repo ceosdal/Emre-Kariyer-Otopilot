@@ -1,8 +1,8 @@
 # Emre Daily Career Report
 
-- Generated: 2026-12-25T22:45:54.708927+00:00
+- Generated: 2026-12-25T23:01:17.272053+00:00
 - Candidate: Emre Coşa
-- Jobs seen: 9
+- Jobs seen: 10
 - Ready for application: 1
 - Communication note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
@@ -16,3 +16,4 @@
 - via — Business Development Working Student (German-speaking) | Score: 40 | Remote: False | Location: Berlin
 - Modal — GTM Associate | Score: 39 | Remote: False | Location: London
 - SwissPeak Partners GmbH — Business Analyst, Client Data and Onboarding | Score: 37 | Remote: False | Location: Genève, Genève, Switzerland
+- Informadis — Administrateur système réseau/Administratrice système réseau | Score: 34 | Remote: False | Location: Les Ulis, Île-de-France, France
