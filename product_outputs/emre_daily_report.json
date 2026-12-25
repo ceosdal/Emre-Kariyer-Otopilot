@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T19:41:32.353554+00:00",
+  "generated_at": "2026-12-25T19:42:29.271852+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 107,
-  "ready_for_application": 2,
+  "seen_jobs": 21,
+  "ready_for_application": 1,
   "top_jobs": [
     {
       "company": "Coalition Technologies",
@@ -12,24 +12,6 @@
       "location": "Worldwide",
       "contact_email": "",
       "apply_url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
-    },
-    {
-      "company": "Unio Digital",
-      "title": "Tier III Service Desk Engineer",
-      "score": 70,
-      "remote": true,
-      "location": "Worldwide",
-      "contact_email": "",
-      "apply_url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045"
-    },
-    {
-      "company": "Clearbank",
-      "title": "Senior Associate, Financial Control",
-      "score": 68,
-      "remote": false,
-      "location": "London Office - Hybrid",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/clearbank/senior-associate-financial-control-london-hybrid-13210"
     },
     {
       "company": "Steward Web Development",
@@ -50,42 +32,6 @@
       "apply_url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171"
     },
     {
-      "company": "Mitre Media",
-      "title": "Tech Lead Full-Stack Rails Engineer",
-      "score": 59,
-      "remote": true,
-      "location": "USA, Canada, USA timezones",
-      "contact_email": "jobs@mitremedia.com",
-      "apply_url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746"
-    },
-    {
-      "company": "Fluence International, Inc.",
-      "title": "Full-Stack Developer",
-      "score": 59,
-      "remote": true,
-      "location": "Worldwide",
-      "contact_email": "techjobs@fluencetraining.com",
-      "apply_url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
-    },
-    {
-      "company": "Ogury",
-      "title": "Client Services Manager",
-      "score": 56,
-      "remote": false,
-      "location": "Cologne",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/ogury/client-services-manager-cologne-144479"
-    },
-    {
-      "company": "capco",
-      "title": "Senior Data Scientist",
-      "score": 56,
-      "remote": false,
-      "location": "",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-scientist-425566"
-    },
-    {
       "company": "YNAB",
       "title": "Relentlessly Curious Payments Operations Specialist",
       "score": 56,
@@ -93,6 +39,60 @@
       "location": "USA",
       "contact_email": "accommodations@ynab.com",
       "apply_url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220"
+    },
+    {
+      "company": "Credit Wellness, LLC",
+      "title": "Inside Sales Contractor",
+      "score": 53,
+      "remote": true,
+      "location": "Worldwide",
+      "contact_email": "",
+      "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540"
+    },
+    {
+      "company": "GGZ Oost Brabant",
+      "title": "Teamleider Facilitair en Techniek",
+      "score": 52,
+      "remote": false,
+      "location": "Boekel, Noord-Brabant, Nederland",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.nl/jobs/companies/ggz-oost-brabant/teamleider-facilitair-en-techniek-boekel-84183"
+    },
+    {
+      "company": "VXI Global Solutions",
+      "title": "US Remote Patient Care Advocate (Customer Service)",
+      "score": 50,
+      "remote": true,
+      "location": "USA",
+      "contact_email": "",
+      "apply_url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168"
+    },
+    {
+      "company": "Luminovo GmbH",
+      "title": "GTM Engineering Intern | Revenue Operations (d/f/m)",
+      "score": 47,
+      "remote": false,
+      "location": "🇩🇪 Munich (hybrid)",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/luminovo-gmbh/gtm-engineering-intern-revenue-operations-munich-488117"
+    },
+    {
+      "company": "RH Partners",
+      "title": "Responsable Réseau retail F/H",
+      "score": 46,
+      "remote": true,
+      "location": "Poste à distance",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.fr/jobs/companies/rh-partners/remote-responsable-reseau-retail-f-h-paris-2452"
+    },
+    {
+      "company": "Checkatrade",
+      "title": "Trade Support Associate",
+      "score": 43,
+      "remote": false,
+      "location": "Lakeside Portsmouth",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/trade-support-associate-lakeside-portsmouth-127038"
     }
   ],
   "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",

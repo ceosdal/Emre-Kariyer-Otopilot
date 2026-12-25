@@ -1,4 +1,4 @@
-internship
+﻿internship
 staj
 part-time
 freelance
@@ -16,3 +16,21 @@ tele-satış
 paket servis
 stoklu saha satış
 network marketing
+senior
+sr.
+sr
+tier iii
+tier 3
+lead
+principal
+staff
+architect
+director
+head of
+vp
+vice president
+chief
+manager
+kıdemli
+müdür
+direktör
