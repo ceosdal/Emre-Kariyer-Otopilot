@@ -645,21 +645,6 @@
     "snippet": "<div class=\"content-intro\"><p>ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that ampli"
   },
   {
-    "job_id": "3c15a5f4018dba",
-    "title": "GTM Associate",
-    "company": "Modal",
-    "location": "London",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448",
-    "contact_email": "",
-    "snippet": "About Us: AI needs a new infrastructure layer. We're building it at Modal. Every era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud. Each time, the company that rebuilt the layer underneat"
-  },
-  {
     "job_id": "fdd270a16a5db3",
     "title": "Technical Product Owner",
     "company": "Odaseva",
@@ -1138,5 +1123,20 @@
     "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
     "contact_email": "",
     "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
+  },
+  {
+    "job_id": "3c15a5f4018dba",
+    "title": "GTM Associate",
+    "company": "Modal",
+    "location": "London",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448",
+    "contact_email": "",
+    "snippet": "About Us: AI needs a new infrastructure layer. We're building it at Modal. Every era of computing brought new workloads that previous infrastructure couldn't support: mainframes, databases, and the cloud. Each time, the company that rebuilt the layer underneat"
   }
 ]
