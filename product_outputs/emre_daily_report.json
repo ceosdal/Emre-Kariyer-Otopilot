@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T19:47:57.864588+00:00",
+  "generated_at": "2026-12-25T19:48:35.162268+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 30,
+  "seen_jobs": 9,
   "ready_for_application": 1,
   "top_jobs": [
     {
@@ -41,42 +41,6 @@
       "apply_url": "https://tr.indeed.com/q-yetistirilmek-uzere-personel-l-gebze-is-ilanlari.html"
     },
     {
-      "company": "Black Forest Labs",
-      "title": "Commercial Counsel",
-      "score": 50,
-      "remote": false,
-      "location": "Freiburg (Germany)",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/black-forest-labs/commercial-counsel-freiburg-18637"
-    },
-    {
-      "company": "Hozah",
-      "title": "Field Service Engineer – South England",
-      "score": 50,
-      "remote": false,
-      "location": "Remote – South England",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/hozah/field-service-engineer-south-england-birmingham-442207"
-    },
-    {
-      "company": "Nsc Global",
-      "title": "OT Infrastructure Specialist",
-      "score": 50,
-      "remote": false,
-      "location": "CH-Kaisergaust",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.ch/jobs/companies/nsc-global/ot-infrastructure-specialist-kaisergaust-26144"
-    },
-    {
-      "company": "Eh Energy",
-      "title": "Design Mechanical Engineer",
-      "score": 49,
-      "remote": false,
-      "location": "Nyon",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/design-mechanical-engineer-nyon-319411"
-    },
-    {
       "company": "İŞKUR E-Şube",
       "title": "İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar)",
       "score": 48,
@@ -86,13 +50,40 @@
       "apply_url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=11258&il=34"
     },
     {
-      "company": "Weekday 1",
-      "title": "Lawyer, AI Expert",
-      "score": 48,
-      "remote": true,
-      "location": "Germany",
+      "company": "Checkatrade",
+      "title": "Trade Support Associate",
+      "score": 43,
+      "remote": false,
+      "location": "Lakeside Portsmouth",
       "contact_email": "",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/weekday-1/remote-lawyer-ai-expert-germany-25410"
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/trade-support-associate-lakeside-portsmouth-127038"
+    },
+    {
+      "company": "via",
+      "title": "Business Development Working Student (German-speaking)",
+      "score": 40,
+      "remote": false,
+      "location": "Berlin",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/via/business-development-working-student-german-speaking-berlin-36175"
+    },
+    {
+      "company": "Modal",
+      "title": "GTM Associate",
+      "score": 39,
+      "remote": false,
+      "location": "London",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448"
+    },
+    {
+      "company": "SwissPeak Partners GmbH",
+      "title": "Business Analyst, Client Data and Onboarding",
+      "score": 37,
+      "remote": false,
+      "location": "Genève, Genève, Switzerland",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-client-data-and-onboarding-geneve-243777"
     }
   ],
   "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
