@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T19:47:18.848892+00:00",
+  "generated_at": "2026-12-25T19:47:57.864588+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 42,
+  "seen_jobs": 30,
   "ready_for_application": 1,
   "top_jobs": [
     {
@@ -14,42 +14,6 @@
       "apply_url": "https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html"
     },
     {
-      "company": "Pennylane SAS",
-      "title": "Expert Support Technique et Comptable",
-      "score": 64,
-      "remote": false,
-      "location": "All France (remote)",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-paris-5998"
-    },
-    {
-      "company": "Pennylane SAS",
-      "title": "Expert Support Technique et Comptable (Télétravail Normandie / Nord)",
-      "score": 62,
-      "remote": false,
-      "location": "All France (remote)",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-normandie-nord-paris-463883"
-    },
-    {
-      "company": "Pennylane SAS",
-      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Occitanie)",
-      "score": 62,
-      "remote": false,
-      "location": "All France (remote)",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-occitanie-paris-254366"
-    },
-    {
-      "company": "Pennylane SAS",
-      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Grand Est)",
-      "score": 61,
-      "remote": false,
-      "location": "All France (remote)",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-grand-est-paris-57203"
-    },
-    {
       "company": "ShyftOff",
       "title": "Customer Service Representative",
       "score": 61,
@@ -59,40 +23,76 @@
       "apply_url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171"
     },
     {
-      "company": "Pennylane SAS",
-      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Bordeaux / Gironde / Landes)",
-      "score": 60,
-      "remote": false,
-      "location": "All France (remote)",
+      "company": "Credit Wellness, LLC",
+      "title": "Inside Sales Contractor",
+      "score": 53,
+      "remote": true,
+      "location": "Worldwide",
       "contact_email": "",
-      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-bordeaux-gironde-landes-paris-88056"
+      "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540"
     },
     {
-      "company": "Pennylane SAS",
-      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Bretagne)",
-      "score": 60,
+      "company": "Indeed Türkiye",
+      "title": "Gebze Yetiştirilmek Üzere Personel İlanları",
+      "score": 52,
       "remote": false,
-      "location": "All France (remote)",
+      "location": "Gebze / Kocaeli",
       "contact_email": "",
-      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-bretagne-paris-208189"
+      "apply_url": "https://tr.indeed.com/q-yetistirilmek-uzere-personel-l-gebze-is-ilanlari.html"
     },
     {
-      "company": "Pennylane SAS",
-      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Pays Basque et Béarn)",
-      "score": 59,
+      "company": "Black Forest Labs",
+      "title": "Commercial Counsel",
+      "score": 50,
       "remote": false,
-      "location": "All France (remote)",
+      "location": "Freiburg (Germany)",
       "contact_email": "",
-      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-pays-basque-et-bearn-paris-169271"
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/black-forest-labs/commercial-counsel-freiburg-18637"
     },
     {
-      "company": "Pennylane SAS",
-      "title": "Expert Support Technique et Comptable (Télétravail complet possible - Auvergne Rhône Alpes & PACA)",
-      "score": 58,
+      "company": "Hozah",
+      "title": "Field Service Engineer – South England",
+      "score": 50,
       "remote": false,
-      "location": "All France (remote)",
+      "location": "Remote – South England",
       "contact_email": "",
-      "apply_url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/expert-support-technique-et-comptable-teletravail-complet-possible-auvergne-rhone-alpes-paca-paris-364233"
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/hozah/field-service-engineer-south-england-birmingham-442207"
+    },
+    {
+      "company": "Nsc Global",
+      "title": "OT Infrastructure Specialist",
+      "score": 50,
+      "remote": false,
+      "location": "CH-Kaisergaust",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/nsc-global/ot-infrastructure-specialist-kaisergaust-26144"
+    },
+    {
+      "company": "Eh Energy",
+      "title": "Design Mechanical Engineer",
+      "score": 49,
+      "remote": false,
+      "location": "Nyon",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/design-mechanical-engineer-nyon-319411"
+    },
+    {
+      "company": "İŞKUR E-Şube",
+      "title": "İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar)",
+      "score": 48,
+      "remote": false,
+      "location": "İstanbul Anadolu",
+      "contact_email": "",
+      "apply_url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=11258&il=34"
+    },
+    {
+      "company": "Weekday 1",
+      "title": "Lawyer, AI Expert",
+      "score": 48,
+      "remote": true,
+      "location": "Germany",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/weekday-1/remote-lawyer-ai-expert-germany-25410"
     }
   ],
   "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
