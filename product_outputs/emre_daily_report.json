@@ -1,9 +1,100 @@
 {
-  "generated_at": "2026-12-25T19:31:18.518682+00:00",
+  "generated_at": "2026-12-25T19:41:32.353554+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 0,
-  "ready_for_application": 0,
-  "top_jobs": [],
+  "seen_jobs": 107,
+  "ready_for_application": 2,
+  "top_jobs": [
+    {
+      "company": "Coalition Technologies",
+      "title": "Remote Office Assistant",
+      "score": 73,
+      "remote": true,
+      "location": "Worldwide",
+      "contact_email": "",
+      "apply_url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
+    },
+    {
+      "company": "Unio Digital",
+      "title": "Tier III Service Desk Engineer",
+      "score": 70,
+      "remote": true,
+      "location": "Worldwide",
+      "contact_email": "",
+      "apply_url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045"
+    },
+    {
+      "company": "Clearbank",
+      "title": "Senior Associate, Financial Control",
+      "score": 68,
+      "remote": false,
+      "location": "London Office - Hybrid",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/clearbank/senior-associate-financial-control-london-hybrid-13210"
+    },
+    {
+      "company": "Steward Web Development",
+      "title": "WordPress Theme & Plugin Developer",
+      "score": 65,
+      "remote": true,
+      "location": "Americas, LATAM, Canada, USA timezones",
+      "contact_email": "",
+      "apply_url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179"
+    },
+    {
+      "company": "ShyftOff",
+      "title": "Customer Service Representative",
+      "score": 61,
+      "remote": true,
+      "location": "USA",
+      "contact_email": "",
+      "apply_url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171"
+    },
+    {
+      "company": "Mitre Media",
+      "title": "Tech Lead Full-Stack Rails Engineer",
+      "score": 59,
+      "remote": true,
+      "location": "USA, Canada, USA timezones",
+      "contact_email": "jobs@mitremedia.com",
+      "apply_url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746"
+    },
+    {
+      "company": "Fluence International, Inc.",
+      "title": "Full-Stack Developer",
+      "score": 59,
+      "remote": true,
+      "location": "Worldwide",
+      "contact_email": "techjobs@fluencetraining.com",
+      "apply_url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
+    },
+    {
+      "company": "Ogury",
+      "title": "Client Services Manager",
+      "score": 56,
+      "remote": false,
+      "location": "Cologne",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/ogury/client-services-manager-cologne-144479"
+    },
+    {
+      "company": "capco",
+      "title": "Senior Data Scientist",
+      "score": 56,
+      "remote": false,
+      "location": "",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/capco/senior-data-scientist-425566"
+    },
+    {
+      "company": "YNAB",
+      "title": "Relentlessly Curious Payments Operations Specialist",
+      "score": 56,
+      "remote": true,
+      "location": "USA",
+      "contact_email": "accommodations@ynab.com",
+      "apply_url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220"
+    }
+  ],
   "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
   "preferred_contact": "WhatsApp or e-mail"
 }
