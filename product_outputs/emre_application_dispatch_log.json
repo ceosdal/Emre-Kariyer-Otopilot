@@ -1,4 +1,95 @@
 {
-  "generated_at": "2026-12-25T19:31:18.634733+00:00",
-  "applications": []
+  "generated_at": "2026-12-25T19:54:41.224684+00:00",
+  "applications": [
+    {
+      "job_id": "0e2c92f40d05ef",
+      "company": "Indeed Türkiye",
+      "title": "Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 81,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "80fc556b99e944",
+      "company": "ShyftOff",
+      "title": "Customer Service Representative",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 61,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "10e9659e319ee5",
+      "company": "Credit Wellness, LLC",
+      "title": "Inside Sales Contractor",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 53,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "4f4bb16249ff9a",
+      "company": "Indeed Türkiye",
+      "title": "Gebze Yetiştirilmek Üzere Personel İlanları",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 52,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "2f3a6591f62e49",
+      "company": "İŞKUR E-Şube",
+      "title": "İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 48,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "a9dac5a05e6e39",
+      "company": "Checkatrade",
+      "title": "Trade Support Associate",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "ede5e86ac87b41",
+      "company": "via",
+      "title": "Business Development Working Student (German-speaking)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 40,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "3c15a5f4018dba",
+      "company": "Modal",
+      "title": "GTM Associate",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 39,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "ca2f447afb622d",
+      "company": "SwissPeak Partners GmbH",
+      "title": "Business Analyst, Client Data and Onboarding",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 37,
+      "resume_attached": true,
+      "apply_threshold": 55
+    }
+  ]
 }
