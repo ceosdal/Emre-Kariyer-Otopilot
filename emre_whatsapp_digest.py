@@ -93,7 +93,7 @@ def parse_is_hot(date_val) -> bool:
 
 def is_allowed(company: str, title: str, loc: str, url: str) -> bool:
     blob = f"{company} {title} {loc} {url}".lower()
-    if any(dom in url.lower() for dom in ("arbeitnow.fr/", "arbeitnow.ch/", "arbeitnow.de/")):
+    if any(dom in url.lower() for dom in ("arbeitnow.fr/", "arbeitnow.ch/", "arbeitnow.de/", "arbeitnow.nl/", "arbeitnow.co.uk/")):
         return False
     if any(term in blob for term in EXCLUDED_TERMS):
         return False
@@ -290,3 +290,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
