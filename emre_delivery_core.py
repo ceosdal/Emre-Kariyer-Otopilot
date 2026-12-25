@@ -1,4 +1,4 @@
-from __future__ import annotations
+﻿from __future__ import annotations
 
 import csv
 import json
@@ -131,7 +131,8 @@ def send_email(to_email: str, subject: str, body: str, attachments: list[tuple[s
             server.login(user, password)
             server.send_message(msg)
         return True
-    except Exception:
+    except Exception as exc:
+        print(f"[delivery] SMTP send error to {to_email}: {exc}")
         return False
 
 
@@ -251,3 +252,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+

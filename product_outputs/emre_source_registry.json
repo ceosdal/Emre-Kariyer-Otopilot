@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "source": "arbeitnow",
+    "discovered_at": "2026-12-25T19:36:05.707135+00:00"
+  },
+  {
+    "source": "remotive",
+    "discovered_at": "2026-12-25T19:36:05.707150+00:00"
+  }
+]
