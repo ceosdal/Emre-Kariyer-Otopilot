@@ -14,7 +14,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_application",
-    "generated_at": "2026-12-25T20:45:53.128066+00:00"
+    "generated_at": "2026-12-25T21:01:19.248848+00:00"
   },
   {
     "job_id": "80fc556b99e944",
@@ -31,7 +31,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-25T20:45:53.128084+00:00"
+    "generated_at": "2026-12-25T21:01:19.248867+00:00"
   },
   {
     "job_id": "10e9659e319ee5",
@@ -48,7 +48,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-25T20:45:53.128091+00:00"
+    "generated_at": "2026-12-25T21:01:19.248871+00:00"
   },
   {
     "job_id": "4f4bb16249ff9a",
@@ -65,7 +65,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-25T20:45:53.128095+00:00"
+    "generated_at": "2026-12-25T21:01:19.248874+00:00"
   },
   {
     "job_id": "2f3a6591f62e49",
@@ -82,7 +82,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-25T20:45:53.128101+00:00"
+    "generated_at": "2026-12-25T21:01:19.248876+00:00"
   },
   {
     "job_id": "a9dac5a05e6e39",
@@ -99,7 +99,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-25T20:45:53.128105+00:00"
+    "generated_at": "2026-12-25T21:01:19.248879+00:00"
   },
   {
     "job_id": "ede5e86ac87b41",
@@ -116,7 +116,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-25T20:45:53.128110+00:00"
+    "generated_at": "2026-12-25T21:01:19.248886+00:00"
   },
   {
     "job_id": "3c15a5f4018dba",
@@ -133,7 +133,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-25T20:45:53.128114+00:00"
+    "generated_at": "2026-12-25T21:01:19.248888+00:00"
   },
   {
     "job_id": "ca2f447afb622d",
@@ -150,6 +150,6 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-25T20:45:53.128118+00:00"
+    "generated_at": "2026-12-25T21:01:19.248890+00:00"
   }
 ]
