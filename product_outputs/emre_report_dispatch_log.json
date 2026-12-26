@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T04:31:12.398023+00:00",
+  "generated_at": "2026-12-26T04:45:53.708305+00:00",
   "report": {
-    "generated_at": "2026-12-26T04:31:12.397324+00:00",
+    "generated_at": "2026-12-26T04:45:53.707766+00:00",
     "candidate": "Emre Coşa",
     "report_sent": false,
     "report_recipient": "cosaemre@gmail.com",
@@ -10,9 +10,9 @@
     "apply_threshold": 55
   },
   "report_meta": {
-    "generated_at": "2026-12-26T04:31:11.740129+00:00",
+    "generated_at": "2026-12-26T04:45:52.947870+00:00",
     "candidate_name": "Emre Coşa",
-    "seen_jobs": 14,
+    "seen_jobs": 11,
     "ready_for_application": 1,
     "top_jobs": [
       {
@@ -70,24 +70,6 @@
         "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/trade-support-associate-lakeside-portsmouth-127038"
       },
       {
-        "company": "Legal 500",
-        "title": "Enterprise AI Product Owner",
-        "score": 43,
-        "remote": false,
-        "location": "London",
-        "contact_email": "",
-        "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-london-426625"
-      },
-      {
-        "company": "Legal 500",
-        "title": "Enterprise AI Product Owner",
-        "score": 43,
-        "remote": false,
-        "location": "Leeds",
-        "contact_email": "",
-        "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-leeds-310310"
-      },
-      {
         "company": "via",
         "title": "Business Development Working Student (German-speaking)",
         "score": 40,
@@ -104,6 +86,24 @@
         "location": "London",
         "contact_email": "",
         "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448"
+      },
+      {
+        "company": "SwissPeak Partners GmbH",
+        "title": "Business Analyst, Client Data and Onboarding",
+        "score": 37,
+        "remote": false,
+        "location": "Genève, Genève, Switzerland",
+        "contact_email": "",
+        "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-client-data-and-onboarding-geneve-243777"
+      },
+      {
+        "company": "Dataleap",
+        "title": "Founders Associate, Growth (Munich Office)",
+        "score": 34,
+        "remote": false,
+        "location": "Munich",
+        "contact_email": "",
+        "apply_url": "https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277"
       }
     ],
     "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",

@@ -1,8 +1,8 @@
 # Emre Daily Career Report
 
-- Generated: 2026-12-26T04:31:11.740129+00:00
+- Generated: 2026-12-26T04:45:52.947870+00:00
 - Candidate: Emre Coşa
-- Jobs seen: 14
+- Jobs seen: 11
 - Ready for application: 1
 - Communication note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
@@ -13,7 +13,7 @@
 - Indeed Türkiye — Gebze Yetiştirilmek Üzere Personel İlanları | Score: 52 | Remote: False | Location: Gebze / Kocaeli
 - İŞKUR E-Şube — İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar) | Score: 48 | Remote: False | Location: İstanbul Anadolu
 - Checkatrade — Trade Support Associate | Score: 43 | Remote: False | Location: Lakeside Portsmouth
-- Legal 500 — Enterprise AI Product Owner | Score: 43 | Remote: False | Location: London
-- Legal 500 — Enterprise AI Product Owner | Score: 43 | Remote: False | Location: Leeds
 - via — Business Development Working Student (German-speaking) | Score: 40 | Remote: False | Location: Berlin
 - Modal — GTM Associate | Score: 39 | Remote: False | Location: London
+- SwissPeak Partners GmbH — Business Analyst, Client Data and Onboarding | Score: 37 | Remote: False | Location: Genève, Genève, Switzerland
+- Dataleap — Founders Associate, Growth (Munich Office) | Score: 34 | Remote: False | Location: Munich
