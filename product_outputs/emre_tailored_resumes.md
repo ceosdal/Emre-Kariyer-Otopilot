@@ -1,4 +1,4 @@
-# Emre Coşa - İlana Özel ATS Özgeçmişleri (15 Adet)
+# Emre Coşa - İlana Özel ATS Özgeçmişleri (16 Adet)
 
 ---
 **Başvuru Linki:** https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html
@@ -448,6 +448,41 @@ Müşteri İlişkileri, Etkili İletişim, Problem Çözme, Hızlı Tempo Yönet
 ## Diğer Deneyimler
 - KARACA - Montaj Personeli
 - Norse Shipyard - Teknik Personel
+- Seltas Shipyard - Tersane İşçisi
+- Sak Denizcilik - Teknik Personel
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
+**Başvuru Linki:** https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844
+
+# Emre Coşa
+**Growth Strategist Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Lio bünyesindeki Growth Strategist pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Growth, Strategist
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Protokol, zaman yönetimi, rota planlama ve gizlilik)
+- KARACA - Montaj Personeli (Operasyonel düzen, ekip koordinasyonu ve iş takibi)
+- Norse Shipyard - Teknik Personel (Saha operasyonlarında disiplin ve raporlama)
+
+## Diğer Deneyimler
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
 - Seltas Shipyard - Tersane İşçisi
 - Sak Denizcilik - Teknik Personel
 

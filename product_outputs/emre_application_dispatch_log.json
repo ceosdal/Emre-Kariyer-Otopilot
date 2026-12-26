@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:15:53.578411+00:00",
+  "generated_at": "2026-12-26T16:31:11.130627+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -128,6 +128,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 37,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "504e3d5a877744",
+      "company": "Lio",
+      "title": "Growth Strategist",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 35,
       "resume_attached": true,
       "apply_threshold": 55
     },

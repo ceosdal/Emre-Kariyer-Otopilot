@@ -525,21 +525,6 @@
     "snippet": "About Lio At Lio, we're building the world's first multi-agent AI platform for enterprise procurement. Backed by Y Combinator (S23) and a16z, we're transforming how global enterprises manage their procurement processes through intelligent AI agents. We're look"
   },
   {
-    "job_id": "504e3d5a877744",
-    "title": "Growth Strategist",
-    "company": "Lio",
-    "location": "Munich Office",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844",
-    "contact_email": "",
-    "snippet": "About Lio Some of the most sophisticated things humanity has ever built — aircraft, automobiles, semiconductor fabrication plants — depend on people making thousands of interconnected procurement decisions every day. Yet much of this work is still done through"
-  },
-  {
     "job_id": "3a9b15a2630c43",
     "title": "Creator Partnerships (Independent Contractor Engagement)",
     "company": "Agentio",
@@ -613,21 +598,6 @@
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/orasio/junior-technical-customer-success-paris-327361",
     "contact_email": "",
     "snippet": "About Orasio Orasio builds cutting-edge solutions that automatically detect situations of interest in video streams. Powered by advanced AI models trained to extract actionable insights from imagery, our technology is designed to be deployed within both existi"
-  },
-  {
-    "job_id": "fdd270a16a5db3",
-    "title": "Technical Product Owner",
-    "company": "Odaseva",
-    "location": "Paris",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.fr/jobs/companies/odaseva/technical-product-owner-paris-427306",
-    "apply_url": "https://www.arbeitnow.fr/jobs/companies/odaseva/technical-product-owner-paris-427306",
-    "contact_email": "",
-    "snippet": "Odaseva provides enterprise data management and security solutions that help organizations exercise sovereignty over their critical data. Companies representing 10% of global market capitalization trust Odaseva, including Schneider Electric, Volkswagen and Rob"
   },
   {
     "job_id": "99938209768f23",
@@ -778,21 +748,6 @@
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/lyric/forward-deployed-solution-strategist-netherlands-amsterdam-164196",
     "contact_email": "",
     "snippet": "About the Company Why We Built Lyric: Supply chains are more critical and complex than ever. Every day, large enterprises navigate trillions of possible decisions that could impact the bottom line. Powerful algorithms and AI can address these problems, yet mos"
-  },
-  {
-    "job_id": "6bb66837ad253c",
-    "title": "UX Researcher",
-    "company": "Teampicnic",
-    "location": "Amsterdam",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/ux-researcher-amsterdam-387061",
-    "apply_url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/ux-researcher-amsterdam-387061",
-    "contact_email": "",
-    "snippet": "<section class=\"section vacancy-detail-intro-section\"> <div class=\"section-inner\"> <div class=\"entry-intro\"> <section class=\"section vacancy-detail-intro-section\"> <h2><strong>In a nutshell&nbsp;</strong></h2> <p>As a UX researcher on Picnic's <a href=\"https:/"
   },
   {
     "job_id": "4444fd73110c6a",
@@ -1123,6 +1078,51 @@
     "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
     "contact_email": "",
     "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
+  },
+  {
+    "job_id": "504e3d5a877744",
+    "title": "Growth Strategist",
+    "company": "Lio",
+    "location": "Munich Office",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844",
+    "contact_email": "",
+    "snippet": "About Lio Some of the most sophisticated things humanity has ever built — aircraft, automobiles, semiconductor fabrication plants — depend on people making thousands of interconnected procurement decisions every day. Yet much of this work is still done through"
+  },
+  {
+    "job_id": "fdd270a16a5db3",
+    "title": "Technical Product Owner",
+    "company": "Odaseva",
+    "location": "Paris",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.fr/jobs/companies/odaseva/technical-product-owner-paris-427306",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/odaseva/technical-product-owner-paris-427306",
+    "contact_email": "",
+    "snippet": "Odaseva provides enterprise data management and security solutions that help organizations exercise sovereignty over their critical data. Companies representing 10% of global market capitalization trust Odaseva, including Schneider Electric, Volkswagen and Rob"
+  },
+  {
+    "job_id": "6bb66837ad253c",
+    "title": "UX Researcher",
+    "company": "Teampicnic",
+    "location": "Amsterdam",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/ux-researcher-amsterdam-387061",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/ux-researcher-amsterdam-387061",
+    "contact_email": "",
+    "snippet": "<section class=\"section vacancy-detail-intro-section\"> <div class=\"section-inner\"> <div class=\"entry-intro\"> <section class=\"section vacancy-detail-intro-section\"> <h2><strong>In a nutshell&nbsp;</strong></h2> <p>As a UX researcher on Picnic's <a href=\"https:/"
   },
   {
     "job_id": "ca17f6a9c37157",
