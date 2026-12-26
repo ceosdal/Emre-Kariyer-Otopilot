@@ -750,6 +750,21 @@
     "snippet": "About the Company Why We Built Lyric: Supply chains are more critical and complex than ever. Every day, large enterprises navigate trillions of possible decisions that could impact the bottom line. Powerful algorithms and AI can address these problems, yet mos"
   },
   {
+    "job_id": "504e3d5a877744",
+    "title": "Growth Strategist",
+    "company": "Lio",
+    "location": "Munich Office",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844",
+    "contact_email": "",
+    "snippet": "About Lio Some of the most sophisticated things humanity has ever built — aircraft, automobiles, semiconductor fabrication plants — depend on people making thousands of interconnected procurement decisions every day. Yet much of this work is still done through"
+  },
+  {
     "job_id": "4444fd73110c6a",
     "title": "Praktikum Go-To-Market-Strategy & Product Strategy (x/f/m)",
     "company": "Doctolib",
@@ -855,19 +870,19 @@
     "snippet": "Powering Great Work We started as the place to find a trusted trade. Now, as we shape the future of home improvement, we're building the tech to transform that landscape for everyone - better products, smarter data, AI where it actually helps - so trades can s"
   },
   {
-    "job_id": "af52663d595790",
-    "title": "Enterprise AI Product Owner",
-    "company": "Legal 500",
-    "location": "London",
+    "job_id": "fdd270a16a5db3",
+    "title": "Technical Product Owner",
+    "company": "Odaseva",
+    "location": "Paris",
     "remote": false,
     "currency": "TRY",
     "salary_min": "",
     "salary_max": "",
     "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-london-426625",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-london-426625",
+    "url": "https://www.arbeitnow.fr/jobs/companies/odaseva/technical-product-owner-paris-427306",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/odaseva/technical-product-owner-paris-427306",
     "contact_email": "",
-    "snippet": "About Legal 500 Legal 500 is a global legal market research, data and intelligence business. Our research helps corporate clients make informed decisions about legal representation and gives law firms insight into their market position, performance, and client"
+    "snippet": "Odaseva provides enterprise data management and security solutions that help organizations exercise sovereignty over their critical data. Companies representing 10% of global market capitalization trust Odaseva, including Schneider Electric, Volkswagen and Rob"
   },
   {
     "job_id": "1fe7e016842ad9",
@@ -945,19 +960,19 @@
     "snippet": "For a consulting company serving the Swiss financial sector, we are looking for a Business Analyst with experience in private banking and client onboarding. This position suits someone who understands complex client and account structures and can communicate b"
   },
   {
-    "job_id": "8bdd156384a6bc",
-    "title": "Product Designer (UI/UX)",
-    "company": "Bjak",
-    "location": "Switzerland",
+    "job_id": "6bb66837ad253c",
+    "title": "UX Researcher",
+    "company": "Teampicnic",
+    "location": "Amsterdam",
     "remote": false,
     "currency": "TRY",
     "salary_min": "",
     "salary_max": "",
     "source": "arbeitnow",
-    "url": "https://www.arbeitnow.ch/jobs/companies/bjak/product-designer-ui-ux-zurich-277695",
-    "apply_url": "https://www.arbeitnow.ch/jobs/companies/bjak/product-designer-ui-ux-zurich-277695",
+    "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/ux-researcher-amsterdam-387061",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/ux-researcher-amsterdam-387061",
     "contact_email": "",
-    "snippet": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible onli"
+    "snippet": "<section class=\"section vacancy-detail-intro-section\"> <div class=\"section-inner\"> <div class=\"entry-intro\"> <section class=\"section vacancy-detail-intro-section\"> <h2><strong>In a nutshell&nbsp;</strong></h2> <p>As a UX researcher on Picnic's <a href=\"https:/"
   },
   {
     "job_id": "cbd9a1eb0763de",
@@ -1080,49 +1095,34 @@
     "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
   },
   {
-    "job_id": "504e3d5a877744",
-    "title": "Growth Strategist",
-    "company": "Lio",
-    "location": "Munich Office",
+    "job_id": "af52663d595790",
+    "title": "Enterprise AI Product Owner",
+    "company": "Legal 500",
+    "location": "London",
     "remote": false,
     "currency": "TRY",
     "salary_min": "",
     "salary_max": "",
     "source": "arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-london-426625",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-london-426625",
     "contact_email": "",
-    "snippet": "About Lio Some of the most sophisticated things humanity has ever built — aircraft, automobiles, semiconductor fabrication plants — depend on people making thousands of interconnected procurement decisions every day. Yet much of this work is still done through"
+    "snippet": "About Legal 500 Legal 500 is a global legal market research, data and intelligence business. Our research helps corporate clients make informed decisions about legal representation and gives law firms insight into their market position, performance, and client"
   },
   {
-    "job_id": "fdd270a16a5db3",
-    "title": "Technical Product Owner",
-    "company": "Odaseva",
-    "location": "Paris",
+    "job_id": "8bdd156384a6bc",
+    "title": "Product Designer (UI/UX)",
+    "company": "Bjak",
+    "location": "Switzerland",
     "remote": false,
     "currency": "TRY",
     "salary_min": "",
     "salary_max": "",
     "source": "arbeitnow",
-    "url": "https://www.arbeitnow.fr/jobs/companies/odaseva/technical-product-owner-paris-427306",
-    "apply_url": "https://www.arbeitnow.fr/jobs/companies/odaseva/technical-product-owner-paris-427306",
+    "url": "https://www.arbeitnow.ch/jobs/companies/bjak/product-designer-ui-ux-zurich-277695",
+    "apply_url": "https://www.arbeitnow.ch/jobs/companies/bjak/product-designer-ui-ux-zurich-277695",
     "contact_email": "",
-    "snippet": "Odaseva provides enterprise data management and security solutions that help organizations exercise sovereignty over their critical data. Companies representing 10% of global market capitalization trust Odaseva, including Schneider Electric, Volkswagen and Rob"
-  },
-  {
-    "job_id": "6bb66837ad253c",
-    "title": "UX Researcher",
-    "company": "Teampicnic",
-    "location": "Amsterdam",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/ux-researcher-amsterdam-387061",
-    "apply_url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/ux-researcher-amsterdam-387061",
-    "contact_email": "",
-    "snippet": "<section class=\"section vacancy-detail-intro-section\"> <div class=\"section-inner\"> <div class=\"entry-intro\"> <section class=\"section vacancy-detail-intro-section\"> <h2><strong>In a nutshell&nbsp;</strong></h2> <p>As a UX researcher on Picnic's <a href=\"https:/"
+    "snippet": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible onli"
   },
   {
     "job_id": "ca17f6a9c37157",

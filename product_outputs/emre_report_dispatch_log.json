@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T16:31:11.130946+00:00",
+  "generated_at": "2026-12-26T16:46:04.236083+00:00",
   "report": {
-    "generated_at": "2026-12-26T16:31:11.130421+00:00",
+    "generated_at": "2026-12-26T16:46:04.235662+00:00",
     "candidate": "Emre Coşa",
     "report_sent": false,
     "report_recipient": "cosaemre@gmail.com",
@@ -10,7 +10,7 @@
     "apply_threshold": 55
   },
   "report_meta": {
-    "generated_at": "2026-12-26T16:31:10.648207+00:00",
+    "generated_at": "2026-12-26T16:46:03.821919+00:00",
     "candidate_name": "Emre Coşa",
     "seen_jobs": 16,
     "ready_for_application": 1,
@@ -74,6 +74,15 @@
         "title": "Enterprise AI Product Owner",
         "score": 43,
         "remote": false,
+        "location": "London",
+        "contact_email": "",
+        "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-london-426625"
+      },
+      {
+        "company": "Legal 500",
+        "title": "Enterprise AI Product Owner",
+        "score": 43,
+        "remote": false,
         "location": "Leeds",
         "contact_email": "",
         "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-leeds-310310"
@@ -95,15 +104,6 @@
         "location": "Munich",
         "contact_email": "",
         "apply_url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-innovation-partner-munich-404256"
-      },
-      {
-        "company": "Xdesign",
-        "title": "Learning / Instructional Designer, AI Enablement",
-        "score": 39,
-        "remote": false,
-        "location": "",
-        "contact_email": "",
-        "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/learning-instructional-designer-ai-enablement-265302"
       }
     ],
     "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",

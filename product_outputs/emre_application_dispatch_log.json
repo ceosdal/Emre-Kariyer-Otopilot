@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:31:11.130627+00:00",
+  "generated_at": "2026-12-26T16:46:04.235816+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -55,6 +55,16 @@
       "job_id": "a9dac5a05e6e39",
       "company": "Checkatrade",
       "title": "Trade Support Associate",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "af52663d595790",
+      "company": "Legal 500",
+      "title": "Enterprise AI Product Owner",
       "status": "skipped",
       "contact_email": "",
       "score": 43,
@@ -128,16 +138,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 37,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "504e3d5a877744",
-      "company": "Lio",
-      "title": "Growth Strategist",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 35,
       "resume_attached": true,
       "apply_threshold": 55
     },

@@ -1,6 +1,6 @@
 # Emre Daily Career Report
 
-- Generated: 2026-12-26T16:31:10.648207+00:00
+- Generated: 2026-12-26T16:46:03.821919+00:00
 - Candidate: Emre Coşa
 - Jobs seen: 16
 - Ready for application: 1
@@ -13,7 +13,7 @@
 - Indeed Türkiye — Gebze Yetiştirilmek Üzere Personel İlanları | Score: 52 | Remote: False | Location: Gebze / Kocaeli
 - İŞKUR E-Şube — İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar) | Score: 48 | Remote: False | Location: İstanbul Anadolu
 - Checkatrade — Trade Support Associate | Score: 43 | Remote: False | Location: Lakeside Portsmouth
+- Legal 500 — Enterprise AI Product Owner | Score: 43 | Remote: False | Location: London
 - Legal 500 — Enterprise AI Product Owner | Score: 43 | Remote: False | Location: Leeds
 - Harvey — GTM Systems Administrator, EMEA | Score: 41 | Remote: False | Location: London
 - Harvey — Legal Innovation Partner, Munich | Score: 39 | Remote: False | Location: Munich
-- Xdesign — Learning / Instructional Designer, AI Enablement | Score: 39 | Remote: False | Location:
