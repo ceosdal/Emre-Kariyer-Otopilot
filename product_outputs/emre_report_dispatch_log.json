@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T22:45:52.683294+00:00",
+  "generated_at": "2026-12-26T23:01:14.895441+00:00",
   "report": {
-    "generated_at": "2026-12-26T22:45:52.682623+00:00",
+    "generated_at": "2026-12-26T23:01:14.894962+00:00",
     "candidate": "Emre Coşa",
     "report_sent": false,
     "report_recipient": "cosaemre@gmail.com",
@@ -10,9 +10,9 @@
     "apply_threshold": 55
   },
   "report_meta": {
-    "generated_at": "2026-12-26T22:45:52.130378+00:00",
+    "generated_at": "2026-12-26T23:01:14.317083+00:00",
     "candidate_name": "Emre Coşa",
-    "seen_jobs": 16,
+    "seen_jobs": 17,
     "ready_for_application": 1,
     "top_jobs": [
       {
@@ -61,6 +61,15 @@
         "apply_url": "https://tr.indeed.com/q-yetistirilmek-uzere-personel-l-gebze-is-ilanlari.html"
       },
       {
+        "company": "Circuithub",
+        "title": "Group Financial Accountant",
+        "score": 50,
+        "remote": false,
+        "location": "UK",
+        "contact_email": "",
+        "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/circuithub/group-financial-accountant-uk-36171"
+      },
+      {
         "company": "İŞKUR E-Şube",
         "title": "İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar)",
         "score": 48,
@@ -95,15 +104,6 @@
         "location": "Leeds",
         "contact_email": "",
         "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-leeds-310310"
-      },
-      {
-        "company": "Harvey",
-        "title": "GTM Systems Administrator, EMEA",
-        "score": 41,
-        "remote": false,
-        "location": "London",
-        "contact_email": "",
-        "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/harvey/gtm-systems-administrator-emea-london-427710"
       }
     ],
     "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",

@@ -135,6 +135,21 @@
     "snippet": "About Dataleap Dataleap is the agentic operating system for the enterprise: a coding agent for business users. With Dataleap, teams build, scale and manage agentic systems, where agents, apps and chat work as one connected system. Agents do the grunt work, and"
   },
   {
+    "job_id": "0032743d3bae9b",
+    "title": "Group Financial Accountant",
+    "company": "Circuithub",
+    "location": "UK",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/circuithub/group-financial-accountant-uk-36171",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/circuithub/group-financial-accountant-uk-36171",
+    "contact_email": "",
+    "snippet": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world o"
+  },
+  {
     "job_id": "431c5c01ddf0c8",
     "title": "HR Operations Executive",
     "company": "Bjak",
@@ -238,21 +253,6 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/attio/sales-development-representative-london-140906",
     "contact_email": "",
     "snippet": "Attio is the CRM for agentic revenue. Designed for the most ambitious go-to-market teams, it gives companies the power to understand every customer, automate at scale, and build their go-to-market motion exactly as they need. We've raised $116M from some of th"
-  },
-  {
-    "job_id": "b5b56f23317fdf",
-    "title": "Graduate Partnership Executive",
-    "company": "Fosphamarketing",
-    "location": "London",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/fosphamarketing/graduate-partnership-executive-london-248173",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/fosphamarketing/graduate-partnership-executive-london-248173",
-    "contact_email": "",
-    "snippet": "<p><strong>About us</strong></p> <p>Fospha is the measurement system enterprise retail and ecommerce brands run their business on. We give marketing teams one clear, daily view of what's actually working — across every channel and everywhere they sell, from th"
   },
   {
     "job_id": "caaf7783e7cba1",
@@ -538,6 +538,21 @@
     "apply_url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
     "contact_email": "",
     "snippet": "sensmore is a Berlin/Potsdam-based robotics startup delivering production-proven automation for industries where the world’s raw materials are extracted, moved, and processed. Its automation system transforms heavy machines into intelligent, automated robots p"
+  },
+  {
+    "job_id": "b5b56f23317fdf",
+    "title": "Graduate Partnership Executive",
+    "company": "Fosphamarketing",
+    "location": "London",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/fosphamarketing/graduate-partnership-executive-london-248173",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/fosphamarketing/graduate-partnership-executive-london-248173",
+    "contact_email": "",
+    "snippet": "<p><strong>About us</strong></p> <p>Fospha is the measurement system enterprise retail and ecommerce brands run their business on. We give marketing teams one clear, daily view of what's actually working — across every channel and everywhere they sell, from th"
   },
   {
     "job_id": "7f0a4659eb8b03",

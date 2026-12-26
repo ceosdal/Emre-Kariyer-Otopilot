@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:45:52.682917+00:00",
+  "generated_at": "2026-12-26T23:01:14.895174+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -48,6 +48,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 52,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "0032743d3bae9b",
+      "company": "Circuithub",
+      "title": "Group Financial Accountant",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 50,
       "resume_attached": true,
       "apply_threshold": 55
     },
