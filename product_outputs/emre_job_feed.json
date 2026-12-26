@@ -765,21 +765,6 @@
     "snippet": "Are you passionate about making a real impact on our planet? Sunrock is on a mission to harness solar energy for a brighter, cleaner future! About Sunrock Sunrock isn't just another company; we're a vision in action. With a young spirit and a wealth of experie"
   },
   {
-    "job_id": "0f3f88dd37d97c",
-    "title": "Forward Deployed Solution Strategist (Netherlands)",
-    "company": "Lyric",
-    "location": "Amsterdam",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.nl/jobs/companies/lyric/forward-deployed-solution-strategist-netherlands-amsterdam-164196",
-    "apply_url": "https://www.arbeitnow.nl/jobs/companies/lyric/forward-deployed-solution-strategist-netherlands-amsterdam-164196",
-    "contact_email": "",
-    "snippet": "About the Company Why We Built Lyric: Supply chains are more critical and complex than ever. Every day, large enterprises navigate trillions of possible decisions that could impact the bottom line. Powerful algorithms and AI can address these problems, yet mos"
-  },
-  {
     "job_id": "9117e4d032a386",
     "title": "SAP Ariba Expert – AI Procurement Integration (all genders)",
     "company": "Lio",
@@ -1123,6 +1108,21 @@
     "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
     "contact_email": "",
     "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
+  },
+  {
+    "job_id": "0f3f88dd37d97c",
+    "title": "Forward Deployed Solution Strategist (Netherlands)",
+    "company": "Lyric",
+    "location": "Amsterdam",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.nl/jobs/companies/lyric/forward-deployed-solution-strategist-netherlands-amsterdam-164196",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/lyric/forward-deployed-solution-strategist-netherlands-amsterdam-164196",
+    "contact_email": "",
+    "snippet": "About the Company Why We Built Lyric: Supply chains are more critical and complex than ever. Every day, large enterprises navigate trillions of possible decisions that could impact the bottom line. Powerful algorithms and AI can address these problems, yet mos"
   },
   {
     "job_id": "45bc3ffb09a545",
