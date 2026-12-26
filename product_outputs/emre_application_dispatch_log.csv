@@ -1,12 +1,12 @@
 job_id,company,title,score,contact_email,status,auto_apply,dry_run,sent,generated_at,resume_attached,apply_threshold
-0e2c92f40d05ef,Indeed Türkiye,Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları,81,,skipped,True,False,False,2026-12-26T02:15:57.242721+00:00,True,55
-80fc556b99e944,ShyftOff,Customer Service Representative,61,,skipped,True,False,False,2026-12-26T02:15:57.242739+00:00,True,55
-10e9659e319ee5,"Credit Wellness, LLC",Inside Sales Contractor,53,,skipped,True,False,False,2026-12-26T02:15:57.242748+00:00,True,55
-4f4bb16249ff9a,Indeed Türkiye,Gebze Yetiştirilmek Üzere Personel İlanları,52,,skipped,True,False,False,2026-12-26T02:15:57.242756+00:00,True,55
-2f3a6591f62e49,İŞKUR E-Şube,İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar),48,,skipped,True,False,False,2026-12-26T02:15:57.242764+00:00,True,55
-a9dac5a05e6e39,Checkatrade,Trade Support Associate,43,,skipped,True,False,False,2026-12-26T02:15:57.242770+00:00,True,55
-ede5e86ac87b41,via,Business Development Working Student (German-speaking),40,,skipped,True,False,False,2026-12-26T02:15:57.242776+00:00,True,55
-3c15a5f4018dba,Modal,GTM Associate,39,,skipped,True,False,False,2026-12-26T02:15:57.242781+00:00,True,55
-ca2f447afb622d,SwissPeak Partners GmbH,"Business Analyst, Client Data and Onboarding",37,,skipped,True,False,False,2026-12-26T02:15:57.242788+00:00,True,55
-3a421f392e9670,Dataleap,"Founders Associate, Growth (Munich Office)",34,,skipped,True,False,False,2026-12-26T02:15:57.242794+00:00,True,55
-bd3436e5e7425e,Informadis,Administrateur système réseau/Administratrice système réseau,34,,skipped,True,False,False,2026-12-26T02:15:57.242800+00:00,True,55
+0e2c92f40d05ef,Indeed Türkiye,Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları,81,,skipped,True,False,False,2026-12-26T02:31:04.804508+00:00,True,55
+80fc556b99e944,ShyftOff,Customer Service Representative,61,,skipped,True,False,False,2026-12-26T02:31:04.804525+00:00,True,55
+10e9659e319ee5,"Credit Wellness, LLC",Inside Sales Contractor,53,,skipped,True,False,False,2026-12-26T02:31:04.804531+00:00,True,55
+4f4bb16249ff9a,Indeed Türkiye,Gebze Yetiştirilmek Üzere Personel İlanları,52,,skipped,True,False,False,2026-12-26T02:31:04.804535+00:00,True,55
+2f3a6591f62e49,İŞKUR E-Şube,İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar),48,,skipped,True,False,False,2026-12-26T02:31:04.804540+00:00,True,55
+a9dac5a05e6e39,Checkatrade,Trade Support Associate,43,,skipped,True,False,False,2026-12-26T02:31:04.804544+00:00,True,55
+ede5e86ac87b41,via,Business Development Working Student (German-speaking),40,,skipped,True,False,False,2026-12-26T02:31:04.804547+00:00,True,55
+3c15a5f4018dba,Modal,GTM Associate,39,,skipped,True,False,False,2026-12-26T02:31:04.804551+00:00,True,55
+ca2f447afb622d,SwissPeak Partners GmbH,"Business Analyst, Client Data and Onboarding",37,,skipped,True,False,False,2026-12-26T02:31:04.804554+00:00,True,55
+3a421f392e9670,Dataleap,"Founders Associate, Growth (Munich Office)",34,,skipped,True,False,False,2026-12-26T02:31:04.804558+00:00,True,55
+bd3436e5e7425e,Informadis,Administrateur système réseau/Administratrice système réseau,34,,skipped,True,False,False,2026-12-26T02:31:04.804562+00:00,True,55
