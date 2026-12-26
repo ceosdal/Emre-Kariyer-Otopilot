@@ -1,15 +1,16 @@
 job_id,company,title,score,contact_email,status,auto_apply,dry_run,sent,generated_at,resume_attached,apply_threshold
-0e2c92f40d05ef,Indeed Türkiye,Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları,81,,skipped,True,False,False,2026-12-26T13:31:04.316314+00:00,True,55
-80fc556b99e944,ShyftOff,Customer Service Representative,61,,skipped,True,False,False,2026-12-26T13:31:04.316334+00:00,True,55
-10e9659e319ee5,"Credit Wellness, LLC",Inside Sales Contractor,53,,skipped,True,False,False,2026-12-26T13:31:04.316339+00:00,True,55
-4f4bb16249ff9a,Indeed Türkiye,Gebze Yetiştirilmek Üzere Personel İlanları,52,,skipped,True,False,False,2026-12-26T13:31:04.316343+00:00,True,55
-2f3a6591f62e49,İŞKUR E-Şube,İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar),48,,skipped,True,False,False,2026-12-26T13:31:04.316346+00:00,True,55
-a9dac5a05e6e39,Checkatrade,Trade Support Associate,43,,skipped,True,False,False,2026-12-26T13:31:04.316352+00:00,True,55
-644279d2c2fb54,Harvey,"GTM Systems Administrator, EMEA",41,,skipped,True,False,False,2026-12-26T13:31:04.316354+00:00,True,55
-3f1ac9dec9f774,Harvey,"Legal Innovation Partner, Munich",39,,skipped,True,False,False,2026-12-26T13:31:04.316356+00:00,True,55
-7f0a4659eb8b03,Xdesign,"Learning / Instructional Designer, AI Enablement",39,,skipped,True,False,False,2026-12-26T13:31:04.316359+00:00,True,55
-3c15a5f4018dba,Modal,GTM Associate,39,,skipped,True,False,False,2026-12-26T13:31:04.316361+00:00,True,55
-59dbcfdc18cf6a,Mollie,Model Risk Officer,37,,skipped,True,False,False,2026-12-26T13:31:04.316363+00:00,True,55
-ca2f447afb622d,SwissPeak Partners GmbH,"Business Analyst, Client Data and Onboarding",37,,skipped,True,False,False,2026-12-26T13:31:04.316366+00:00,True,55
-3a421f392e9670,Dataleap,"Founders Associate, Growth (Munich Office)",34,,skipped,True,False,False,2026-12-26T13:31:04.316368+00:00,True,55
-bd3436e5e7425e,Informadis,Administrateur système réseau/Administratrice système réseau,34,,skipped,True,False,False,2026-12-26T13:31:04.316371+00:00,True,55
+0e2c92f40d05ef,Indeed Türkiye,Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları,81,,skipped,True,False,False,2026-12-26T13:45:53.441933+00:00,True,55
+80fc556b99e944,ShyftOff,Customer Service Representative,61,,skipped,True,False,False,2026-12-26T13:45:53.441951+00:00,True,55
+10e9659e319ee5,"Credit Wellness, LLC",Inside Sales Contractor,53,,skipped,True,False,False,2026-12-26T13:45:53.441957+00:00,True,55
+4f4bb16249ff9a,Indeed Türkiye,Gebze Yetiştirilmek Üzere Personel İlanları,52,,skipped,True,False,False,2026-12-26T13:45:53.441965+00:00,True,55
+2f3a6591f62e49,İŞKUR E-Şube,İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar),48,,skipped,True,False,False,2026-12-26T13:45:53.441970+00:00,True,55
+a9dac5a05e6e39,Checkatrade,Trade Support Associate,43,,skipped,True,False,False,2026-12-26T13:45:53.441973+00:00,True,55
+ca17f6a9c37157,Legal 500,Enterprise AI Product Owner,43,,skipped,True,False,False,2026-12-26T13:45:53.441977+00:00,True,55
+644279d2c2fb54,Harvey,"GTM Systems Administrator, EMEA",41,,skipped,True,False,False,2026-12-26T13:45:53.441981+00:00,True,55
+3f1ac9dec9f774,Harvey,"Legal Innovation Partner, Munich",39,,skipped,True,False,False,2026-12-26T13:45:53.441985+00:00,True,55
+7f0a4659eb8b03,Xdesign,"Learning / Instructional Designer, AI Enablement",39,,skipped,True,False,False,2026-12-26T13:45:53.441989+00:00,True,55
+3c15a5f4018dba,Modal,GTM Associate,39,,skipped,True,False,False,2026-12-26T13:45:53.441992+00:00,True,55
+59dbcfdc18cf6a,Mollie,Model Risk Officer,37,,skipped,True,False,False,2026-12-26T13:45:53.441995+00:00,True,55
+ca2f447afb622d,SwissPeak Partners GmbH,"Business Analyst, Client Data and Onboarding",37,,skipped,True,False,False,2026-12-26T13:45:53.441999+00:00,True,55
+3a421f392e9670,Dataleap,"Founders Associate, Growth (Munich Office)",34,,skipped,True,False,False,2026-12-26T13:45:53.442005+00:00,True,55
+bd3436e5e7425e,Informadis,Administrateur système réseau/Administratrice système réseau,34,,skipped,True,False,False,2026-12-26T13:45:53.442009+00:00,True,55

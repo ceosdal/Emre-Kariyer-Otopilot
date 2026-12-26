@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T13:31:03.731727+00:00",
+  "generated_at": "2026-12-26T13:45:52.894187+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 14,
+  "seen_jobs": 15,
   "ready_for_application": 1,
   "top_jobs": [
     {
@@ -59,6 +59,15 @@
       "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/trade-support-associate-lakeside-portsmouth-127038"
     },
     {
+      "company": "Legal 500",
+      "title": "Enterprise AI Product Owner",
+      "score": 43,
+      "remote": false,
+      "location": "Leeds",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-leeds-310310"
+    },
+    {
       "company": "Harvey",
       "title": "GTM Systems Administrator, EMEA",
       "score": 41,
@@ -84,15 +93,6 @@
       "location": "",
       "contact_email": "",
       "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/learning-instructional-designer-ai-enablement-265302"
-    },
-    {
-      "company": "Modal",
-      "title": "GTM Associate",
-      "score": 39,
-      "remote": false,
-      "location": "London",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448"
     }
   ],
   "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",

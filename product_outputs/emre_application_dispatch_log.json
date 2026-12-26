@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:31:04.316590+00:00",
+  "generated_at": "2026-12-26T13:45:53.442243+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -55,6 +55,16 @@
       "job_id": "a9dac5a05e6e39",
       "company": "Checkatrade",
       "title": "Trade Support Associate",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "ca17f6a9c37157",
+      "company": "Legal 500",
+      "title": "Enterprise AI Product Owner",
       "status": "skipped",
       "contact_email": "",
       "score": 43,
