@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T01:45:54.376059+00:00",
+  "generated_at": "2026-12-26T02:01:15.346707+00:00",
   "report": {
-    "generated_at": "2026-12-26T01:45:54.375422+00:00",
+    "generated_at": "2026-12-26T02:01:15.346215+00:00",
     "candidate": "Emre Coşa",
     "report_sent": false,
     "report_recipient": "cosaemre@gmail.com",
@@ -10,9 +10,9 @@
     "apply_threshold": 55
   },
   "report_meta": {
-    "generated_at": "2026-12-26T01:45:53.805600+00:00",
+    "generated_at": "2026-12-26T02:01:14.620001+00:00",
     "candidate_name": "Emre Coşa",
-    "seen_jobs": 10,
+    "seen_jobs": 11,
     "ready_for_application": 1,
     "top_jobs": [
       {
@@ -97,13 +97,13 @@
         "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-client-data-and-onboarding-geneve-243777"
       },
       {
-        "company": "Informadis",
-        "title": "Administrateur système réseau/Administratrice système réseau",
+        "company": "Dataleap",
+        "title": "Founders Associate, Growth (Munich Office)",
         "score": 34,
         "remote": false,
-        "location": "Les Ulis, Île-de-France, France",
+        "location": "Munich",
         "contact_email": "",
-        "apply_url": "https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372"
+        "apply_url": "https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277"
       }
     ],
     "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
