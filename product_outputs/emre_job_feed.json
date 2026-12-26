@@ -90,6 +90,21 @@
     "snippet": "İŞKUR resmi sisteminde tam zamanlı, sigortalı ve güvenilir lojistik/operasyon açık iş ilanları."
   },
   {
+    "job_id": "1223406bb687ac",
+    "title": "Electrical Systems Designer (all genders)",
+    "company": "væridion",
+    "location": "Munich HQ",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/electrical-systems-designer-all-genders-munich-327423",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/electrical-systems-designer-all-genders-munich-327423",
+    "contact_email": "",
+    "snippet": "Your Mission: As an Electrical Systems Designer, you will join the Vehicle Systems team and contribute to the development and certification of the VÆRIDION Microliners’ Low-Voltage (LV) electrical and avionics systems. Your primary responsibility will be to ma"
+  },
+  {
     "job_id": "3a421f392e9670",
     "title": "Founders Associate, Growth (Munich Office)",
     "company": "Dataleap",
@@ -105,34 +120,19 @@
     "snippet": "About Dataleap Dataleap is the agentic operating system for the enterprise: a coding agent for business users. With Dataleap, teams build, scale and manage agentic systems, where agents, apps and chat work as one connected system. Agents do the grunt work, and"
   },
   {
-    "job_id": "fe72beb51fba3c",
-    "title": "Builder",
-    "company": "Tacto",
-    "location": "Munich",
+    "job_id": "9dbfe7d6e00f5a",
+    "title": "Data Scientist - Measurement, Experimentation & Causal Inference",
+    "company": "sonyinteractiveentertainmentglobal",
+    "location": "London",
     "remote": false,
     "currency": "TRY",
     "salary_min": "",
     "salary_max": "",
     "source": "arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/tacto/builder-munich-447855",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/tacto/builder-munich-447855",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/data-scientist-measurement-experimentation-causal-inference-london-29055",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/data-scientist-measurement-experimentation-causal-inference-london-29055",
     "contact_email": "",
-    "snippet": "Why this role exists Manufacturing is Europe’s backbone, and it’s under pressure. More than half of manufacturing cost is decided in procurement, yet the function still runs on Excel. Tacto is building the intelligence layer between bits and atoms, connecting"
-  },
-  {
-    "job_id": "33071af2677e61",
-    "title": "Robotics Operator - Working Student (20hrs / week)",
-    "company": "Sensmore",
-    "location": "Berlin Office",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
-    "contact_email": "",
-    "snippet": "sensmore is a Berlin/Potsdam-based robotics startup delivering production-proven automation for industries where the world’s raw materials are extracted, moved, and processed. Its automation system transforms heavy machines into intelligent, automated robots p"
+    "snippet": "<div class=\"content-intro\"><p><strong>Why Sony Interactive Entertainment?</strong></p> <p>Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work. Sony Interactive Entertainment (SIE) is the company behind the PlaySt"
   },
   {
     "job_id": "3a9b15a2630c43",
@@ -223,21 +223,6 @@
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/alan/infirmierere-en-sante-au-travail-en-centre-paris-france-142201",
     "contact_email": "",
     "snippet": "🐼 Pourquoi Prévenir Prévenir est un nouveau Service de Prévention et de Santé au Travail Interentreprises (SPSTI) en Île-de-France. Notre ambition est de repenser la santé au travail pour améliorer l'impact sur la vie des salariés et l'expérience des professio"
-  },
-  {
-    "job_id": "e4badb2ada3543",
-    "title": "Doctorant : “Experimental Geomechanics for Induced Seismicity and Control”",
-    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES",
-    "location": "Palaiseau, Île-de-France, France",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.fr/jobs/companies/ecole-nationale-superieure-de-techniques-avancees/doctorant-experimental-geomechanics-for-induced-seismicity-and-control-palaiseau-250359",
-    "apply_url": "https://www.arbeitnow.fr/jobs/companies/ecole-nationale-superieure-de-techniques-avancees/doctorant-experimental-geomechanics-for-induced-seismicity-and-control-palaiseau-250359",
-    "contact_email": "",
-    "snippet": "Contexte : ENSTA est un établissement d’enseignement supérieur et de recherche sous tutelle du ministère des Armées. L’école a pour mission la formation d’élèves ingénieurs civils et militaires, dont les ingénieurs de l'armement et les ingénieurs des études et"
   },
   {
     "job_id": "5633121b33eb98",
@@ -465,6 +450,36 @@
     "snippet": "Ben jij een ervaren systeembeheerder of netwerkbeheerder die verder kijkt dan het dagelijks beheer? Krijg je energie van het oplossen van complexe IT-vraagstukken én het ontwikkelen van nieuwe technische oplossingen? Dan is deze functie bij Priva iets voor jou"
   },
   {
+    "job_id": "fe72beb51fba3c",
+    "title": "Builder",
+    "company": "Tacto",
+    "location": "Munich",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/tacto/builder-munich-447855",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/tacto/builder-munich-447855",
+    "contact_email": "",
+    "snippet": "Why this role exists Manufacturing is Europe’s backbone, and it’s under pressure. More than half of manufacturing cost is decided in procurement, yet the function still runs on Excel. Tacto is building the intelligence layer between bits and atoms, connecting"
+  },
+  {
+    "job_id": "33071af2677e61",
+    "title": "Robotics Operator - Working Student (20hrs / week)",
+    "company": "Sensmore",
+    "location": "Berlin Office",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
+    "contact_email": "",
+    "snippet": "sensmore is a Berlin/Potsdam-based robotics startup delivering production-proven automation for industries where the world’s raw materials are extracted, moved, and processed. Its automation system transforms heavy machines into intelligent, automated robots p"
+  },
+  {
     "job_id": "9117e4d032a386",
     "title": "SAP Ariba Expert – AI Procurement Integration (all genders)",
     "company": "Lio",
@@ -568,6 +583,21 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/trade-support-associate-lakeside-portsmouth-127038",
     "contact_email": "",
     "snippet": "Powering Great Work We started as the place to find a trusted trade. Now, as we shape the future of home improvement, we're building the tech to transform that landscape for everyone - better products, smarter data, AI where it actually helps - so trades can s"
+  },
+  {
+    "job_id": "e4badb2ada3543",
+    "title": "Doctorant : “Experimental Geomechanics for Induced Seismicity and Control”",
+    "company": "ECOLE NATIONALE SUPERIEURE DE TECHNIQUES AVANCEES",
+    "location": "Palaiseau, Île-de-France, France",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.fr/jobs/companies/ecole-nationale-superieure-de-techniques-avancees/doctorant-experimental-geomechanics-for-induced-seismicity-and-control-palaiseau-250359",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/ecole-nationale-superieure-de-techniques-avancees/doctorant-experimental-geomechanics-for-induced-seismicity-and-control-palaiseau-250359",
+    "contact_email": "",
+    "snippet": "Contexte : ENSTA est un établissement d’enseignement supérieur et de recherche sous tutelle du ministère des Armées. L’école a pour mission la formation d’élèves ingénieurs civils et militaires, dont les ingénieurs de l'armement et les ingénieurs des études et"
   },
   {
     "job_id": "e3035d8e87d8d2",
