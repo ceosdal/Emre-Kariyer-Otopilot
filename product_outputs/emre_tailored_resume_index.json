@@ -104,14 +104,6 @@
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/mollie/model-risk-officer-amsterdam-110764"
   },
   {
-    "job_id": "ca2f447afb622d",
-    "title": "Business Analyst, Client Data and Onboarding",
-    "company": "SwissPeak Partners GmbH",
-    "bucket": "customer",
-    "score": 37,
-    "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-client-data-and-onboarding-geneve-243777"
-  },
-  {
     "job_id": "3a421f392e9670",
     "title": "Founders Associate, Growth (Munich Office)",
     "company": "Dataleap",
@@ -126,13 +118,5 @@
     "bucket": "office",
     "score": 34,
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372"
-  },
-  {
-    "job_id": "9117e4d032a386",
-    "title": "SAP Ariba Expert – AI Procurement Integration (all genders)",
-    "company": "Lio",
-    "bucket": "logistics",
-    "score": 31,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/sap-ariba-expert-ai-procurement-integration-all-genders-munich-339774"
   }
 ]
