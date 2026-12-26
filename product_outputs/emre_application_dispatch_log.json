@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:45:50.147541+00:00",
+  "generated_at": "2026-12-26T20:01:15.289659+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -18,6 +18,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 61,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "e065ade4a7e3fd",
+      "company": "The Config Team",
+      "title": "Join our trusted contractor network",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 53,
       "resume_attached": true,
       "apply_threshold": 55
     },

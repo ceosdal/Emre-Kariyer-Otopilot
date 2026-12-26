@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T19:45:49.530518+00:00",
+  "generated_at": "2026-12-26T20:01:14.648972+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 15,
+  "seen_jobs": 16,
   "ready_for_application": 1,
   "top_jobs": [
     {
@@ -21,6 +21,15 @@
       "location": "USA",
       "contact_email": "",
       "apply_url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171"
+    },
+    {
+      "company": "The Config Team",
+      "title": "Join our trusted contractor network",
+      "score": 53,
+      "remote": true,
+      "location": "Remote job",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448"
     },
     {
       "company": "Credit Wellness, LLC",
@@ -84,15 +93,6 @@
       "location": "London",
       "contact_email": "",
       "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/harvey/gtm-systems-administrator-emea-london-427710"
-    },
-    {
-      "company": "Harvey",
-      "title": "Legal Innovation Partner, Munich",
-      "score": 39,
-      "remote": false,
-      "location": "Munich",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-innovation-partner-munich-404256"
     }
   ],
   "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
