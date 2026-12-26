@@ -14,7 +14,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_application",
-    "generated_at": "2026-12-26T04:15:55.115664+00:00",
+    "generated_at": "2026-12-26T04:31:11.740052+00:00",
     "role": "Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları",
     "match_keywords": [
       "Pendik",
@@ -50,7 +50,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-26T04:15:55.115681+00:00",
+    "generated_at": "2026-12-26T04:31:11.740072+00:00",
     "role": "Customer Service Representative",
     "match_keywords": [
       "Customer",
@@ -82,7 +82,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-26T04:15:55.115686+00:00",
+    "generated_at": "2026-12-26T04:31:11.740077+00:00",
     "role": "Inside Sales Contractor",
     "match_keywords": [
       "Inside",
@@ -116,7 +116,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-26T04:15:55.115689+00:00",
+    "generated_at": "2026-12-26T04:31:11.740080+00:00",
     "role": "Gebze Yetiştirilmek Üzere Personel İlanları",
     "match_keywords": [
       "Gebze",
@@ -151,7 +151,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-26T04:15:55.115691+00:00",
+    "generated_at": "2026-12-26T04:31:11.740084+00:00",
     "role": "İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar)",
     "match_keywords": [
       "İstanbul",
@@ -186,7 +186,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-26T04:15:55.115694+00:00",
+    "generated_at": "2026-12-26T04:31:11.740086+00:00",
     "role": "Trade Support Associate",
     "match_keywords": [
       "Trade",
@@ -197,6 +197,72 @@
       "Portsmouth"
     ],
     "fit_summary": "Strong fit for Trade Support Associate because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.",
+    "matched_signals": [],
+    "tailoring_notes": [
+      "Lead with responsibility, punctuality, and team coordination.",
+      "Highlight Pendik, İstanbul proximity where relevant.",
+      "Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited."
+    ]
+  },
+  {
+    "job_id": "af52663d595790",
+    "title": "Enterprise AI Product Owner",
+    "company": "Legal 500",
+    "location": "London",
+    "remote": false,
+    "currency": "TRY",
+    "score": 43,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-london-426625",
+    "contact_email": "",
+    "salary_expectation": "45000 TRY",
+    "contact_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
+    "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
+    "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
+    "status": "queued_for_review",
+    "generated_at": "2026-12-26T04:31:11.740089+00:00",
+    "role": "Enterprise AI Product Owner",
+    "match_keywords": [
+      "Enterprise",
+      "Product",
+      "Owner",
+      "Legal",
+      "500",
+      "London"
+    ],
+    "fit_summary": "Strong fit for Enterprise AI Product Owner because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.",
+    "matched_signals": [],
+    "tailoring_notes": [
+      "Lead with responsibility, punctuality, and team coordination.",
+      "Highlight Pendik, İstanbul proximity where relevant.",
+      "Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited."
+    ]
+  },
+  {
+    "job_id": "ca17f6a9c37157",
+    "title": "Enterprise AI Product Owner",
+    "company": "Legal 500",
+    "location": "Leeds",
+    "remote": false,
+    "currency": "TRY",
+    "score": 43,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-leeds-310310",
+    "contact_email": "",
+    "salary_expectation": "45000 TRY",
+    "contact_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
+    "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
+    "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
+    "status": "queued_for_review",
+    "generated_at": "2026-12-26T04:31:11.740091+00:00",
+    "role": "Enterprise AI Product Owner",
+    "match_keywords": [
+      "Enterprise",
+      "Product",
+      "Owner",
+      "Legal",
+      "500",
+      "Leeds"
+    ],
+    "fit_summary": "Strong fit for Enterprise AI Product Owner because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.",
     "matched_signals": [],
     "tailoring_notes": [
       "Lead with responsibility, punctuality, and team coordination.",
@@ -219,7 +285,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-26T04:15:55.115696+00:00",
+    "generated_at": "2026-12-26T04:31:11.740094+00:00",
     "role": "Business Development Working Student (German-speaking)",
     "match_keywords": [
       "Business",
@@ -254,7 +320,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-26T04:15:55.115698+00:00",
+    "generated_at": "2026-12-26T04:31:11.740097+00:00",
     "role": "GTM Associate",
     "match_keywords": [
       "GTM",
@@ -263,6 +329,42 @@
       "London"
     ],
     "fit_summary": "Strong fit for GTM Associate because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.",
+    "matched_signals": [],
+    "tailoring_notes": [
+      "Lead with responsibility, punctuality, and team coordination.",
+      "Highlight Pendik, İstanbul proximity where relevant.",
+      "Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited."
+    ]
+  },
+  {
+    "job_id": "7b27eaca7a2f85",
+    "title": "Non-Destructive Testing Technician – Level 2",
+    "company": "The Exploration Company",
+    "location": "Munich",
+    "remote": false,
+    "currency": "TRY",
+    "score": 39,
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/non-destructive-testing-technician-level-2-munich-182359",
+    "contact_email": "",
+    "salary_expectation": "45000 TRY",
+    "contact_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
+    "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
+    "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
+    "status": "queued_for_review",
+    "generated_at": "2026-12-26T04:31:11.740099+00:00",
+    "role": "Non-Destructive Testing Technician – Level 2",
+    "match_keywords": [
+      "Non",
+      "Destructive",
+      "Testing",
+      "Technician",
+      "Level",
+      "The",
+      "Exploration",
+      "Company",
+      "Munich"
+    ],
+    "fit_summary": "Strong fit for Non-Destructive Testing Technician – Level 2 because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.",
     "matched_signals": [],
     "tailoring_notes": [
       "Lead with responsibility, punctuality, and team coordination.",
@@ -285,7 +387,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-26T04:15:55.115700+00:00",
+    "generated_at": "2026-12-26T04:31:11.740102+00:00",
     "role": "Business Analyst, Client Data and Onboarding",
     "match_keywords": [
       "Business",
@@ -323,7 +425,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-26T04:15:55.115703+00:00",
+    "generated_at": "2026-12-26T04:31:11.740105+00:00",
     "role": "Founders Associate, Growth (Munich Office)",
     "match_keywords": [
       "Founders",
@@ -356,7 +458,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-26T04:15:55.115705+00:00",
+    "generated_at": "2026-12-26T04:31:11.740107+00:00",
     "role": "Administrateur système réseau/Administratrice système réseau",
     "match_keywords": [
       "Administrateur",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:15:55.713209+00:00",
+  "generated_at": "2026-12-26T04:31:12.397616+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -62,6 +62,26 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "af52663d595790",
+      "company": "Legal 500",
+      "title": "Enterprise AI Product Owner",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "ca17f6a9c37157",
+      "company": "Legal 500",
+      "title": "Enterprise AI Product Owner",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "ede5e86ac87b41",
       "company": "via",
       "title": "Business Development Working Student (German-speaking)",
@@ -75,6 +95,16 @@
       "job_id": "3c15a5f4018dba",
       "company": "Modal",
       "title": "GTM Associate",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 39,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "7b27eaca7a2f85",
+      "company": "The Exploration Company",
+      "title": "Non-Destructive Testing Technician – Level 2",
       "status": "skipped",
       "contact_email": "",
       "score": 39,
