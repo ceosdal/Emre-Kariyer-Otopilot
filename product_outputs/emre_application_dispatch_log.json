@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:15:49.913649+00:00",
+  "generated_at": "2026-12-26T19:31:08.294035+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -158,6 +158,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 34,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "9117e4d032a386",
+      "company": "Lio",
+      "title": "SAP Ariba Expert – AI Procurement Integration (all genders)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 31,
       "resume_attached": true,
       "apply_threshold": 55
     }
