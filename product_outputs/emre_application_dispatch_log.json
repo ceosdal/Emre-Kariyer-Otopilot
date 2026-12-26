@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:16:00.995397+00:00",
+  "generated_at": "2026-12-26T10:45:53.208435+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -62,12 +62,32 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "ede5e86ac87b41",
-      "company": "via",
-      "title": "Business Development Working Student (German-speaking)",
+      "job_id": "644279d2c2fb54",
+      "company": "Harvey",
+      "title": "GTM Systems Administrator, EMEA",
       "status": "skipped",
       "contact_email": "",
-      "score": 40,
+      "score": 41,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "3f1ac9dec9f774",
+      "company": "Harvey",
+      "title": "Legal Innovation Partner, Munich",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 39,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "7f0a4659eb8b03",
+      "company": "Xdesign",
+      "title": "Learning / Instructional Designer, AI Enablement",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 39,
       "resume_attached": true,
       "apply_threshold": 55
     },
@@ -78,6 +98,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 39,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "59dbcfdc18cf6a",
+      "company": "Mollie",
+      "title": "Model Risk Officer",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 37,
       "resume_attached": true,
       "apply_threshold": 55
     },

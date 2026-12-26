@@ -1,8 +1,8 @@
 # Emre Daily Career Report
 
-- Generated: 2026-12-26T07:16:00.413063+00:00
+- Generated: 2026-12-26T10:45:52.524525+00:00
 - Candidate: Emre Coşa
-- Jobs seen: 11
+- Jobs seen: 14
 - Ready for application: 1
 - Communication note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
@@ -13,7 +13,7 @@
 - Indeed Türkiye — Gebze Yetiştirilmek Üzere Personel İlanları | Score: 52 | Remote: False | Location: Gebze / Kocaeli
 - İŞKUR E-Şube — İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar) | Score: 48 | Remote: False | Location: İstanbul Anadolu
 - Checkatrade — Trade Support Associate | Score: 43 | Remote: False | Location: Lakeside Portsmouth
-- via — Business Development Working Student (German-speaking) | Score: 40 | Remote: False | Location: Berlin
+- Harvey — GTM Systems Administrator, EMEA | Score: 41 | Remote: False | Location: London
+- Harvey — Legal Innovation Partner, Munich | Score: 39 | Remote: False | Location: Munich
+- Xdesign — Learning / Instructional Designer, AI Enablement | Score: 39 | Remote: False | Location: 
 - Modal — GTM Associate | Score: 39 | Remote: False | Location: London
-- SwissPeak Partners GmbH — Business Analyst, Client Data and Onboarding | Score: 37 | Remote: False | Location: Genève, Genève, Switzerland
-- Dataleap — Founders Associate, Growth (Munich Office) | Score: 34 | Remote: False | Location: Munich

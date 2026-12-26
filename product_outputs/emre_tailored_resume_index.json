@@ -48,12 +48,28 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/trade-support-associate-lakeside-portsmouth-127038"
   },
   {
-    "job_id": "ede5e86ac87b41",
-    "title": "Business Development Working Student (German-speaking)",
-    "company": "via",
+    "job_id": "644279d2c2fb54",
+    "title": "GTM Systems Administrator, EMEA",
+    "company": "Harvey",
+    "bucket": "office",
+    "score": 41,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/harvey/gtm-systems-administrator-emea-london-427710"
+  },
+  {
+    "job_id": "3f1ac9dec9f774",
+    "title": "Legal Innovation Partner, Munich",
+    "company": "Harvey",
     "bucket": "operations",
-    "score": 40,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/via/business-development-working-student-german-speaking-berlin-36175"
+    "score": 39,
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-innovation-partner-munich-404256"
+  },
+  {
+    "job_id": "7f0a4659eb8b03",
+    "title": "Learning / Instructional Designer, AI Enablement",
+    "company": "Xdesign",
+    "bucket": "operations",
+    "score": 39,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/learning-instructional-designer-ai-enablement-265302"
   },
   {
     "job_id": "3c15a5f4018dba",
@@ -62,6 +78,14 @@
     "bucket": "operations",
     "score": 39,
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448"
+  },
+  {
+    "job_id": "59dbcfdc18cf6a",
+    "title": "Model Risk Officer",
+    "company": "Mollie",
+    "bucket": "office",
+    "score": 37,
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/mollie/model-risk-officer-amsterdam-110764"
   },
   {
     "job_id": "ca2f447afb622d",
