@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T04:31:09.041465+00:00",
+  "generated_at": "2026-12-27T04:45:51.975329+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -98,6 +98,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "644279d2c2fb54",
+      "company": "Harvey",
+      "title": "GTM Systems Administrator, EMEA",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 41,
       "resume_attached": true,
       "apply_threshold": 55
     },
