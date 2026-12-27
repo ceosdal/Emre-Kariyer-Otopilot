@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:45:50.103628+00:00",
+  "generated_at": "2026-12-27T23:01:38.565861+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -218,6 +218,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 34,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "8fdc609f124cae",
+      "company": "Univé",
+      "title": "Privacy & AI Officer",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 31,
       "resume_attached": true,
       "apply_threshold": 55
     },

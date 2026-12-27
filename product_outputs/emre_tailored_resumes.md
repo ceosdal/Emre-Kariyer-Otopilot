@@ -1,4 +1,4 @@
-# Emre Coşa - İlana Özel ATS Özgeçmişleri (23 Adet)
+# Emre Coşa - İlana Özel ATS Özgeçmişleri (24 Adet)
 
 ---
 **Başvuru Linki:** https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html
@@ -764,6 +764,42 @@ Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, W
 ## Diğer Deneyimler
 - Dürümle - Mutfak Personeli
 - KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
+- Sak Denizcilik - Teknik Personel
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
+**Başvuru Linki:** https://www.arbeitnow.nl/jobs/companies/unive/privacy-ai-officer-sliedrecht-21972
+
+# Emre Coşa
+**Privacy & AI Officer Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Univé bünyesindeki Privacy & AI Officer pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takibi, Zaman Yönetimi, Privacy, Officer
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Kurumsal temsil, gizlilik disiplini ve düzenli iletişim)
+- KARACA - Montaj Personeli (Süreç takibi, kayıt ve iş düzeni)
+- Microsoft Office (Excel, Word, PowerPoint, Outlook) ile günlük operasyon ve dokümantasyon desteği
+
+## Diğer Deneyimler
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Norse Shipyard - Teknik Personel
 - Seltas Shipyard - Tersane İşçisi
 - Sak Denizcilik - Teknik Personel
 
