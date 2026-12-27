@@ -360,21 +360,6 @@
     "snippet": "About Dataleap Dataleap is the agentic operating system for the enterprise: a coding agent for business users. With Dataleap, teams build, scale and manage agentic systems, where agents, apps and chat work as one connected system. Agents do the grunt work, and"
   },
   {
-    "job_id": "fe72beb51fba3c",
-    "title": "Builder",
-    "company": "Tacto",
-    "location": "Munich",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/tacto/builder-munich-447855",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/tacto/builder-munich-447855",
-    "contact_email": "",
-    "snippet": "Why this role exists Manufacturing is Europe’s backbone, and it’s under pressure. More than half of manufacturing cost is decided in procurement, yet the function still runs on Excel. Tacto is building the intelligence layer between bits and atoms, connecting"
-  },
-  {
     "job_id": "0032743d3bae9b",
     "title": "Group Financial Accountant",
     "company": "Circuithub",
@@ -1153,6 +1138,21 @@
     "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
     "contact_email": "",
     "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
+  },
+  {
+    "job_id": "fe72beb51fba3c",
+    "title": "Builder",
+    "company": "Tacto",
+    "location": "Munich",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/tacto/builder-munich-447855",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/tacto/builder-munich-447855",
+    "contact_email": "",
+    "snippet": "Why this role exists Manufacturing is Europe’s backbone, and it’s under pressure. More than half of manufacturing cost is decided in procurement, yet the function still runs on Excel. Tacto is building the intelligence layer between bits and atoms, connecting"
   },
   {
     "job_id": "7b27eaca7a2f85",
