@@ -144,6 +144,14 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562"
   },
   {
+    "job_id": "504e3d5a877744",
+    "title": "Growth Strategist",
+    "company": "Lio",
+    "bucket": "operations",
+    "score": 35,
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844"
+  },
+  {
     "job_id": "3a421f392e9670",
     "title": "Founders Associate, Growth (Munich Office)",
     "company": "Dataleap",
@@ -158,5 +166,13 @@
     "bucket": "office",
     "score": 34,
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372"
+  },
+  {
+    "job_id": "9117e4d032a386",
+    "title": "SAP Ariba Expert – AI Procurement Integration (all genders)",
+    "company": "Lio",
+    "bucket": "logistics",
+    "score": 31,
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/sap-ariba-expert-ai-procurement-integration-all-genders-munich-339774"
   }
 ]
