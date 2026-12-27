@@ -135,6 +135,51 @@
     "snippet": "About Dataleap Dataleap is the agentic operating system for the enterprise: a coding agent for business users. With Dataleap, teams build, scale and manage agentic systems, where agents, apps and chat work as one connected system. Agents do the grunt work, and"
   },
   {
+    "job_id": "ffb26e271c6924",
+    "title": "Data Analyst",
+    "company": "Avepoint",
+    "location": "London",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/avepoint/data-analyst-london-308956",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/avepoint/data-analyst-london-308956",
+    "contact_email": "",
+    "snippet": "<p><strong><span data-contrast=\"auto\">Job Summary:</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></p> <p><span data-contrast=\"auto\">&nbsp;AvePoint is seeking a highly analytical Data Analyst to support and scale our global partner business. In this rol"
+  },
+  {
+    "job_id": "9fbaa4768f20f1",
+    "title": "Revenue Controller",
+    "company": "Kraken",
+    "location": "London, UK",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/revenue-controller-london-471499",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/revenue-controller-london-471499",
+    "contact_email": "",
+    "snippet": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
+  },
+  {
+    "job_id": "212945c7f88014",
+    "title": "Junior Financial Controller",
+    "company": "Nivoda",
+    "location": "Remote - European timezone",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608",
+    "contact_email": "",
+    "snippet": "About Nivoda 💎 Nivoda is the B2B marketplace rebuilding how the jewellery industry works. We connect independent jewellery retailers with a global network of diamond and gemstone suppliers, so a jeweller in Denver or Devon can source from anywhere in the world"
+  },
+  {
     "job_id": "0032743d3bae9b",
     "title": "Group Financial Accountant",
     "company": "Circuithub",
@@ -240,21 +285,6 @@
     "snippet": "TL;DR We're hiring a Founding BDR to build Lovable's business development motion from the ground up. The job is to find, qualify and open the right accounts using a mix of your own outreach and the automation and AI agents you build to run alongside it. You'll"
   },
   {
-    "job_id": "6bfba8d0c00d76",
-    "title": "Sales Development Representative",
-    "company": "Attio",
-    "location": "London",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/attio/sales-development-representative-london-140906",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/attio/sales-development-representative-london-140906",
-    "contact_email": "",
-    "snippet": "Attio is the CRM for agentic revenue. Designed for the most ambitious go-to-market teams, it gives companies the power to understand every customer, automate at scale, and build their go-to-market motion exactly as they need. We've raised $116M from some of th"
-  },
-  {
     "job_id": "caaf7783e7cba1",
     "title": "CDI - Sales Executive - Large Accounts",
     "company": "Matera",
@@ -313,21 +343,6 @@
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372",
     "contact_email": "",
     "snippet": "Au sein du Pôle Install d'Informadis, vous êtes le maillon clé entre la préparation technique des équipements et leur mise en service sur les sites clients du réseau E.Leclerc. Vous assurez le staging, la configuration et les tests des infrastructures IT avant"
-  },
-  {
-    "job_id": "b0b550b1329767",
-    "title": "Stagiaire Marketing & Communication (H/F)",
-    "company": "Informadis",
-    "location": "Les Ulis, Île-de-France, France",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.fr/jobs/companies/informadis/stagiaire-marketing-communication-h-f-les-ulis-161789",
-    "apply_url": "https://www.arbeitnow.fr/jobs/companies/informadis/stagiaire-marketing-communication-h-f-les-ulis-161789",
-    "contact_email": "",
-    "snippet": "Qui sommes-nous ? Informadis, société du Mouvement E.Leclerc, accompagne plus de +350 magasins E.Leclerc sur l'ensemble de leurs besoins informatiques : opérateur télécom, intégrateur, mainteneur, exploitant de 2 datacenters et fournisseur du logiciel de gesti"
   },
   {
     "job_id": "5633121b33eb98",
@@ -540,6 +555,21 @@
     "snippet": "sensmore is a Berlin/Potsdam-based robotics startup delivering production-proven automation for industries where the world’s raw materials are extracted, moved, and processed. Its automation system transforms heavy machines into intelligent, automated robots p"
   },
   {
+    "job_id": "6bfba8d0c00d76",
+    "title": "Sales Development Representative",
+    "company": "Attio",
+    "location": "London",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/attio/sales-development-representative-london-140906",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/attio/sales-development-representative-london-140906",
+    "contact_email": "",
+    "snippet": "Attio is the CRM for agentic revenue. Designed for the most ambitious go-to-market teams, it gives companies the power to understand every customer, automate at scale, and build their go-to-market motion exactly as they need. We've raised $116M from some of th"
+  },
+  {
     "job_id": "b5b56f23317fdf",
     "title": "Graduate Partnership Executive",
     "company": "Fosphamarketing",
@@ -598,6 +628,21 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/sonyinteractiveentertainmentglobal/data-scientist-measurement-experimentation-causal-inference-london-29055",
     "contact_email": "",
     "snippet": "<div class=\"content-intro\"><p><strong>Why Sony Interactive Entertainment?</strong></p> <p>Sony Interactive Entertainment isn’t just the Best Place to Play — it’s also the Best Place to Work. Sony Interactive Entertainment (SIE) is the company behind the PlaySt"
+  },
+  {
+    "job_id": "b0b550b1329767",
+    "title": "Stagiaire Marketing & Communication (H/F)",
+    "company": "Informadis",
+    "location": "Les Ulis, Île-de-France, France",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.fr/jobs/companies/informadis/stagiaire-marketing-communication-h-f-les-ulis-161789",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/informadis/stagiaire-marketing-communication-h-f-les-ulis-161789",
+    "contact_email": "",
+    "snippet": "Qui sommes-nous ? Informadis, société du Mouvement E.Leclerc, accompagne plus de +350 magasins E.Leclerc sur l'ensemble de leurs besoins informatiques : opérateur télécom, intégrateur, mainteneur, exploitant de 2 datacenters et fournisseur du logiciel de gesti"
   },
   {
     "job_id": "7833e0e447f63b",
