@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:45:50.541756+00:00",
+  "generated_at": "2026-12-27T11:01:13.944696+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -148,6 +148,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 39,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "82cf2595cf6622",
+      "company": "SwissPeak Partners GmbH",
+      "title": "Business Analyst, Client Data and Onboarding",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 37,
       "resume_attached": true,
       "apply_threshold": 55
     },
