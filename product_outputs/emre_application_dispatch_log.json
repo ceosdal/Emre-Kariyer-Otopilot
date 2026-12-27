@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:15:53.829313+00:00",
+  "generated_at": "2026-12-27T16:31:06.421116+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -202,9 +202,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "3a421f392e9670",
-      "company": "Dataleap",
-      "title": "Founders Associate, Growth (Munich Office)",
+      "job_id": "bd3436e5e7425e",
+      "company": "Informadis",
+      "title": "Administrateur système réseau/Administratrice système réseau",
       "status": "skipped",
       "contact_email": "",
       "score": 34,
@@ -212,9 +212,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "bd3436e5e7425e",
-      "company": "Informadis",
-      "title": "Administrateur système réseau/Administratrice système réseau",
+      "job_id": "3a421f392e9670",
+      "company": "Dataleap",
+      "title": "Founders Associate, Growth (Munich Office)",
       "status": "skipped",
       "contact_email": "",
       "score": 34,

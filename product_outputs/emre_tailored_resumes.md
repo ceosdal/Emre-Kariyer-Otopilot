@@ -703,18 +703,18 @@ Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, W
 
 
 ---
-**Başvuru Linki:** https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277
+**Başvuru Linki:** https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372
 
 # Emre Coşa
-**Founders Associate, Growth (Munich Office) Adayı** | Pendik / İstanbul
+**Administrateur système réseau/Administratrice système réseau Adayı** | Pendik / İstanbul
 E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
 > *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
 ## Profesyonel Özet
-Dataleap bünyesindeki Founders Associate, Growth (Munich Office) pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+Informadis bünyesindeki Administrateur système réseau/Administratrice système réseau pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
 
 ## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
-MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takibi, Zaman Yönetimi, Founders, Associate, Growth, Munich, Office
+MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takibi, Zaman Yönetimi, Administrateur, syst, seau/Administratrice, seau
 
 ## İlgili Deneyim ve Güçlü Yönler
 - Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
@@ -739,18 +739,18 @@ MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takib
 
 
 ---
-**Başvuru Linki:** https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372
+**Başvuru Linki:** https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277
 
 # Emre Coşa
-**Administrateur système réseau/Administratrice système réseau Adayı** | Pendik / İstanbul
+**Founders Associate, Growth (Munich Office) Adayı** | Pendik / İstanbul
 E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
 > *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
 ## Profesyonel Özet
-Informadis bünyesindeki Administrateur système réseau/Administratrice système réseau pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+Dataleap bünyesindeki Founders Associate, Growth (Munich Office) pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
 
 ## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
-MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takibi, Zaman Yönetimi, Administrateur, syst, seau/Administratrice, seau
+MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takibi, Zaman Yönetimi, Founders, Associate, Growth, Munich, Office
 
 ## İlgili Deneyim ve Güçlü Yönler
 - Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
