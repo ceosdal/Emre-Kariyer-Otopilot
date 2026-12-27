@@ -480,21 +480,6 @@
     "snippet": "Why this role exists Manufacturing is Europe’s backbone, and it’s under pressure. More than half of manufacturing cost is decided in procurement, yet the function still runs on Excel. Tacto is building the intelligence layer between bits and atoms, connecting"
   },
   {
-    "job_id": "33071af2677e61",
-    "title": "Robotics Operator - Working Student (20hrs / week)",
-    "company": "Sensmore",
-    "location": "Berlin Office",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
-    "contact_email": "",
-    "snippet": "sensmore is a Berlin/Potsdam-based robotics startup delivering production-proven automation for industries where the world’s raw materials are extracted, moved, and processed. Its automation system transforms heavy machines into intelligent, automated robots p"
-  },
-  {
     "job_id": "692e5a14dafd39",
     "title": "Founding Business Development Representative",
     "company": "Lovable",
@@ -538,21 +523,6 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/fosphamarketing/graduate-partnership-executive-london-248173",
     "contact_email": "",
     "snippet": "<p><strong>About us</strong></p> <p>Fospha is the measurement system enterprise retail and ecommerce brands run their business on. We give marketing teams one clear, daily view of what's actually working — across every channel and everywhere they sell, from th"
-  },
-  {
-    "job_id": "7f0a4659eb8b03",
-    "title": "Learning / Instructional Designer, AI Enablement",
-    "company": "Xdesign",
-    "location": "",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/learning-instructional-designer-ai-enablement-265302",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/learning-instructional-designer-ai-enablement-265302",
-    "contact_email": "",
-    "snippet": "<p><strong>Working at CreateFuture</strong><strong><br></strong><strong><br></strong><a href=\"https://createfuture.com/\">CreateFuture</a> is a Version 1 company and <strong>AI-native consulting partner </strong>where people do work that matters and are support"
   },
   {
     "job_id": "bd3436e5e7425e",
@@ -808,21 +778,6 @@
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/priva/system-network-administrator-systeembeheerder-de-lier-362030",
     "contact_email": "",
     "snippet": "Ben jij een ervaren systeembeheerder of netwerkbeheerder die verder kijkt dan het dagelijks beheer? Krijg je energie van het oplossen van complexe IT-vraagstukken én het ontwikkelen van nieuwe technische oplossingen? Dan is deze functie bij Priva iets voor jou"
-  },
-  {
-    "job_id": "3bf64d78bd04ec",
-    "title": "Working Student Enterprise Risk Management",
-    "company": "Sunrock Investments B.V.",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.nl/jobs/companies/sunrock-investments-bv/working-student-enterprise-risk-management-amsterdam-480006",
-    "apply_url": "https://www.arbeitnow.nl/jobs/companies/sunrock-investments-bv/working-student-enterprise-risk-management-amsterdam-480006",
-    "contact_email": "",
-    "snippet": "Are you passionate about making a real impact on our planet? Sunrock is on a mission to harness solar energy for a brighter, cleaner future! About Sunrock Sunrock isn't just another company; we're a vision in action. With a young spirit and a wealth of experie"
   },
   {
     "job_id": "9117e4d032a386",
@@ -1213,6 +1168,51 @@
     "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
     "contact_email": "",
     "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
+  },
+  {
+    "job_id": "33071af2677e61",
+    "title": "Robotics Operator - Working Student (20hrs / week)",
+    "company": "Sensmore",
+    "location": "Berlin Office",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784",
+    "contact_email": "",
+    "snippet": "sensmore is a Berlin/Potsdam-based robotics startup delivering production-proven automation for industries where the world’s raw materials are extracted, moved, and processed. Its automation system transforms heavy machines into intelligent, automated robots p"
+  },
+  {
+    "job_id": "7f0a4659eb8b03",
+    "title": "Learning / Instructional Designer, AI Enablement",
+    "company": "Xdesign",
+    "location": "",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/learning-instructional-designer-ai-enablement-265302",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/xdesign/learning-instructional-designer-ai-enablement-265302",
+    "contact_email": "",
+    "snippet": "<p><strong>Working at CreateFuture</strong><strong><br></strong><strong><br></strong><a href=\"https://createfuture.com/\">CreateFuture</a> is a Version 1 company and <strong>AI-native consulting partner </strong>where people do work that matters and are support"
+  },
+  {
+    "job_id": "3bf64d78bd04ec",
+    "title": "Working Student Enterprise Risk Management",
+    "company": "Sunrock Investments B.V.",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.nl/jobs/companies/sunrock-investments-bv/working-student-enterprise-risk-management-amsterdam-480006",
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/sunrock-investments-bv/working-student-enterprise-risk-management-amsterdam-480006",
+    "contact_email": "",
+    "snippet": "Are you passionate about making a real impact on our planet? Sunrock is on a mission to harness solar energy for a brighter, cleaner future! About Sunrock Sunrock isn't just another company; we're a vision in action. With a young spirit and a wealth of experie"
   },
   {
     "job_id": "d7877240f21e06",
