@@ -390,36 +390,6 @@
     "snippet": "Du möchtest Führung übernehmen und gleichzeitig nah am operativen Kundendienst bleiben? In dieser Rolle führst du dein Team fachlich und persönlich und sorgst gemeinsam mit deinen Mitarbeitenden für ein überzeugendes Kundenerlebnis. Auch wenn es anspruchsvoll"
   },
   {
-    "job_id": "37ddf98f6ae6d6",
-    "title": "Customer Success",
-    "company": "Intonate",
-    "location": "Zurich HQ",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.ch/jobs/companies/intonate/customer-success-zurich-492182",
-    "apply_url": "https://www.arbeitnow.ch/jobs/companies/intonate/customer-success-zurich-492182",
-    "contact_email": "",
-    "snippet": "Über uns Intonate ist ein Tech-Startup aus Zürich mit einer klaren Mission: Wir wollen die neuesten Entwicklungen im Bereich der Künstlichen Intelligenz nutzen, um das europäische Gesundheitssystem nachhaltig zu verbessern. Unsere Technologie reduziert den adm"
-  },
-  {
-    "job_id": "e7e1b3530ea1b3",
-    "title": "Performance Marketer - Paid Search",
-    "company": "Intonate",
-    "location": "Zurich HQ",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.ch/jobs/companies/intonate/performance-marketer-paid-search-zurich-256078",
-    "apply_url": "https://www.arbeitnow.ch/jobs/companies/intonate/performance-marketer-paid-search-zurich-256078",
-    "contact_email": "",
-    "snippet": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater"
-  },
-  {
     "job_id": "59dbcfdc18cf6a",
     "title": "Model Risk Officer",
     "company": "Mollie",
@@ -658,6 +628,36 @@
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/ecole-nationale-superieure-de-techniques-avancees/doctorant-experimental-geomechanics-for-induced-seismicity-and-control-palaiseau-250359",
     "contact_email": "",
     "snippet": "Contexte : ENSTA est un établissement d’enseignement supérieur et de recherche sous tutelle du ministère des Armées. L’école a pour mission la formation d’élèves ingénieurs civils et militaires, dont les ingénieurs de l'armement et les ingénieurs des études et"
+  },
+  {
+    "job_id": "37ddf98f6ae6d6",
+    "title": "Customer Success",
+    "company": "Intonate",
+    "location": "Zurich HQ",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.ch/jobs/companies/intonate/customer-success-zurich-492182",
+    "apply_url": "https://www.arbeitnow.ch/jobs/companies/intonate/customer-success-zurich-492182",
+    "contact_email": "",
+    "snippet": "Über uns Intonate ist ein Tech-Startup aus Zürich mit einer klaren Mission: Wir wollen die neuesten Entwicklungen im Bereich der Künstlichen Intelligenz nutzen, um das europäische Gesundheitssystem nachhaltig zu verbessern. Unsere Technologie reduziert den adm"
+  },
+  {
+    "job_id": "e7e1b3530ea1b3",
+    "title": "Performance Marketer - Paid Search",
+    "company": "Intonate",
+    "location": "Zurich HQ",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.ch/jobs/companies/intonate/performance-marketer-paid-search-zurich-256078",
+    "apply_url": "https://www.arbeitnow.ch/jobs/companies/intonate/performance-marketer-paid-search-zurich-256078",
+    "contact_email": "",
+    "snippet": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater"
   },
   {
     "job_id": "4ac6ea21072e7f",
