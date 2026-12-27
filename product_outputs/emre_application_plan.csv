@@ -1,8 +1,8 @@
 job_id,company,title,score,status,remote,location,contact_email,apply_url,salary_expectation
 0e2c92f40d05ef,Indeed Türkiye,Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları,81,queued_for_application,False,Pendik / İstanbul,,https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html,45000 TRY
 80fc556b99e944,ShyftOff,Customer Service Representative,61,queued_for_review,True,USA,,https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171,45000 TRY
-e065ade4a7e3fd,The Config Team,Join our trusted contractor network,53,queued_for_review,True,Remote job,,https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448,45000 TRY
 10e9659e319ee5,"Credit Wellness, LLC",Inside Sales Contractor,53,queued_for_review,True,Worldwide,,https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540,45000 TRY
+e065ade4a7e3fd,The Config Team,Join our trusted contractor network,53,queued_for_review,True,Remote job,,https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448,45000 TRY
 4f4bb16249ff9a,Indeed Türkiye,Gebze Yetiştirilmek Üzere Personel İlanları,52,queued_for_review,False,Gebze / Kocaeli,,https://tr.indeed.com/q-yetistirilmek-uzere-personel-l-gebze-is-ilanlari.html,45000 TRY
 0032743d3bae9b,Circuithub,Group Financial Accountant,50,queued_for_review,False,UK,,https://www.arbeitnow.co.uk/jobs/companies/circuithub/group-financial-accountant-uk-36171,45000 TRY
 2f3a6591f62e49,İŞKUR E-Şube,İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar),48,queued_for_review,False,İstanbul Anadolu,,https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=11258&il=34,45000 TRY
@@ -10,7 +10,6 @@ a9dac5a05e6e39,Checkatrade,Trade Support Associate,43,queued_for_review,False,La
 af52663d595790,Legal 500,Enterprise AI Product Owner,43,queued_for_review,False,London,,https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-london-426625,45000 TRY
 ca17f6a9c37157,Legal 500,Enterprise AI Product Owner,43,queued_for_review,False,Leeds,,https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-leeds-310310,45000 TRY
 644279d2c2fb54,Harvey,"GTM Systems Administrator, EMEA",41,queued_for_review,False,London,,https://www.arbeitnow.co.uk/jobs/companies/harvey/gtm-systems-administrator-emea-london-427710,45000 TRY
-3f1ac9dec9f774,Harvey,"Legal Innovation Partner, Munich",39,queued_for_review,False,Munich,,https://www.arbeitnow.com/jobs/companies/harvey/legal-innovation-partner-munich-404256,45000 TRY
 7f0a4659eb8b03,Xdesign,"Learning / Instructional Designer, AI Enablement",39,queued_for_review,False,,,https://www.arbeitnow.co.uk/jobs/companies/xdesign/learning-instructional-designer-ai-enablement-265302,45000 TRY
 7b27eaca7a2f85,The Exploration Company,Non-Destructive Testing Technician – Level 2,39,queued_for_review,False,Munich,,https://www.arbeitnow.com/jobs/companies/the-exploration-company/non-destructive-testing-technician-level-2-munich-182359,45000 TRY
 3c15a5f4018dba,Modal,GTM Associate,39,queued_for_review,False,London,,https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448,45000 TRY

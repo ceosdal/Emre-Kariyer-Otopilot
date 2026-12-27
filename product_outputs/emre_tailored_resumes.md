@@ -1,4 +1,4 @@
-# Emre Coşa - İlana Özel ATS Özgeçmişleri (23 Adet)
+# Emre Coşa - İlana Özel ATS Özgeçmişleri (22 Adet)
 
 ---
 **Başvuru Linki:** https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html
@@ -71,41 +71,6 @@ Müşteri İlişkileri, Etkili İletişim, Problem Çözme, Hızlı Tempo Yönet
 
 
 ---
-**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448
-
-# Emre Coşa
-**Join our trusted contractor network Adayı** | Pendik / İstanbul
-E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
-> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
-## Profesyonel Özet
-The Config Team bünyesindeki Join our trusted contractor network pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
-
-## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
-Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Join, our, trusted, contractor, network
-
-## İlgili Deneyim ve Güçlü Yönler
-- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
-- Dil: Turkish native; English A2
-- Ehliyet: B sınıfı
-- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Protokol, zaman yönetimi, rota planlama ve gizlilik)
-- KARACA - Montaj Personeli (Operasyonel düzen, ekip koordinasyonu ve iş takibi)
-- Norse Shipyard - Teknik Personel (Saha operasyonlarında disiplin ve raporlama)
-
-## Diğer Deneyimler
-- Dürümle - Mutfak Personeli
-- KFC - Mutfak Personeli
-- Seltas Shipyard - Tersane İşçisi
-- Sak Denizcilik - Teknik Personel
-
-## Eğitim & Belgeler
-- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- B sınıfı
-- Dil: Turkish native; English A2
-
-
----
 **Başvuru Linki:** https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540
 
 # Emre Coşa
@@ -133,6 +98,41 @@ Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş S
 - Dürümle - Mutfak Personeli
 - KFC - Mutfak Personeli
 - Seltas Shipyard - Tersane İşçisi
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
+**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448
+
+# Emre Coşa
+**Join our trusted contractor network Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+The Config Team bünyesindeki Join our trusted contractor network pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Join, our, trusted, contractor, network
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Protokol, zaman yönetimi, rota planlama ve gizlilik)
+- KARACA - Montaj Personeli (Operasyonel düzen, ekip koordinasyonu ve iş takibi)
+- Norse Shipyard - Teknik Personel (Saha operasyonlarında disiplin ve raporlama)
+
+## Diğer Deneyimler
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
+- Sak Denizcilik - Teknik Personel
 
 ## Eğitim & Belgeler
 - İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
@@ -377,41 +377,6 @@ MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takib
 - Dürümle - Mutfak Personeli
 - KFC - Mutfak Personeli
 - Norse Shipyard - Teknik Personel
-- Seltas Shipyard - Tersane İşçisi
-- Sak Denizcilik - Teknik Personel
-
-## Eğitim & Belgeler
-- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- B sınıfı
-- Dil: Turkish native; English A2
-
-
----
-**Başvuru Linki:** https://www.arbeitnow.com/jobs/companies/harvey/legal-innovation-partner-munich-404256
-
-# Emre Coşa
-**Legal Innovation Partner, Munich Adayı** | Pendik / İstanbul
-E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
-> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
-## Profesyonel Özet
-Harvey bünyesindeki Legal Innovation Partner, Munich pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
-
-## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
-Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Legal, Innovation, Partner, Munich
-
-## İlgili Deneyim ve Güçlü Yönler
-- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
-- Dil: Turkish native; English A2
-- Ehliyet: B sınıfı
-- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Protokol, zaman yönetimi, rota planlama ve gizlilik)
-- KARACA - Montaj Personeli (Operasyonel düzen, ekip koordinasyonu ve iş takibi)
-- Norse Shipyard - Teknik Personel (Saha operasyonlarında disiplin ve raporlama)
-
-## Diğer Deneyimler
-- Dürümle - Mutfak Personeli
-- KFC - Mutfak Personeli
 - Seltas Shipyard - Tersane İşçisi
 - Sak Denizcilik - Teknik Personel
 

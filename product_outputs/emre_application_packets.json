@@ -14,7 +14,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_application",
-    "generated_at": "2026-12-27T19:15:51.979444+00:00"
+    "generated_at": "2026-12-27T19:27:37.724509+00:00"
   },
   {
     "job_id": "80fc556b99e944",
@@ -31,24 +31,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979462+00:00"
-  },
-  {
-    "job_id": "e065ade4a7e3fd",
-    "title": "Join our trusted contractor network",
-    "company": "The Config Team",
-    "location": "Remote job",
-    "remote": true,
-    "currency": "TRY",
-    "score": 53,
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448",
-    "contact_email": null,
-    "salary_expectation": "45000 TRY",
-    "contact_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
-    "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
-    "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
-    "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979466+00:00"
+    "generated_at": "2026-12-27T19:27:37.724527+00:00"
   },
   {
     "job_id": "10e9659e319ee5",
@@ -65,7 +48,24 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979469+00:00"
+    "generated_at": "2026-12-27T19:27:37.724531+00:00"
+  },
+  {
+    "job_id": "e065ade4a7e3fd",
+    "title": "Join our trusted contractor network",
+    "company": "The Config Team",
+    "location": "Remote job",
+    "remote": true,
+    "currency": "TRY",
+    "score": 53,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448",
+    "contact_email": "",
+    "salary_expectation": "45000 TRY",
+    "contact_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
+    "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
+    "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
+    "status": "queued_for_review",
+    "generated_at": "2026-12-27T19:27:37.724534+00:00"
   },
   {
     "job_id": "4f4bb16249ff9a",
@@ -82,7 +82,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979471+00:00"
+    "generated_at": "2026-12-27T19:27:37.724536+00:00"
   },
   {
     "job_id": "0032743d3bae9b",
@@ -99,7 +99,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979473+00:00"
+    "generated_at": "2026-12-27T19:27:37.724539+00:00"
   },
   {
     "job_id": "2f3a6591f62e49",
@@ -116,7 +116,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979476+00:00"
+    "generated_at": "2026-12-27T19:27:37.724541+00:00"
   },
   {
     "job_id": "a9dac5a05e6e39",
@@ -133,7 +133,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979477+00:00"
+    "generated_at": "2026-12-27T19:27:37.724543+00:00"
   },
   {
     "job_id": "af52663d595790",
@@ -150,7 +150,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979479+00:00"
+    "generated_at": "2026-12-27T19:27:37.724545+00:00"
   },
   {
     "job_id": "ca17f6a9c37157",
@@ -167,7 +167,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979481+00:00"
+    "generated_at": "2026-12-27T19:27:37.724547+00:00"
   },
   {
     "job_id": "644279d2c2fb54",
@@ -184,24 +184,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979484+00:00"
-  },
-  {
-    "job_id": "3f1ac9dec9f774",
-    "title": "Legal Innovation Partner, Munich",
-    "company": "Harvey",
-    "location": "Munich",
-    "remote": false,
-    "currency": "TRY",
-    "score": 39,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-innovation-partner-munich-404256",
-    "contact_email": null,
-    "salary_expectation": "45000 TRY",
-    "contact_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
-    "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
-    "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
-    "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979486+00:00"
+    "generated_at": "2026-12-27T19:27:37.724549+00:00"
   },
   {
     "job_id": "7f0a4659eb8b03",
@@ -218,7 +201,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979488+00:00"
+    "generated_at": "2026-12-27T19:27:37.724551+00:00"
   },
   {
     "job_id": "7b27eaca7a2f85",
@@ -235,7 +218,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979490+00:00"
+    "generated_at": "2026-12-27T19:27:37.724553+00:00"
   },
   {
     "job_id": "3c15a5f4018dba",
@@ -252,7 +235,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979492+00:00"
+    "generated_at": "2026-12-27T19:27:37.724555+00:00"
   },
   {
     "job_id": "82cf2595cf6622",
@@ -269,7 +252,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979494+00:00"
+    "generated_at": "2026-12-27T19:27:37.724558+00:00"
   },
   {
     "job_id": "59dbcfdc18cf6a",
@@ -286,7 +269,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979496+00:00"
+    "generated_at": "2026-12-27T19:27:37.724560+00:00"
   },
   {
     "job_id": "c13d1e1e6a6471",
@@ -303,7 +286,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979501+00:00"
+    "generated_at": "2026-12-27T19:27:37.724562+00:00"
   },
   {
     "job_id": "a5b074c5776393",
@@ -320,7 +303,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979503+00:00"
+    "generated_at": "2026-12-27T19:27:37.724564+00:00"
   },
   {
     "job_id": "504e3d5a877744",
@@ -337,7 +320,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979505+00:00"
+    "generated_at": "2026-12-27T19:27:37.724566+00:00"
   },
   {
     "job_id": "bd3436e5e7425e",
@@ -354,7 +337,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979507+00:00"
+    "generated_at": "2026-12-27T19:27:37.724569+00:00"
   },
   {
     "job_id": "3a421f392e9670",
@@ -371,7 +354,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979509+00:00"
+    "generated_at": "2026-12-27T19:27:37.724571+00:00"
   },
   {
     "job_id": "9117e4d032a386",
@@ -388,6 +371,6 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-27T19:15:51.979511+00:00"
+    "generated_at": "2026-12-27T19:27:37.724573+00:00"
   }
 ]

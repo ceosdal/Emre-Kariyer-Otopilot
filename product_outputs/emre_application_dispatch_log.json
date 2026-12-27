@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:15:52.641512+00:00",
+  "generated_at": "2026-12-27T19:27:38.393582+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -22,9 +22,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "e065ade4a7e3fd",
-      "company": "The Config Team",
-      "title": "Join our trusted contractor network",
+      "job_id": "10e9659e319ee5",
+      "company": "Credit Wellness, LLC",
+      "title": "Inside Sales Contractor",
       "status": "skipped",
       "contact_email": "",
       "score": 53,
@@ -32,9 +32,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "10e9659e319ee5",
-      "company": "Credit Wellness, LLC",
-      "title": "Inside Sales Contractor",
+      "job_id": "e065ade4a7e3fd",
+      "company": "The Config Team",
+      "title": "Join our trusted contractor network",
       "status": "skipped",
       "contact_email": "",
       "score": 53,
@@ -108,16 +108,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 41,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "3f1ac9dec9f774",
-      "company": "Harvey",
-      "title": "Legal Innovation Partner, Munich",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 39,
       "resume_attached": true,
       "apply_threshold": 55
     },
