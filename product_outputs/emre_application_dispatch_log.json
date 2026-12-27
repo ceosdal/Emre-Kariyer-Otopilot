@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:31:04.424054+00:00",
+  "generated_at": "2026-12-27T07:45:47.745661+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -175,16 +175,6 @@
       "job_id": "bd3436e5e7425e",
       "company": "Informadis",
       "title": "Administrateur système réseau/Administratrice système réseau",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 34,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "33071af2677e61",
-      "company": "Sensmore",
-      "title": "Robotics Operator - Working Student (20hrs / week)",
       "status": "skipped",
       "contact_email": "",
       "score": 34,
