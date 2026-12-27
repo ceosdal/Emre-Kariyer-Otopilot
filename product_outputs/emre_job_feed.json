@@ -645,21 +645,6 @@
     "snippet": "Contexte : ENSTA est un établissement d’enseignement supérieur et de recherche sous tutelle du ministère des Armées. L’école a pour mission la formation d’élèves ingénieurs civils et militaires, dont les ingénieurs de l'armement et les ingénieurs des études et"
   },
   {
-    "job_id": "e3035d8e87d8d2",
-    "title": "Junior Technical Customer Success",
-    "company": "Orasio",
-    "location": "Paris",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.fr/jobs/companies/orasio/junior-technical-customer-success-paris-327361",
-    "apply_url": "https://www.arbeitnow.fr/jobs/companies/orasio/junior-technical-customer-success-paris-327361",
-    "contact_email": "",
-    "snippet": "About Orasio Orasio builds cutting-edge solutions that automatically detect situations of interest in video streams. Powered by advanced AI models trained to extract actionable insights from imagery, our technology is designed to be deployed within both existi"
-  },
-  {
     "job_id": "c65960fe1c009b",
     "title": "Brand Designer - Web",
     "company": "Intonate",
@@ -1138,6 +1123,21 @@
     "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
     "contact_email": "",
     "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
+  },
+  {
+    "job_id": "e3035d8e87d8d2",
+    "title": "Junior Technical Customer Success",
+    "company": "Orasio",
+    "location": "Paris",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.fr/jobs/companies/orasio/junior-technical-customer-success-paris-327361",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/orasio/junior-technical-customer-success-paris-327361",
+    "contact_email": "",
+    "snippet": "About Orasio Orasio builds cutting-edge solutions that automatically detect situations of interest in video streams. Powered by advanced AI models trained to extract actionable insights from imagery, our technology is designed to be deployed within both existi"
   },
   {
     "job_id": "45bc3ffb09a545",
