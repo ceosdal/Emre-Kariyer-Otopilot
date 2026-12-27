@@ -135,6 +135,36 @@
     "snippet": "About Dataleap Dataleap is the agentic operating system for the enterprise: a coding agent for business users. With Dataleap, teams build, scale and manage agentic systems, where agents, apps and chat work as one connected system. Agents do the grunt work, and"
   },
   {
+    "job_id": "ccb3c0c631155f",
+    "title": "Full Cycle Technical Recruiter",
+    "company": "Brainco",
+    "location": "London",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/brainco/full-cycle-technical-recruiter-london-111142",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/brainco/full-cycle-technical-recruiter-london-111142",
+    "contact_email": "",
+    "snippet": "Our Mission Rebuild the global economy for the AI era. About Brain Co. Most of the economy was built before AI. Brain Co. builds AI-first organizations so the institutions everyone depends on can serve more people, take on bigger challenges and pursue ideas th"
+  },
+  {
+    "job_id": "61c828dda6bb7c",
+    "title": "Activation Specialist (London)",
+    "company": "LangChain",
+    "location": "London",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/activation-specialist-london-224111",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/activation-specialist-london-224111",
+    "contact_email": "",
+    "snippet": "About Us At LangChain, our mission is to enable every company to own its intelligence. We believe agents will transform how companies operate, and we're building the foundation to make that future possible. Our open-source harnesses and LangSmith platform give"
+  },
+  {
     "job_id": "c13d1e1e6a6471",
     "title": "Market Data Analyst - Dry Bulk",
     "company": "Kpler",
@@ -390,21 +420,6 @@
     "snippet": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater"
   },
   {
-    "job_id": "4ac6ea21072e7f",
-    "title": "Performance Marketer",
-    "company": "Intonate",
-    "location": "Zurich HQ",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.ch/jobs/companies/intonate/performance-marketer-zurich-76289",
-    "apply_url": "https://www.arbeitnow.ch/jobs/companies/intonate/performance-marketer-zurich-76289",
-    "contact_email": "",
-    "snippet": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater"
-  },
-  {
     "job_id": "59dbcfdc18cf6a",
     "title": "Model Risk Officer",
     "company": "Mollie",
@@ -643,6 +658,21 @@
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/ecole-nationale-superieure-de-techniques-avancees/doctorant-experimental-geomechanics-for-induced-seismicity-and-control-palaiseau-250359",
     "contact_email": "",
     "snippet": "Contexte : ENSTA est un établissement d’enseignement supérieur et de recherche sous tutelle du ministère des Armées. L’école a pour mission la formation d’élèves ingénieurs civils et militaires, dont les ingénieurs de l'armement et les ingénieurs des études et"
+  },
+  {
+    "job_id": "4ac6ea21072e7f",
+    "title": "Performance Marketer",
+    "company": "Intonate",
+    "location": "Zurich HQ",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.ch/jobs/companies/intonate/performance-marketer-zurich-76289",
+    "apply_url": "https://www.arbeitnow.ch/jobs/companies/intonate/performance-marketer-zurich-76289",
+    "contact_email": "",
+    "snippet": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater"
   },
   {
     "job_id": "2b03e8aa76589d",
