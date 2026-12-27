@@ -80,14 +80,6 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-leeds-310310"
   },
   {
-    "job_id": "644279d2c2fb54",
-    "title": "GTM Systems Administrator, EMEA",
-    "company": "Harvey",
-    "bucket": "office",
-    "score": 41,
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/harvey/gtm-systems-administrator-emea-london-427710"
-  },
-  {
     "job_id": "3f1ac9dec9f774",
     "title": "Legal Innovation Partner, Munich",
     "company": "Harvey",
@@ -134,5 +126,13 @@
     "bucket": "office",
     "score": 34,
     "apply_url": "https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277"
+  },
+  {
+    "job_id": "bd3436e5e7425e",
+    "title": "Administrateur système réseau/Administratrice système réseau",
+    "company": "Informadis",
+    "bucket": "office",
+    "score": 34,
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372"
   }
 ]
