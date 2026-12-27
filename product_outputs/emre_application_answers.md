@@ -28,10 +28,10 @@
 - **Work Style**: I do best in roles with clear routines, dependable management, and a respectful team environment.
 - **Why Me**: I bring a practical mindset, operational discipline, and a willingness to take responsibility and learn quickly.
 
-## Inside Sales Contractor — Credit Wellness, LLC
+## Join our trusted contractor network — The Config Team
 - **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
-- **Why This Role**: I am applying for Inside Sales Contractor at Credit Wellness, LLC because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in remote environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
-- **Why This Company**: Credit Wellness, LLC feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
+- **Why This Role**: I am applying for Join our trusted contractor network at The Config Team because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in remote environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
+- **Why This Company**: The Config Team feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
 - **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
 - **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
 - **License**: I hold a B sınıfı driving license and I am comfortable with safe and punctual travel responsibilities.
@@ -42,10 +42,10 @@
 - **Work Style**: I do best in roles with clear routines, dependable management, and a respectful team environment.
 - **Why Me**: I bring a practical mindset, operational discipline, and a willingness to take responsibility and learn quickly.
 
-## Join our trusted contractor network — The Config Team
+## Inside Sales Contractor — Credit Wellness, LLC
 - **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
-- **Why This Role**: I am applying for Join our trusted contractor network at The Config Team because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in remote environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
-- **Why This Company**: The Config Team feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
+- **Why This Role**: I am applying for Inside Sales Contractor at Credit Wellness, LLC because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in remote environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
+- **Why This Company**: Credit Wellness, LLC feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
 - **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
 - **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
 - **License**: I hold a B sınıfı driving license and I am comfortable with safe and punctual travel responsibilities.
@@ -140,9 +140,9 @@
 - **Work Style**: I do best in roles with clear routines, dependable management, and a respectful team environment.
 - **Why Me**: I bring a practical mindset, operational discipline, and a willingness to take responsibility and learn quickly.
 
-## GTM Systems Administrator, EMEA — Harvey
+## Legal Innovation Partner, Munich — Harvey
 - **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
-- **Why This Role**: I am applying for GTM Systems Administrator, EMEA at Harvey because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
+- **Why This Role**: I am applying for Legal Innovation Partner, Munich at Harvey because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
 - **Why This Company**: Harvey feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
 - **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
 - **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
@@ -284,6 +284,20 @@
 - **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
 - **Why This Role**: I am applying for Founders Associate, Growth (Munich Office) at Dataleap because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
 - **Why This Company**: Dataleap feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
+- **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
+- **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
+- **License**: I hold a B sınıfı driving license and I am comfortable with safe and punctual travel responsibilities.
+- **Language**: Turkish native; English A2. I communicate clearly in Turkish and I am improving my English.
+- **Strengths**: My strongest points are güvenli sürüş ve zaman yönetimi; kurumsal temsil ve gizlilik disiplini; ekip koordinasyonu. I am reliable, disciplined, and comfortable working with teams.
+- **Communication Note**: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+- **Contact Channels**: Please note that my phone line has a temporary issue; WhatsApp or e-mail is the best way to reach me quickly.
+- **Work Style**: I do best in roles with clear routines, dependable management, and a respectful team environment.
+- **Why Me**: I bring a practical mindset, operational discipline, and a willingness to take responsibility and learn quickly.
+
+## Robotics Operator - Working Student (20hrs / week) — Sensmore
+- **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
+- **Why This Role**: I am applying for Robotics Operator - Working Student (20hrs / week) at Sensmore because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
+- **Why This Company**: Sensmore feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
 - **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
 - **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
 - **License**: I hold a B sınıfı driving license and I am comfortable with safe and punctual travel responsibilities.

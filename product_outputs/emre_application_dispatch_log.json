@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:31:06.974288+00:00",
+  "generated_at": "2026-12-27T19:45:49.308379+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -22,9 +22,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "10e9659e319ee5",
-      "company": "Credit Wellness, LLC",
-      "title": "Inside Sales Contractor",
+      "job_id": "e065ade4a7e3fd",
+      "company": "The Config Team",
+      "title": "Join our trusted contractor network",
       "status": "skipped",
       "contact_email": "",
       "score": 53,
@@ -32,9 +32,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "e065ade4a7e3fd",
-      "company": "The Config Team",
-      "title": "Join our trusted contractor network",
+      "job_id": "10e9659e319ee5",
+      "company": "Credit Wellness, LLC",
+      "title": "Inside Sales Contractor",
       "status": "skipped",
       "contact_email": "",
       "score": 53,
@@ -102,12 +102,12 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "644279d2c2fb54",
+      "job_id": "3f1ac9dec9f774",
       "company": "Harvey",
-      "title": "GTM Systems Administrator, EMEA",
+      "title": "Legal Innovation Partner, Munich",
       "status": "skipped",
       "contact_email": "",
-      "score": 41,
+      "score": 39,
       "resume_attached": true,
       "apply_threshold": 55
     },
@@ -205,6 +205,16 @@
       "job_id": "3a421f392e9670",
       "company": "Dataleap",
       "title": "Founders Associate, Growth (Munich Office)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 34,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "33071af2677e61",
+      "company": "Sensmore",
+      "title": "Robotics Operator - Working Student (20hrs / week)",
       "status": "skipped",
       "contact_email": "",
       "score": 34,

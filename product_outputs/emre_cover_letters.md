@@ -46,29 +46,6 @@ Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta 
 Best,
 Emre Coşa
 
-## Inside Sales Contractor — Credit Wellness, LLC
-Hello Credit Wellness, LLC team,
-
-I am excited to apply for Inside Sales Contractor. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
----
-
-Hello Credit Wellness, LLC team,
-
-I am applying for Inside Sales Contractor because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
-
-I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
 ## Join our trusted contractor network — The Config Team
 Hello The Config Team team,
 
@@ -84,6 +61,29 @@ Emre Coşa
 Hello The Config Team team,
 
 I am applying for Join our trusted contractor network because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+
+I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+## Inside Sales Contractor — Credit Wellness, LLC
+Hello Credit Wellness, LLC team,
+
+I am excited to apply for Inside Sales Contractor. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+---
+
+Hello Credit Wellness, LLC team,
+
+I am applying for Inside Sales Contractor because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
 
 I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
 
@@ -230,10 +230,10 @@ Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta 
 Best,
 Emre Coşa
 
-## GTM Systems Administrator, EMEA — Harvey
+## Legal Innovation Partner, Munich — Harvey
 Hello Harvey team,
 
-I am excited to apply for GTM Systems Administrator, EMEA. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+I am excited to apply for Legal Innovation Partner, Munich. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
 
 Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
 
@@ -244,7 +244,7 @@ Emre Coşa
 
 Hello Harvey team,
 
-I am applying for GTM Systems Administrator, EMEA because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+I am applying for Legal Innovation Partner, Munich because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
 
 I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
 
@@ -475,6 +475,29 @@ Emre Coşa
 Hello Dataleap team,
 
 I am applying for Founders Associate, Growth (Munich Office) because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+
+I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+## Robotics Operator - Working Student (20hrs / week) — Sensmore
+Hello Sensmore team,
+
+I am excited to apply for Robotics Operator - Working Student (20hrs / week). I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+---
+
+Hello Sensmore team,
+
+I am applying for Robotics Operator - Working Student (20hrs / week) because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
 
 I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
 
