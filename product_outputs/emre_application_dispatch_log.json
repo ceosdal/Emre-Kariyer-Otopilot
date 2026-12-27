@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:45:50.806186+00:00",
+  "generated_at": "2026-12-27T04:01:19.466080+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -152,19 +152,19 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "3a421f392e9670",
-      "company": "Dataleap",
-      "title": "Founders Associate, Growth (Munich Office)",
+      "job_id": "c13d1e1e6a6471",
+      "company": "Kpler",
+      "title": "Market Data Analyst - Dry Bulk",
       "status": "skipped",
       "contact_email": "",
-      "score": 34,
+      "score": 36,
       "resume_attached": true,
       "apply_threshold": 55
     },
     {
-      "job_id": "bd3436e5e7425e",
-      "company": "Informadis",
-      "title": "Administrateur système réseau/Administratrice système réseau",
+      "job_id": "3a421f392e9670",
+      "company": "Dataleap",
+      "title": "Founders Associate, Growth (Munich Office)",
       "status": "skipped",
       "contact_email": "",
       "score": 34,

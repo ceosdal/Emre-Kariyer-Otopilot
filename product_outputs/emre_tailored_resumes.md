@@ -528,6 +528,41 @@ MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takib
 
 
 ---
+**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562
+
+# Emre Coşa
+**Market Data Analyst - Dry Bulk Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Kpler bünyesindeki Market Data Analyst - Dry Bulk pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Market, Data, Analyst, Dry, Bulk
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Protokol, zaman yönetimi, rota planlama ve gizlilik)
+- KARACA - Montaj Personeli (Operasyonel düzen, ekip koordinasyonu ve iş takibi)
+- Norse Shipyard - Teknik Personel (Saha operasyonlarında disiplin ve raporlama)
+
+## Diğer Deneyimler
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
+- Sak Denizcilik - Teknik Personel
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
 **Başvuru Linki:** https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277
 
 # Emre Coşa
@@ -540,42 +575,6 @@ Dataleap bünyesindeki Founders Associate, Growth (Munich Office) pozisyonu içi
 
 ## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
 MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takibi, Zaman Yönetimi, Founders, Associate, Growth, Munich, Office
-
-## İlgili Deneyim ve Güçlü Yönler
-- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
-- Dil: Turkish native; English A2
-- Ehliyet: B sınıfı
-- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Kurumsal temsil, gizlilik disiplini ve düzenli iletişim)
-- KARACA - Montaj Personeli (Süreç takibi, kayıt ve iş düzeni)
-- Microsoft Office (Excel, Word, PowerPoint, Outlook) ile günlük operasyon ve dokümantasyon desteği
-
-## Diğer Deneyimler
-- Dürümle - Mutfak Personeli
-- KFC - Mutfak Personeli
-- Norse Shipyard - Teknik Personel
-- Seltas Shipyard - Tersane İşçisi
-- Sak Denizcilik - Teknik Personel
-
-## Eğitim & Belgeler
-- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- B sınıfı
-- Dil: Turkish native; English A2
-
-
----
-**Başvuru Linki:** https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372
-
-# Emre Coşa
-**Administrateur système réseau/Administratrice système réseau Adayı** | Pendik / İstanbul
-E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
-> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
-## Profesyonel Özet
-Informadis bünyesindeki Administrateur système réseau/Administratrice système réseau pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
-
-## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
-MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takibi, Zaman Yönetimi, Administrateur, syst, seau/Administratrice, seau
 
 ## İlgili Deneyim ve Güçlü Yönler
 - Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
