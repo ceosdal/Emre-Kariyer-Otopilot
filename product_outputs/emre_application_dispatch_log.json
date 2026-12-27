@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:45:54.549780+00:00",
+  "generated_at": "2026-12-27T14:01:17.663687+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -178,6 +178,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 36,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "a5b074c5776393",
+      "company": "Nomios",
+      "title": "Ingénieur Réseaux Sécurité support L2/L3 Palo Alto",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 35,
       "resume_attached": true,
       "apply_threshold": 55
     },

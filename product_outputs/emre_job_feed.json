@@ -90,19 +90,19 @@
     "snippet": "İŞKUR resmi sisteminde tam zamanlı, sigortalı ve güvenilir lojistik/operasyon açık iş ilanları."
   },
   {
-    "job_id": "3f1ac9dec9f774",
-    "title": "Legal Innovation Partner, Munich",
-    "company": "Harvey",
-    "location": "Munich",
+    "job_id": "e94ac1ec17f34c",
+    "title": "Graduate Product Designer 2027 (London)",
+    "company": "Deliveroo",
+    "location": "London",
     "remote": false,
     "currency": "TRY",
     "salary_min": "",
     "salary_max": "",
     "source": "arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-innovation-partner-munich-404256",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-innovation-partner-munich-404256",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-37678",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-37678",
     "contact_email": "",
-    "snippet": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is"
+    "snippet": "<div class=\"content-intro\"><p><strong>Our Global Structure</strong></p> <p><br>Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and lea"
   },
   {
     "job_id": "d79f3ad882a199",
@@ -180,34 +180,19 @@
     "snippet": "<p><strong><span data-contrast=\"auto\">Job Summary:</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></p> <p><span data-contrast=\"auto\">&nbsp;AvePoint is seeking a highly analytical Data Analyst to support and scale our global partner business. In this rol"
   },
   {
-    "job_id": "9fbaa4768f20f1",
-    "title": "Revenue Controller",
-    "company": "Kraken",
-    "location": "London, UK",
+    "job_id": "a5b074c5776393",
+    "title": "Ingénieur Réseaux Sécurité support L2/L3 Palo Alto",
+    "company": "Nomios",
+    "location": "Boulogne Billancourt, Île-de-France, France",
     "remote": false,
     "currency": "TRY",
     "salary_min": "",
     "salary_max": "",
     "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/revenue-controller-london-471499",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/revenue-controller-london-471499",
+    "url": "https://www.arbeitnow.fr/jobs/companies/nomios/ingenieur-reseaux-securite-support-l2-l3-palo-alto-boulogne-billancourt-230781",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/nomios/ingenieur-reseaux-securite-support-l2-l3-palo-alto-boulogne-billancourt-230781",
     "contact_email": "",
-    "snippet": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
-  },
-  {
-    "job_id": "212945c7f88014",
-    "title": "Junior Financial Controller",
-    "company": "Nivoda",
-    "location": "Remote - European timezone",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608",
-    "contact_email": "",
-    "snippet": "About Nivoda 💎 Nivoda is the B2B marketplace rebuilding how the jewellery industry works. We connect independent jewellery retailers with a global network of diamond and gemstone suppliers, so a jeweller in Denver or Devon can source from anywhere in the world"
+    "snippet": "Nomios, acteur incontournable dans l’intégration des infrastructures de sécurité et réseaux, propose à ses clients des offres sur mesure concernant : l’audit et le conseil, l’intégration, le support, les services managés, SOC, GRC, l’accompagnement longue duré"
   },
   {
     "job_id": "caaf7783e7cba1",
@@ -330,6 +315,21 @@
     "snippet": "Krijg jij energie van data en wil je bouwen aan iets waar je echt trots op kunt zijn? Bij Prijsvrij Vakanties en D-reizen draait alles om data: van betrouwbare datastromen tot automatiseringen, dashboards en analyses die collega’s helpen betere keuzes te maken"
   },
   {
+    "job_id": "3f1ac9dec9f774",
+    "title": "Legal Innovation Partner, Munich",
+    "company": "Harvey",
+    "location": "Munich",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-innovation-partner-munich-404256",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-innovation-partner-munich-404256",
+    "contact_email": "",
+    "snippet": "Why Harvey At Harvey, we’re transforming how legal and professional services operate. By combining frontier agentic AI, an enterprise-grade platform, and deep domain expertise, we’re reshaping how critical knowledge work gets done for decades to come. This is"
+  },
+  {
     "job_id": "1223406bb687ac",
     "title": "Electrical Systems Designer (all genders)",
     "company": "væridion",
@@ -358,6 +358,36 @@
     "apply_url": "https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277",
     "contact_email": "",
     "snippet": "About Dataleap Dataleap is the agentic operating system for the enterprise: a coding agent for business users. With Dataleap, teams build, scale and manage agentic systems, where agents, apps and chat work as one connected system. Agents do the grunt work, and"
+  },
+  {
+    "job_id": "9fbaa4768f20f1",
+    "title": "Revenue Controller",
+    "company": "Kraken",
+    "location": "London, UK",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/revenue-controller-london-471499",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/revenue-controller-london-471499",
+    "contact_email": "",
+    "snippet": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
+  },
+  {
+    "job_id": "212945c7f88014",
+    "title": "Junior Financial Controller",
+    "company": "Nivoda",
+    "location": "Remote - European timezone",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608",
+    "contact_email": "",
+    "snippet": "About Nivoda 💎 Nivoda is the B2B marketplace rebuilding how the jewellery industry works. We connect independent jewellery retailers with a global network of diamond and gemstone suppliers, so a jeweller in Denver or Devon can source from anywhere in the world"
   },
   {
     "job_id": "0032743d3bae9b",
