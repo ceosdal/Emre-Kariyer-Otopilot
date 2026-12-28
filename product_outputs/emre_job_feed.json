@@ -420,21 +420,6 @@
     "snippet": "<p><strong><span data-contrast=\"auto\">Job Summary:</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></p> <p><span data-contrast=\"auto\">&nbsp;AvePoint is seeking a highly analytical Data Analyst to support and scale our global partner business. In this rol"
   },
   {
-    "job_id": "9fbaa4768f20f1",
-    "title": "Revenue Controller",
-    "company": "Kraken",
-    "location": "London, UK",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/revenue-controller-london-471499",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/revenue-controller-london-471499",
-    "contact_email": "",
-    "snippet": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
-  },
-  {
     "job_id": "2c8ea11d2f879e",
     "title": "English Language Instructor",
     "company": "TransPerfect",
@@ -1153,6 +1138,21 @@
     "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
     "contact_email": "",
     "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
+  },
+  {
+    "job_id": "9fbaa4768f20f1",
+    "title": "Revenue Controller",
+    "company": "Kraken",
+    "location": "London, UK",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/revenue-controller-london-471499",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/kraken/revenue-controller-london-471499",
+    "contact_email": "",
+    "snippet": "Help us use technology to make a big green dent in the universe! Kraken powers some of the most innovative global developments in energy. We create the technology that redefines utilities and unlocks a new energy system of the future. By optimising renewable g"
   },
   {
     "job_id": "b5b56f23317fdf",
