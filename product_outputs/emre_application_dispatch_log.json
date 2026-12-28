@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:15:51.107005+00:00",
+  "generated_at": "2026-12-28T09:31:07.053904+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -85,6 +85,16 @@
       "job_id": "a310438a4b6025",
       "company": "Tandem Health",
       "title": "Medical Operations - Netherlands",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "ffb26e271c6924",
+      "company": "Avepoint",
+      "title": "Data Analyst",
       "status": "skipped",
       "contact_email": "",
       "score": 43,
@@ -178,16 +188,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 37,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "c13d1e1e6a6471",
-      "company": "Kpler",
-      "title": "Market Data Analyst - Dry Bulk",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 36,
       "resume_attached": true,
       "apply_threshold": 55
     },
