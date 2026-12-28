@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T16:31:13.556626+00:00",
+  "generated_at": "2026-12-28T16:45:51.306629+00:00",
   "report": {
-    "generated_at": "2026-12-28T16:31:13.555704+00:00",
+    "generated_at": "2026-12-28T16:45:51.306144+00:00",
     "candidate": "Emre Coşa",
     "report_sent": false,
     "report_recipient": "cosaemre@gmail.com",
@@ -10,9 +10,9 @@
     "apply_threshold": 55
   },
   "report_meta": {
-    "generated_at": "2026-12-28T16:31:12.886777+00:00",
+    "generated_at": "2026-12-28T16:45:50.712478+00:00",
     "candidate_name": "Emre Coşa",
-    "seen_jobs": 25,
+    "seen_jobs": 26,
     "ready_for_application": 1,
     "top_jobs": [
       {
@@ -43,15 +43,6 @@
         "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/data-scientist-credit-risk-modelling-london-1310"
       },
       {
-        "company": "The Config Team",
-        "title": "Join our trusted contractor network",
-        "score": 53,
-        "remote": true,
-        "location": "Remote job",
-        "contact_email": "",
-        "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448"
-      },
-      {
         "company": "Credit Wellness, LLC",
         "title": "Inside Sales Contractor",
         "score": 53,
@@ -59,6 +50,15 @@
         "location": "Worldwide",
         "contact_email": "",
         "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540"
+      },
+      {
+        "company": "The Config Team",
+        "title": "Join our trusted contractor network",
+        "score": 53,
+        "remote": true,
+        "location": "Remote job",
+        "contact_email": "",
+        "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448"
       },
       {
         "company": "Indeed Türkiye",

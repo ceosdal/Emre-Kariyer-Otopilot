@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:31:13.556116+00:00",
+  "generated_at": "2026-12-28T16:45:51.306344+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -32,9 +32,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "e065ade4a7e3fd",
-      "company": "The Config Team",
-      "title": "Join our trusted contractor network",
+      "job_id": "10e9659e319ee5",
+      "company": "Credit Wellness, LLC",
+      "title": "Inside Sales Contractor",
       "status": "skipped",
       "contact_email": "",
       "score": 53,
@@ -42,9 +42,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "10e9659e319ee5",
-      "company": "Credit Wellness, LLC",
-      "title": "Inside Sales Contractor",
+      "job_id": "e065ade4a7e3fd",
+      "company": "The Config Team",
+      "title": "Join our trusted contractor network",
       "status": "skipped",
       "contact_email": "",
       "score": 53,
@@ -208,6 +208,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 35,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "bd3436e5e7425e",
+      "company": "Informadis",
+      "title": "Administrateur système réseau/Administratrice système réseau",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 34,
       "resume_attached": true,
       "apply_threshold": 55
     },

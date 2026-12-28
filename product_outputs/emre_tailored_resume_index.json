@@ -24,20 +24,20 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/data-scientist-credit-risk-modelling-london-1310"
   },
   {
-    "job_id": "e065ade4a7e3fd",
-    "title": "Join our trusted contractor network",
-    "company": "The Config Team",
-    "bucket": "operations",
-    "score": 53,
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448"
-  },
-  {
     "job_id": "10e9659e319ee5",
     "title": "Inside Sales Contractor",
     "company": "Credit Wellness, LLC",
     "bucket": "technical",
     "score": 53,
     "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540"
+  },
+  {
+    "job_id": "e065ade4a7e3fd",
+    "title": "Join our trusted contractor network",
+    "company": "The Config Team",
+    "bucket": "operations",
+    "score": 53,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448"
   },
   {
     "job_id": "4f4bb16249ff9a",
@@ -166,6 +166,14 @@
     "bucket": "operations",
     "score": 35,
     "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844"
+  },
+  {
+    "job_id": "bd3436e5e7425e",
+    "title": "Administrateur système réseau/Administratrice système réseau",
+    "company": "Informadis",
+    "bucket": "office",
+    "score": 34,
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372"
   },
   {
     "job_id": "3a421f392e9670",
