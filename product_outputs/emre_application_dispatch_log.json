@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:31:10.557860+00:00",
+  "generated_at": "2026-12-28T15:45:54.368027+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -128,16 +128,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 43,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "3f1ac9dec9f774",
-      "company": "Harvey",
-      "title": "Legal Innovation Partner, Munich",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 39,
       "resume_attached": true,
       "apply_threshold": 55
     },

@@ -78,12 +78,6 @@
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
-## Legal Innovation Partner, Munich — Harvey
-- Fit: Strong fit for Legal Innovation Partner, Munich because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
-- Matched signals: None
-- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
-- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
 ## Learning / Instructional Designer, AI Enablement — Xdesign
 - Fit: Strong fit for Learning / Instructional Designer, AI Enablement because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
