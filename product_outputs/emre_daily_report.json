@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T14:45:48.791780+00:00",
+  "generated_at": "2026-12-28T15:01:15.448863+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 26,
+  "seen_jobs": 27,
   "ready_for_application": 1,
   "top_jobs": [
     {
@@ -59,6 +59,15 @@
       "apply_url": "https://tr.indeed.com/q-yetistirilmek-uzere-personel-l-gebze-is-ilanlari.html"
     },
     {
+      "company": "Synovolt AG",
+      "title": "Elektroingenieur / Systemingenieur",
+      "score": 52,
+      "remote": false,
+      "location": "Thun",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/elektroingenieur-systemingenieur-thun-372621"
+    },
+    {
       "company": "Circuithub",
       "title": "Group Financial Accountant",
       "score": 50,
@@ -84,15 +93,6 @@
       "location": "Leiden",
       "contact_email": "",
       "apply_url": "https://www.arbeitnow.nl/jobs/companies/tandem-health/medical-operations-netherlands-leiden-9473"
-    },
-    {
-      "company": "Checkatrade",
-      "title": "Trade Support Associate",
-      "score": 43,
-      "remote": false,
-      "location": "Lakeside Portsmouth",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/trade-support-associate-lakeside-portsmouth-127038"
     }
   ],
   "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",

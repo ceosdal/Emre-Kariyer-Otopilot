@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:45:49.374604+00:00",
+  "generated_at": "2026-12-28T15:01:16.067502+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -55,6 +55,16 @@
       "job_id": "4f4bb16249ff9a",
       "company": "Indeed Türkiye",
       "title": "Gebze Yetiştirilmek Üzere Personel İlanları",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 52,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "0e54ab2974107b",
+      "company": "Synovolt AG",
+      "title": "Elektroingenieur / Systemingenieur",
       "status": "skipped",
       "contact_email": "",
       "score": 52,
