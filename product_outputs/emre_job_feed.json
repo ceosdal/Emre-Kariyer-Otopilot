@@ -150,19 +150,34 @@
     "snippet": "Projektbeschreibung: Technologie begeistert Sie? Uns auch! Zur Verstärkung unseres Expertenteams bei unserem Kunden aus der Funk- und Kommunikationsbranche suchen wir einen Projektkoordinator (m/w/x) in Festanstellung bei K-tronik. Wir freuen uns darauf, Sie p"
   },
   {
-    "job_id": "2d493002a4938d",
-    "title": "Social Media Marketing",
-    "company": "Medienberatung Blome",
-    "location": "Berlin",
-    "remote": true,
+    "job_id": "fd813d14248ae2",
+    "title": "Executive Assistant",
+    "company": "Omnea",
+    "location": "London",
+    "remote": false,
     "currency": "TRY",
     "salary_min": "",
     "salary_max": "",
     "source": "arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/executive-assistant-london-318050",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/executive-assistant-london-318050",
     "contact_email": "",
-    "snippet": "Über Medienberatung Blome Ich bin Jana, Gründerin von Medienberatung Blome, und betreue Unternehmen aus unterschiedlichen Branchen in den Bereichen Social Media, Webdesign, Mediengestaltung und strategisches Marketing. Ich bin neugierig, probiere gerne neue Me"
+    "snippet": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes that: our agents capture requests, route"
+  },
+  {
+    "job_id": "fa8b2d38f5386b",
+    "title": "AI Transformation Strategist",
+    "company": "Omnea",
+    "location": "London",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/ai-transformation-strategist-london-26462",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/omnea/ai-transformation-strategist-london-26462",
+    "contact_email": "",
+    "snippet": "Our Mission: Omnea is the agentic operating system for procurement. Procurement touches every pound a business spends, yet requests still stall for weeks and approvals get lost in inboxes. Our AI-first platform changes that: our agents capture requests, route"
   },
   {
     "job_id": "7fb69f1bfb0b62",
@@ -418,6 +433,21 @@
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/mollie/model-risk-officer-amsterdam-110764",
     "contact_email": "",
     "snippet": "Build with us Since 2004, we've had one clear goal: to make payments and money management effortless for every business in Europe. Today, more than 250,000 companies use Mollie to get paid, manage money and grow, with products designed to be simple, scalable,"
+  },
+  {
+    "job_id": "2d493002a4938d",
+    "title": "Social Media Marketing",
+    "company": "Medienberatung Blome",
+    "location": "Berlin",
+    "remote": true,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734",
+    "contact_email": "",
+    "snippet": "Über Medienberatung Blome Ich bin Jana, Gründerin von Medienberatung Blome, und betreue Unternehmen aus unterschiedlichen Branchen in den Bereichen Social Media, Webdesign, Mediengestaltung und strategisches Marketing. Ich bin neugierig, probiere gerne neue Me"
   },
   {
     "job_id": "490a04ee7cbbc8",
