@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:15:50.947190+00:00",
+  "generated_at": "2026-12-28T16:31:13.556116+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -208,16 +208,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 35,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "bd3436e5e7425e",
-      "company": "Informadis",
-      "title": "Administrateur système réseau/Administratrice système réseau",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 34,
       "resume_attached": true,
       "apply_threshold": 55
     },
