@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T19:31:18.843414+00:00",
+  "generated_at": "2026-12-28T19:45:55.318360+00:00",
   "report": {
-    "generated_at": "2026-12-28T19:31:18.842867+00:00",
+    "generated_at": "2026-12-28T19:45:55.317525+00:00",
     "candidate": "Emre Coşa",
     "report_sent": false,
     "report_recipient": "cosaemre@gmail.com",
@@ -10,7 +10,7 @@
     "apply_threshold": 55
   },
   "report_meta": {
-    "generated_at": "2026-12-28T19:31:18.248792+00:00",
+    "generated_at": "2026-12-28T19:45:54.399355+00:00",
     "candidate_name": "Emre Coşa",
     "seen_jobs": 26,
     "ready_for_application": 1,
@@ -79,13 +79,13 @@
         "apply_url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/elektroingenieur-systemingenieur-thun-372621"
       },
       {
-        "company": "Circuithub",
-        "title": "Group Financial Accountant",
+        "company": "Nivoda",
+        "title": "Junior Financial Controller",
         "score": 50,
         "remote": false,
-        "location": "UK",
+        "location": "Remote - European timezone",
         "contact_email": "",
-        "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/circuithub/group-financial-accountant-uk-36171"
+        "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608"
       },
       {
         "company": "İŞKUR E-Şube",

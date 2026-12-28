@@ -14,7 +14,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_application",
-    "generated_at": "2026-12-28T19:31:18.248718+00:00",
+    "generated_at": "2026-12-28T19:45:54.399217+00:00",
     "role": "Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları",
     "match_keywords": [
       "Pendik",
@@ -50,7 +50,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248734+00:00",
+    "generated_at": "2026-12-28T19:45:54.399244+00:00",
     "role": "Customer Service Representative",
     "match_keywords": [
       "Customer",
@@ -82,7 +82,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248737+00:00",
+    "generated_at": "2026-12-28T19:45:54.399249+00:00",
     "role": "Data Scientist - Credit Risk Modelling",
     "match_keywords": [
       "Data",
@@ -116,7 +116,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248739+00:00",
+    "generated_at": "2026-12-28T19:45:54.399253+00:00",
     "role": "Inside Sales Contractor",
     "match_keywords": [
       "Inside",
@@ -150,7 +150,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248740+00:00",
+    "generated_at": "2026-12-28T19:45:54.399257+00:00",
     "role": "Join our trusted contractor network",
     "match_keywords": [
       "Join",
@@ -187,7 +187,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248742+00:00",
+    "generated_at": "2026-12-28T19:45:54.399260+00:00",
     "role": "Gebze Yetiştirilmek Üzere Personel İlanları",
     "match_keywords": [
       "Gebze",
@@ -222,7 +222,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248744+00:00",
+    "generated_at": "2026-12-28T19:45:54.399263+00:00",
     "role": "Elektroingenieur / Systemingenieur",
     "match_keywords": [
       "Elektroingenieur",
@@ -239,29 +239,32 @@
     ]
   },
   {
-    "job_id": "0032743d3bae9b",
-    "title": "Group Financial Accountant",
-    "company": "Circuithub",
-    "location": "UK",
+    "job_id": "212945c7f88014",
+    "title": "Junior Financial Controller",
+    "company": "Nivoda",
+    "location": "Remote - European timezone",
     "remote": false,
     "currency": "TRY",
     "score": 50,
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/circuithub/group-financial-accountant-uk-36171",
-    "contact_email": null,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608",
+    "contact_email": "",
     "salary_expectation": "45000 TRY",
     "contact_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248747+00:00",
-    "role": "Group Financial Accountant",
+    "generated_at": "2026-12-28T19:45:54.399266+00:00",
+    "role": "Junior Financial Controller",
     "match_keywords": [
-      "Group",
+      "Junior",
       "Financial",
-      "Accountant",
-      "Circuithub"
+      "Controller",
+      "Nivoda",
+      "Remote",
+      "European",
+      "timezone"
     ],
-    "fit_summary": "Strong fit for Group Financial Accountant because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.",
+    "fit_summary": "Strong fit for Junior Financial Controller because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.",
     "matched_signals": [],
     "tailoring_notes": [
       "Lead with responsibility, punctuality, and team coordination.",
@@ -284,7 +287,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248749+00:00",
+    "generated_at": "2026-12-28T19:45:54.399270+00:00",
     "role": "İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar)",
     "match_keywords": [
       "İstanbul",
@@ -319,7 +322,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248750+00:00",
+    "generated_at": "2026-12-28T19:45:54.399273+00:00",
     "role": "Medical Operations - Netherlands",
     "match_keywords": [
       "Medical",
@@ -330,6 +333,37 @@
       "Leiden"
     ],
     "fit_summary": "Strong fit for Medical Operations - Netherlands because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.",
+    "matched_signals": [],
+    "tailoring_notes": [
+      "Lead with responsibility, punctuality, and team coordination.",
+      "Highlight Pendik, İstanbul proximity where relevant.",
+      "Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited."
+    ]
+  },
+  {
+    "job_id": "ffb26e271c6924",
+    "title": "Data Analyst",
+    "company": "Avepoint",
+    "location": "London",
+    "remote": false,
+    "currency": "TRY",
+    "score": 43,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/avepoint/data-analyst-london-308956",
+    "contact_email": "",
+    "salary_expectation": "45000 TRY",
+    "contact_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
+    "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
+    "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
+    "status": "queued_for_review",
+    "generated_at": "2026-12-28T19:45:54.399277+00:00",
+    "role": "Data Analyst",
+    "match_keywords": [
+      "Data",
+      "Analyst",
+      "Avepoint",
+      "London"
+    ],
+    "fit_summary": "Strong fit for Data Analyst because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.",
     "matched_signals": [],
     "tailoring_notes": [
       "Lead with responsibility, punctuality, and team coordination.",
@@ -352,7 +386,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248752+00:00",
+    "generated_at": "2026-12-28T19:45:54.399280+00:00",
     "role": "Trade Support Associate",
     "match_keywords": [
       "Trade",
@@ -385,7 +419,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248753+00:00",
+    "generated_at": "2026-12-28T19:45:54.399282+00:00",
     "role": "Enterprise AI Product Owner",
     "match_keywords": [
       "Enterprise",
@@ -418,7 +452,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248755+00:00",
+    "generated_at": "2026-12-28T19:45:54.399289+00:00",
     "role": "Enterprise AI Product Owner",
     "match_keywords": [
       "Enterprise",
@@ -451,7 +485,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248756+00:00",
+    "generated_at": "2026-12-28T19:45:54.399292+00:00",
     "role": "Learning / Instructional Designer, AI Enablement",
     "match_keywords": [
       "Learning",
@@ -483,7 +517,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248758+00:00",
+    "generated_at": "2026-12-28T19:45:54.399296+00:00",
     "role": "Non-Destructive Testing Technician – Level 2",
     "match_keywords": [
       "Non",
@@ -519,7 +553,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248760+00:00",
+    "generated_at": "2026-12-28T19:45:54.399299+00:00",
     "role": "GTM Associate",
     "match_keywords": [
       "GTM",
@@ -550,7 +584,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248762+00:00",
+    "generated_at": "2026-12-28T19:45:54.399302+00:00",
     "role": "Business Analyst, Client Data and Onboarding",
     "match_keywords": [
       "Business",
@@ -588,7 +622,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248763+00:00",
+    "generated_at": "2026-12-28T19:45:54.399305+00:00",
     "role": "Model Risk Officer",
     "match_keywords": [
       "Model",
@@ -598,41 +632,6 @@
       "Amsterdam"
     ],
     "fit_summary": "Strong fit for Model Risk Officer because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.",
-    "matched_signals": [],
-    "tailoring_notes": [
-      "Lead with responsibility, punctuality, and team coordination.",
-      "Highlight Pendik, İstanbul proximity where relevant.",
-      "Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited."
-    ]
-  },
-  {
-    "job_id": "c13d1e1e6a6471",
-    "title": "Market Data Analyst - Dry Bulk",
-    "company": "Kpler",
-    "location": "United Kingdom",
-    "remote": false,
-    "currency": "TRY",
-    "score": 36,
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562",
-    "contact_email": null,
-    "salary_expectation": "45000 TRY",
-    "contact_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
-    "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
-    "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
-    "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248765+00:00",
-    "role": "Market Data Analyst - Dry Bulk",
-    "match_keywords": [
-      "Market",
-      "Data",
-      "Analyst",
-      "Dry",
-      "Bulk",
-      "Kpler",
-      "United",
-      "Kingdom"
-    ],
-    "fit_summary": "Strong fit for Market Data Analyst - Dry Bulk because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.",
     "matched_signals": [],
     "tailoring_notes": [
       "Lead with responsibility, punctuality, and team coordination.",
@@ -655,7 +654,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248766+00:00",
+    "generated_at": "2026-12-28T19:45:54.399308+00:00",
     "role": "Ingénieur Réseaux Sécurité support L2/L3 Palo Alto",
     "match_keywords": [
       "Ing",
@@ -693,7 +692,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248768+00:00",
+    "generated_at": "2026-12-28T19:45:54.399311+00:00",
     "role": "Growth Strategist",
     "match_keywords": [
       "Growth",
@@ -725,7 +724,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248769+00:00",
+    "generated_at": "2026-12-28T19:45:54.399314+00:00",
     "role": "Administrateur système réseau/Administratrice système réseau",
     "match_keywords": [
       "Administrateur",
@@ -760,7 +759,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248771+00:00",
+    "generated_at": "2026-12-28T19:45:54.399317+00:00",
     "role": "Founders Associate, Growth (Munich Office)",
     "match_keywords": [
       "Founders",
@@ -793,7 +792,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248772+00:00",
+    "generated_at": "2026-12-28T19:45:54.399321+00:00",
     "role": "Robotics Operator - Working Student (20hrs / week)",
     "match_keywords": [
       "Robotics",
@@ -829,7 +828,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248773+00:00",
+    "generated_at": "2026-12-28T19:45:54.399323+00:00",
     "role": "Privacy & AI Officer",
     "match_keywords": [
       "Privacy",
@@ -863,7 +862,7 @@
     "whatsapp_message_template": "Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.",
     "communication_instruction": "Telefon araması yerine WhatsApp veya e-posta tercih edin.",
     "status": "queued_for_review",
-    "generated_at": "2026-12-28T19:31:18.248775+00:00",
+    "generated_at": "2026-12-28T19:45:54.399326+00:00",
     "role": "SAP Ariba Expert – AI Procurement Integration (all genders)",
     "match_keywords": [
       "SAP",

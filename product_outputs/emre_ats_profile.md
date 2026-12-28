@@ -42,8 +42,8 @@
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
-## Group Financial Accountant — Circuithub
-- Fit: Strong fit for Group Financial Accountant because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
+## Junior Financial Controller — Nivoda
+- Fit: Strong fit for Junior Financial Controller because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
@@ -56,6 +56,12 @@
 
 ## Medical Operations - Netherlands — Tandem Health
 - Fit: Strong fit for Medical Operations - Netherlands because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
+- Matched signals: None
+- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
+- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Data Analyst — Avepoint
+- Fit: Strong fit for Data Analyst because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
@@ -104,12 +110,6 @@
 
 ## Model Risk Officer — Mollie
 - Fit: Strong fit for Model Risk Officer because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
-- Matched signals: None
-- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
-- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
-## Market Data Analyst - Dry Bulk — Kpler
-- Fit: Strong fit for Market Data Analyst - Dry Bulk because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.

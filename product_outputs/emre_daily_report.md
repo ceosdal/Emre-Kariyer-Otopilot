@@ -1,6 +1,6 @@
 # Emre Daily Career Report
 
-- Generated: 2026-12-28T19:31:18.248792+00:00
+- Generated: 2026-12-28T19:45:54.399355+00:00
 - Candidate: Emre Coşa
 - Jobs seen: 26
 - Ready for application: 1
@@ -14,6 +14,6 @@
 - The Config Team — Join our trusted contractor network | Score: 53 | Remote: True | Location: Remote job
 - Indeed Türkiye — Gebze Yetiştirilmek Üzere Personel İlanları | Score: 52 | Remote: False | Location: Gebze / Kocaeli
 - Synovolt AG — Elektroingenieur / Systemingenieur | Score: 52 | Remote: False | Location: Thun
-- Circuithub — Group Financial Accountant | Score: 50 | Remote: False | Location: UK
+- Nivoda — Junior Financial Controller | Score: 50 | Remote: False | Location: Remote - European timezone
 - İŞKUR E-Şube — İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar) | Score: 48 | Remote: False | Location: İstanbul Anadolu
 - Tandem Health — Medical Operations - Netherlands | Score: 43 | Remote: False | Location: Leiden

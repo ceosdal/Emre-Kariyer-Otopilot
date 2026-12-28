@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:31:18.843071+00:00",
+  "generated_at": "2026-12-28T19:45:55.317885+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -72,9 +72,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "0032743d3bae9b",
-      "company": "Circuithub",
-      "title": "Group Financial Accountant",
+      "job_id": "212945c7f88014",
+      "company": "Nivoda",
+      "title": "Junior Financial Controller",
       "status": "skipped",
       "contact_email": "",
       "score": 50,
@@ -95,6 +95,16 @@
       "job_id": "a310438a4b6025",
       "company": "Tandem Health",
       "title": "Medical Operations - Netherlands",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "ffb26e271c6924",
+      "company": "Avepoint",
+      "title": "Data Analyst",
       "status": "skipped",
       "contact_email": "",
       "score": 43,
@@ -178,16 +188,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 37,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "c13d1e1e6a6471",
-      "company": "Kpler",
-      "title": "Market Data Analyst - Dry Bulk",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 36,
       "resume_attached": true,
       "apply_threshold": 55
     },

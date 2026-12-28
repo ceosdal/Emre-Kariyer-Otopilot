@@ -6,9 +6,10 @@ job_id,company,title,score,status,remote,location,contact_email,apply_url,salary
 e065ade4a7e3fd,The Config Team,Join our trusted contractor network,53,queued_for_review,True,Remote job,,https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448,45000 TRY
 4f4bb16249ff9a,Indeed Türkiye,Gebze Yetiştirilmek Üzere Personel İlanları,52,queued_for_review,False,Gebze / Kocaeli,,https://tr.indeed.com/q-yetistirilmek-uzere-personel-l-gebze-is-ilanlari.html,45000 TRY
 0e54ab2974107b,Synovolt AG,Elektroingenieur / Systemingenieur,52,queued_for_review,False,Thun,,https://www.arbeitnow.ch/jobs/companies/synovolt-ag/elektroingenieur-systemingenieur-thun-372621,45000 TRY
-0032743d3bae9b,Circuithub,Group Financial Accountant,50,queued_for_review,False,UK,,https://www.arbeitnow.co.uk/jobs/companies/circuithub/group-financial-accountant-uk-36171,45000 TRY
+212945c7f88014,Nivoda,Junior Financial Controller,50,queued_for_review,False,Remote - European timezone,,https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608,45000 TRY
 2f3a6591f62e49,İŞKUR E-Şube,İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar),48,queued_for_review,False,İstanbul Anadolu,,https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=11258&il=34,45000 TRY
 a310438a4b6025,Tandem Health,Medical Operations - Netherlands,43,queued_for_review,False,Leiden,,https://www.arbeitnow.nl/jobs/companies/tandem-health/medical-operations-netherlands-leiden-9473,45000 TRY
+ffb26e271c6924,Avepoint,Data Analyst,43,queued_for_review,False,London,,https://www.arbeitnow.co.uk/jobs/companies/avepoint/data-analyst-london-308956,45000 TRY
 a9dac5a05e6e39,Checkatrade,Trade Support Associate,43,queued_for_review,False,Lakeside Portsmouth,,https://www.arbeitnow.co.uk/jobs/companies/checkatrade/trade-support-associate-lakeside-portsmouth-127038,45000 TRY
 af52663d595790,Legal 500,Enterprise AI Product Owner,43,queued_for_review,False,London,,https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-london-426625,45000 TRY
 ca17f6a9c37157,Legal 500,Enterprise AI Product Owner,43,queued_for_review,False,Leeds,,https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-leeds-310310,45000 TRY
@@ -17,7 +18,6 @@ ca17f6a9c37157,Legal 500,Enterprise AI Product Owner,43,queued_for_review,False,
 3c15a5f4018dba,Modal,GTM Associate,39,queued_for_review,False,London,,https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448,45000 TRY
 82cf2595cf6622,SwissPeak Partners GmbH,"Business Analyst, Client Data and Onboarding",37,queued_for_review,False,"Genève, Genève, Switzerland",,https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-client-data-and-onboarding-geneve-375761,45000 TRY
 59dbcfdc18cf6a,Mollie,Model Risk Officer,37,queued_for_review,False,Amsterdam,,https://www.arbeitnow.nl/jobs/companies/mollie/model-risk-officer-amsterdam-110764,45000 TRY
-c13d1e1e6a6471,Kpler,Market Data Analyst - Dry Bulk,36,queued_for_review,False,United Kingdom,,https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562,45000 TRY
 a5b074c5776393,Nomios,Ingénieur Réseaux Sécurité support L2/L3 Palo Alto,35,queued_for_review,False,"Boulogne Billancourt, Île-de-France, France",,https://www.arbeitnow.fr/jobs/companies/nomios/ingenieur-reseaux-securite-support-l2-l3-palo-alto-boulogne-billancourt-230781,45000 TRY
 504e3d5a877744,Lio,Growth Strategist,35,queued_for_review,False,Munich Office,,https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844,45000 TRY
 bd3436e5e7425e,Informadis,Administrateur système réseau/Administratrice système réseau,34,queued_for_review,False,"Les Ulis, Île-de-France, France",,https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372,45000 TRY
