@@ -72,14 +72,6 @@
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/tandem-health/medical-operations-netherlands-leiden-9473"
   },
   {
-    "job_id": "ffb26e271c6924",
-    "title": "Data Analyst",
-    "company": "Avepoint",
-    "bucket": "operations",
-    "score": 43,
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/avepoint/data-analyst-london-308956"
-  },
-  {
     "job_id": "a9dac5a05e6e39",
     "title": "Trade Support Associate",
     "company": "Checkatrade",
@@ -150,6 +142,14 @@
     "bucket": "office",
     "score": 37,
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/mollie/model-risk-officer-amsterdam-110764"
+  },
+  {
+    "job_id": "c13d1e1e6a6471",
+    "title": "Market Data Analyst - Dry Bulk",
+    "company": "Kpler",
+    "bucket": "operations",
+    "score": 36,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562"
   },
   {
     "job_id": "a5b074c5776393",

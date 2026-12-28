@@ -750,6 +750,36 @@
     "snippet": "About Dataleap Dataleap is the agentic operating system for the enterprise: a coding agent for business users. With Dataleap, teams build, scale and manage agentic systems, where agents, apps and chat work as one connected system. Agents do the grunt work, and"
   },
   {
+    "job_id": "c13d1e1e6a6471",
+    "title": "Market Data Analyst - Dry Bulk",
+    "company": "Kpler",
+    "location": "United Kingdom",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562",
+    "contact_email": "",
+    "snippet": "At Kpler, we are dedicated to helping our clients navigate complex markets with ease. By simplifying global trade information and providing valuable insights, we empower organisations to make informed decisions in commodities, energy, and maritime sectors. Sin"
+  },
+  {
+    "job_id": "ffb26e271c6924",
+    "title": "Data Analyst",
+    "company": "Avepoint",
+    "location": "London",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/avepoint/data-analyst-london-308956",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/avepoint/data-analyst-london-308956",
+    "contact_email": "",
+    "snippet": "<p><strong><span data-contrast=\"auto\">Job Summary:</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></p> <p><span data-contrast=\"auto\">&nbsp;AvePoint is seeking a highly analytical Data Analyst to support and scale our global partner business. In this rol"
+  },
+  {
     "job_id": "9fbaa4768f20f1",
     "title": "Revenue Controller",
     "company": "Kraken",
@@ -883,21 +913,6 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/lovable/founding-business-development-representative-london-254354",
     "contact_email": "",
     "snippet": "TL;DR We're hiring a Founding BDR to build Lovable's business development motion from the ground up. The job is to find, qualify and open the right accounts using a mix of your own outreach and the automation and AI agents you build to run alongside it. You'll"
-  },
-  {
-    "job_id": "6bfba8d0c00d76",
-    "title": "Sales Development Representative",
-    "company": "Attio",
-    "location": "London",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/attio/sales-development-representative-london-140906",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/attio/sales-development-representative-london-140906",
-    "contact_email": "",
-    "snippet": "Attio is the CRM for agentic revenue. Designed for the most ambitious go-to-market teams, it gives companies the power to understand every customer, automate at scale, and build their go-to-market motion exactly as they need. We've raised $116M from some of th"
   },
   {
     "job_id": "7833e0e447f63b",
@@ -1140,34 +1155,19 @@
     "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
   },
   {
-    "job_id": "c13d1e1e6a6471",
-    "title": "Market Data Analyst - Dry Bulk",
-    "company": "Kpler",
-    "location": "United Kingdom",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/kpler/market-data-analyst-dry-bulk-united-kingdom-203562",
-    "contact_email": "",
-    "snippet": "At Kpler, we are dedicated to helping our clients navigate complex markets with ease. By simplifying global trade information and providing valuable insights, we empower organisations to make informed decisions in commodities, energy, and maritime sectors. Sin"
-  },
-  {
-    "job_id": "ffb26e271c6924",
-    "title": "Data Analyst",
-    "company": "Avepoint",
+    "job_id": "6bfba8d0c00d76",
+    "title": "Sales Development Representative",
+    "company": "Attio",
     "location": "London",
     "remote": false,
     "currency": "TRY",
     "salary_min": "",
     "salary_max": "",
     "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/avepoint/data-analyst-london-308956",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/avepoint/data-analyst-london-308956",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/attio/sales-development-representative-london-140906",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/attio/sales-development-representative-london-140906",
     "contact_email": "",
-    "snippet": "<p><strong><span data-contrast=\"auto\">Job Summary:</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></p> <p><span data-contrast=\"auto\">&nbsp;AvePoint is seeking a highly analytical Data Analyst to support and scale our global partner business. In this rol"
+    "snippet": "Attio is the CRM for agentic revenue. Designed for the most ambitious go-to-market teams, it gives companies the power to understand every customer, automate at scale, and build their go-to-market motion exactly as they need. We've raised $116M from some of th"
   },
   {
     "job_id": "2322429479c011",
