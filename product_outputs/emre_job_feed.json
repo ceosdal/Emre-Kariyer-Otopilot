@@ -510,21 +510,6 @@
     "snippet": "About us People assume the supply chain is an automated, algorithmic system. In reality, hundred of thousands of operators acting as the glue between organisations and systems, doing work the world depends on, with tools that have barely changed in decades and"
   },
   {
-    "job_id": "c4db10e1e5c71d",
-    "title": "Machine Learning Researcher",
-    "company": "Neuphonic",
-    "location": "London",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/machine-learning-researcher-london-170517",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/machine-learning-researcher-london-170517",
-    "contact_email": "",
-    "snippet": "Company Neuphonic is building the future of on-device voice AI. We develop ultra-low-latency voice models that enable super-realistic, human-like speech directly on devices. Our focus is on building efficient generative audio models and infrastructure that can"
-  },
-  {
     "job_id": "caaf7783e7cba1",
     "title": "CDI - Sales Executive - Large Accounts",
     "company": "Matera",
@@ -1078,6 +1063,21 @@
     "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
     "contact_email": "",
     "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
+  },
+  {
+    "job_id": "c4db10e1e5c71d",
+    "title": "Machine Learning Researcher",
+    "company": "Neuphonic",
+    "location": "London",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/machine-learning-researcher-london-170517",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/neuphonic/machine-learning-researcher-london-170517",
+    "contact_email": "",
+    "snippet": "Company Neuphonic is building the future of on-device voice AI. We develop ultra-low-latency voice models that enable super-realistic, human-like speech directly on devices. Our focus is on building efficient generative audio models and infrastructure that can"
   },
   {
     "job_id": "61c828dda6bb7c",
