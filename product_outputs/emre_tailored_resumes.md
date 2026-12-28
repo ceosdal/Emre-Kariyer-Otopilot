@@ -176,18 +176,18 @@ Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, W
 
 
 ---
-**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608
+**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/circuithub/group-financial-accountant-uk-36171
 
 # Emre Coşa
-**Junior Financial Controller Adayı** | Pendik / İstanbul
+**Group Financial Accountant Adayı** | Pendik / İstanbul
 E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
 > *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
 ## Profesyonel Özet
-Nivoda bünyesindeki Junior Financial Controller pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+Circuithub bünyesindeki Group Financial Accountant pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
 
 ## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
-Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Junior, Financial, Controller
+Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Group, Financial, Accountant
 
 ## İlgili Deneyim ve Güçlü Yönler
 - Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
