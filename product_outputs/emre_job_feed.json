@@ -765,21 +765,6 @@
     "snippet": "Your Mission: As an Electrical Systems Designer, you will join the Vehicle Systems team and contribute to the development and certification of the VÆRIDION Microliners’ Low-Voltage (LV) electrical and avionics systems. Your primary responsibility will be to ma"
   },
   {
-    "job_id": "3a421f392e9670",
-    "title": "Founders Associate, Growth (Munich Office)",
-    "company": "Dataleap",
-    "location": "Munich",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277",
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277",
-    "contact_email": "",
-    "snippet": "About Dataleap Dataleap is the agentic operating system for the enterprise: a coding agent for business users. With Dataleap, teams build, scale and manage agentic systems, where agents, apps and chat work as one connected system. Agents do the grunt work, and"
-  },
-  {
     "job_id": "61c828dda6bb7c",
     "title": "Activation Specialist (London)",
     "company": "LangChain",
@@ -1198,6 +1183,21 @@
     "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
     "contact_email": "",
     "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
+  },
+  {
+    "job_id": "3a421f392e9670",
+    "title": "Founders Associate, Growth (Munich Office)",
+    "company": "Dataleap",
+    "location": "Munich",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277",
+    "contact_email": "",
+    "snippet": "About Dataleap Dataleap is the agentic operating system for the enterprise: a coding agent for business users. With Dataleap, teams build, scale and manage agentic systems, where agents, apps and chat work as one connected system. Agents do the grunt work, and"
   },
   {
     "job_id": "692e5a14dafd39",
