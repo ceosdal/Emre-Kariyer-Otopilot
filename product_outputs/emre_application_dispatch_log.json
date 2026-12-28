@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:45:49.225059+00:00",
+  "generated_at": "2026-12-28T08:01:16.786268+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -18,6 +18,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 61,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "7fb69f1bfb0b62",
+      "company": "iwoca",
+      "title": "Data Scientist - Credit Risk Modelling",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 53,
       "resume_attached": true,
       "apply_threshold": 55
     },
@@ -68,6 +78,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 48,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "a310438a4b6025",
+      "company": "Tandem Health",
+      "title": "Medical Operations - Netherlands",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
       "resume_attached": true,
       "apply_threshold": 55
     },

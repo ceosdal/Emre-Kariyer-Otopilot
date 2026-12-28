@@ -1,19 +1,19 @@
 # Emre Daily Career Report
 
-- Generated: 2026-12-28T07:45:48.654675+00:00
+- Generated: 2026-12-28T08:01:16.190677+00:00
 - Candidate: Emre Coşa
-- Jobs seen: 24
+- Jobs seen: 26
 - Ready for application: 1
 - Communication note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
 ## Top Matches
 - Indeed Türkiye — Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları | Score: 81 | Remote: False | Location: Pendik / İstanbul
 - ShyftOff — Customer Service Representative | Score: 61 | Remote: True | Location: USA
+- iwoca — Data Scientist - Credit Risk Modelling | Score: 53 | Remote: False | Location: London
 - The Config Team — Join our trusted contractor network | Score: 53 | Remote: True | Location: Remote job
 - Credit Wellness, LLC — Inside Sales Contractor | Score: 53 | Remote: True | Location: Worldwide
 - Indeed Türkiye — Gebze Yetiştirilmek Üzere Personel İlanları | Score: 52 | Remote: False | Location: Gebze / Kocaeli
 - Circuithub — Group Financial Accountant | Score: 50 | Remote: False | Location: UK
 - İŞKUR E-Şube — İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar) | Score: 48 | Remote: False | Location: İstanbul Anadolu
+- Tandem Health — Medical Operations - Netherlands | Score: 43 | Remote: False | Location: Leiden
 - Checkatrade — Trade Support Associate | Score: 43 | Remote: False | Location: Lakeside Portsmouth
-- Legal 500 — Enterprise AI Product Owner | Score: 43 | Remote: False | Location: London
-- Legal 500 — Enterprise AI Product Owner | Score: 43 | Remote: False | Location: Leeds

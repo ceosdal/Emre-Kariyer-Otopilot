@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T07:45:48.654675+00:00",
+  "generated_at": "2026-12-28T08:01:16.190677+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 24,
+  "seen_jobs": 26,
   "ready_for_application": 1,
   "top_jobs": [
     {
@@ -21,6 +21,15 @@
       "location": "USA",
       "contact_email": "",
       "apply_url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171"
+    },
+    {
+      "company": "iwoca",
+      "title": "Data Scientist - Credit Risk Modelling",
+      "score": 53,
+      "remote": false,
+      "location": "London",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/data-scientist-credit-risk-modelling-london-1310"
     },
     {
       "company": "The Config Team",
@@ -68,6 +77,15 @@
       "apply_url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=11258&il=34"
     },
     {
+      "company": "Tandem Health",
+      "title": "Medical Operations - Netherlands",
+      "score": 43,
+      "remote": false,
+      "location": "Leiden",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.nl/jobs/companies/tandem-health/medical-operations-netherlands-leiden-9473"
+    },
+    {
       "company": "Checkatrade",
       "title": "Trade Support Associate",
       "score": 43,
@@ -75,24 +93,6 @@
       "location": "Lakeside Portsmouth",
       "contact_email": "",
       "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/checkatrade/trade-support-associate-lakeside-portsmouth-127038"
-    },
-    {
-      "company": "Legal 500",
-      "title": "Enterprise AI Product Owner",
-      "score": 43,
-      "remote": false,
-      "location": "London",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-london-426625"
-    },
-    {
-      "company": "Legal 500",
-      "title": "Enterprise AI Product Owner",
-      "score": 43,
-      "remote": false,
-      "location": "Leeds",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-leeds-310310"
     }
   ],
   "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
