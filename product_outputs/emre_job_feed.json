@@ -495,21 +495,6 @@
     "snippet": "Company Neuphonic is building the future of on-device voice AI. We develop ultra-low-latency voice models that enable super-realistic, human-like speech directly on devices. Our focus is on building efficient generative audio models and infrastructure that can"
   },
   {
-    "job_id": "e94ac1ec17f34c",
-    "title": "Graduate Product Designer 2027 (London)",
-    "company": "Deliveroo",
-    "location": "London",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-37678",
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-37678",
-    "contact_email": "",
-    "snippet": "<div class=\"content-intro\"><p><strong>Our Global Structure</strong></p> <p><br>Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and lea"
-  },
-  {
     "job_id": "caaf7783e7cba1",
     "title": "CDI - Sales Executive - Large Accounts",
     "company": "Matera",
@@ -538,21 +523,6 @@
     "apply_url": "https://www.arbeitnow.fr/jobs/companies/transperfect/english-language-instructor-paris-124945",
     "contact_email": "",
     "snippet": "Company TransPerfect Language & Cultural Training is part of the TransPerfect solutions, the world’s largest language service and technology solutions provider for global businesses with offices in more than 100 cities around the globe. Position details TransP"
-  },
-  {
-    "job_id": "f0f01f5f712521",
-    "title": "User Researcher",
-    "company": "Dust",
-    "location": "Paris",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.fr/jobs/companies/dust/user-researcher-paris-181295",
-    "apply_url": "https://www.arbeitnow.fr/jobs/companies/dust/user-researcher-paris-181295",
-    "contact_email": "",
-    "snippet": "About Dust Work is being rewritten, and the people holding the pen are the ones who actually run it. With enterprise-grade governance, flexible model choice, and a collaborative interface for humans and agents to work together, Dust empowers AI Operators at th"
   },
   {
     "job_id": "5633121b33eb98",
@@ -656,21 +626,6 @@
     "source": "arbeitnow",
     "url": "https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-ai-ops-zurich-333947",
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-ai-ops-zurich-333947",
-    "contact_email": "",
-    "snippet": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater"
-  },
-  {
-    "job_id": "c65960fe1c009b",
-    "title": "Brand Designer - Web",
-    "company": "Intonate",
-    "location": "Zurich HQ",
-    "remote": false,
-    "currency": "TRY",
-    "salary_min": "",
-    "salary_max": "",
-    "source": "arbeitnow",
-    "url": "https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-web-zurich-473068",
-    "apply_url": "https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-web-zurich-473068",
     "contact_email": "",
     "snippet": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater"
   },
@@ -1153,6 +1108,51 @@
     "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540",
     "contact_email": "",
     "snippet": "About Us We are a financial services start up focusing on helping to improve consumer credit profiles. We are currently seeking KPI driven sales representatives looking to earn up to 45K in their first year while working remotely. We offer comprehensive traini"
+  },
+  {
+    "job_id": "e94ac1ec17f34c",
+    "title": "Graduate Product Designer 2027 (London)",
+    "company": "Deliveroo",
+    "location": "London",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-37678",
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/deliveroo/graduate-product-designer-2027-london-37678",
+    "contact_email": "",
+    "snippet": "<div class=\"content-intro\"><p><strong>Our Global Structure</strong></p> <p><br>Deliveroo is now part of DoorDash, bringing together teams with even greater reach, scale, and ambition. Depending on your role, you may collaborate with teammates, systems, and lea"
+  },
+  {
+    "job_id": "f0f01f5f712521",
+    "title": "User Researcher",
+    "company": "Dust",
+    "location": "Paris",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.fr/jobs/companies/dust/user-researcher-paris-181295",
+    "apply_url": "https://www.arbeitnow.fr/jobs/companies/dust/user-researcher-paris-181295",
+    "contact_email": "",
+    "snippet": "About Dust Work is being rewritten, and the people holding the pen are the ones who actually run it. With enterprise-grade governance, flexible model choice, and a collaborative interface for humans and agents to work together, Dust empowers AI Operators at th"
+  },
+  {
+    "job_id": "c65960fe1c009b",
+    "title": "Brand Designer - Web",
+    "company": "Intonate",
+    "location": "Zurich HQ",
+    "remote": false,
+    "currency": "TRY",
+    "salary_min": "",
+    "salary_max": "",
+    "source": "arbeitnow",
+    "url": "https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-web-zurich-473068",
+    "apply_url": "https://www.arbeitnow.ch/jobs/companies/intonate/brand-designer-web-zurich-473068",
+    "contact_email": "",
+    "snippet": "About Us intonate is redefining how administrative work in healthcare gets done. Not built for clinicians, built with them. Our AI-native platform lets medical professionals move faster, complete administrative tasks more efficiently, and operate with greater"
   },
   {
     "job_id": "431c5c01ddf0c8",
