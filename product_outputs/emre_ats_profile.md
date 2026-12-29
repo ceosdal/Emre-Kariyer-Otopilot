@@ -108,6 +108,12 @@
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
+## IT allrounder (m,w,d) mit KI-Fokus — INKLUSIVA Leipzig e. V.
+- Fit: Strong fit for IT allrounder (m,w,d) mit KI-Fokus because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
+- Matched signals: None
+- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
+- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
 ## Business Analyst, Client Data and Onboarding — SwissPeak Partners GmbH
 - Fit: Strong fit for Business Analyst, Client Data and Onboarding because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
