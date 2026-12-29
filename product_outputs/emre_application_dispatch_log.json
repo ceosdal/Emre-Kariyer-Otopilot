@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:15:35.863063+00:00",
+  "generated_at": "2026-12-29T16:31:05.234892+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -152,6 +152,16 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "f353f035748510",
+      "company": "Laminar Projects",
+      "title": "Innovative Project Planner (Data Centres / Buildings / High-tech / Infrastructure) - North and South UK (Hybrid)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 42,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "7f0a4659eb8b03",
       "company": "Xdesign",
       "title": "Learning / Instructional Designer, AI Enablement",
@@ -185,6 +195,16 @@
       "job_id": "7c9c40c5b2efac",
       "company": "INKLUSIVA Leipzig e. V.",
       "title": "IT allrounder (m,w,d) mit KI-Fokus",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 37,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "82cf2595cf6622",
+      "company": "SwissPeak Partners GmbH",
+      "title": "Business Analyst, Client Data and Onboarding",
       "status": "skipped",
       "contact_email": "",
       "score": 37,
