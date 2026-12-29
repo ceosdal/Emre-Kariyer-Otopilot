@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:15:50.685854+00:00",
+  "generated_at": "2026-12-29T19:31:07.442973+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -112,16 +112,6 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "04793c159905d3",
-      "company": "Tebi",
-      "title": "Support Specialist",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 43,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
       "job_id": "ffb26e271c6924",
       "company": "Avepoint",
       "title": "Data Analyst",
@@ -218,6 +208,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 39,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "7c9c40c5b2efac",
+      "company": "INKLUSIVA Leipzig e. V.",
+      "title": "IT allrounder (m,w,d) mit KI-Fokus",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 37,
       "resume_attached": true,
       "apply_threshold": 55
     },

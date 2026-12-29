@@ -88,14 +88,6 @@
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/tandem-health/medical-operations-netherlands-leiden-9473"
   },
   {
-    "job_id": "04793c159905d3",
-    "title": "Support Specialist",
-    "company": "Tebi",
-    "bucket": "technical",
-    "score": 43,
-    "apply_url": "https://www.arbeitnow.nl/jobs/companies/tebi/support-specialist-amsterdam-164910"
-  },
-  {
     "job_id": "ffb26e271c6924",
     "title": "Data Analyst",
     "company": "Avepoint",
@@ -174,6 +166,14 @@
     "bucket": "operations",
     "score": 39,
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448"
+  },
+  {
+    "job_id": "7c9c40c5b2efac",
+    "title": "IT allrounder (m,w,d) mit KI-Fokus",
+    "company": "INKLUSIVA Leipzig e. V.",
+    "bucket": "technical",
+    "score": 37,
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/inklusiva-leipzig-e-v/it-allrounder-mwd-mit-ki-fokus-leipzig-115378"
   },
   {
     "job_id": "82cf2595cf6622",
