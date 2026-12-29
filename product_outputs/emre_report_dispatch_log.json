@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T13:15:52.888337+00:00",
+  "generated_at": "2026-12-29T13:31:10.625533+00:00",
   "report": {
-    "generated_at": "2026-12-29T13:15:52.887372+00:00",
+    "generated_at": "2026-12-29T13:31:10.624625+00:00",
     "candidate": "Emre Coşa",
     "report_sent": false,
     "report_recipient": "cosaemre@gmail.com",
@@ -10,9 +10,9 @@
     "apply_threshold": 55
   },
   "report_meta": {
-    "generated_at": "2026-12-29T13:15:52.244907+00:00",
+    "generated_at": "2026-12-29T13:31:09.997039+00:00",
     "candidate_name": "Emre Coşa",
-    "seen_jobs": 28,
+    "seen_jobs": 29,
     "ready_for_application": 1,
     "top_jobs": [
       {
@@ -32,6 +32,15 @@
         "location": "USA",
         "contact_email": "",
         "apply_url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171"
+      },
+      {
+        "company": "Medienberatung Blome",
+        "title": "Social Media Marketing",
+        "score": 54,
+        "remote": true,
+        "location": "Berlin",
+        "contact_email": "",
+        "apply_url": "https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734"
       },
       {
         "company": "iwoca",
@@ -95,15 +104,6 @@
         "location": "İstanbul Anadolu",
         "contact_email": "",
         "apply_url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=11258&il=34"
-      },
-      {
-        "company": "Tandem Health",
-        "title": "Medical Operations - Netherlands",
-        "score": 43,
-        "remote": false,
-        "location": "Leiden",
-        "contact_email": "",
-        "apply_url": "https://www.arbeitnow.nl/jobs/companies/tandem-health/medical-operations-netherlands-leiden-9473"
       }
     ],
     "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
