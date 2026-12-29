@@ -1,7 +1,6 @@
 job_id,company,title,score,status,remote,location,contact_email,apply_url,salary_expectation
 0e2c92f40d05ef,Indeed Türkiye,Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları,81,queued_for_application,False,Pendik / İstanbul,,https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html,45000 TRY
 80fc556b99e944,ShyftOff,Customer Service Representative,61,queued_for_review,True,USA,,https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171,45000 TRY
-2d493002a4938d,Medienberatung Blome,Social Media Marketing,54,queued_for_review,True,Berlin,,https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734,45000 TRY
 7fb69f1bfb0b62,iwoca,Data Scientist - Credit Risk Modelling,53,queued_for_review,False,London,,https://www.arbeitnow.co.uk/jobs/companies/iwoca/data-scientist-credit-risk-modelling-london-1310,45000 TRY
 10e9659e319ee5,"Credit Wellness, LLC",Inside Sales Contractor,53,queued_for_review,True,Worldwide,,https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540,45000 TRY
 e065ade4a7e3fd,The Config Team,Join our trusted contractor network,53,queued_for_review,True,Remote job,,https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448,45000 TRY
