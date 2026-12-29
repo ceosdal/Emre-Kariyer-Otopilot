@@ -1,6 +1,6 @@
 # Emre Discovery Log
 
-- Generated: 2026-12-29T19:01:13.688922+00:00
+- Generated: 2026-12-29T19:15:49.460868+00:00
 - Sources active: 3
-- Fresh jobs found: 89
-- Total feed size: 169
+- Fresh jobs found: 87
+- Total feed size: 174

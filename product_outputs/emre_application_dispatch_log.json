@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:01:14.323686+00:00",
+  "generated_at": "2026-12-29T19:15:50.685854+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -72,6 +72,16 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "44effb43d89aec",
+      "company": "Constructor",
+      "title": "Sales Overlay, Offsite Discovery (Global)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 50,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "212945c7f88014",
       "company": "Nivoda",
       "title": "Junior Financial Controller",
@@ -95,6 +105,16 @@
       "job_id": "a310438a4b6025",
       "company": "Tandem Health",
       "title": "Medical Operations - Netherlands",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "04793c159905d3",
+      "company": "Tebi",
+      "title": "Support Specialist",
       "status": "skipped",
       "contact_email": "",
       "score": 43,
@@ -142,12 +162,32 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "9a7301607b3222",
+      "company": "Hargreaves Lansdown",
+      "title": "Data Management Analyst",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 42,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "10f96122c3a336",
       "company": "Vinteden",
       "title": "Talent Acquisition Specialist (12 months FTC)",
       "status": "skipped",
       "contact_email": "",
       "score": 42,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "92ac53809af826",
+      "company": "Univé",
+      "title": "Product Owner Werkplek & Support",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 40,
       "resume_attached": true,
       "apply_threshold": 55
     },
@@ -178,16 +218,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 39,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "7c9c40c5b2efac",
-      "company": "INKLUSIVA Leipzig e. V.",
-      "title": "IT allrounder (m,w,d) mit KI-Fokus",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 37,
       "resume_attached": true,
       "apply_threshold": 55
     },

@@ -56,6 +56,14 @@
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/elektroingenieur-systemingenieur-thun-372621"
   },
   {
+    "job_id": "44effb43d89aec",
+    "title": "Sales Overlay, Offsite Discovery (Global)",
+    "company": "Constructor",
+    "bucket": "operations",
+    "score": 50,
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/constructor/sales-overlay-offsite-discovery-global-munich-13569"
+  },
+  {
     "job_id": "212945c7f88014",
     "title": "Junior Financial Controller",
     "company": "Nivoda",
@@ -78,6 +86,14 @@
     "bucket": "operations",
     "score": 43,
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/tandem-health/medical-operations-netherlands-leiden-9473"
+  },
+  {
+    "job_id": "04793c159905d3",
+    "title": "Support Specialist",
+    "company": "Tebi",
+    "bucket": "technical",
+    "score": 43,
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/tebi/support-specialist-amsterdam-164910"
   },
   {
     "job_id": "ffb26e271c6924",
@@ -112,12 +128,28 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-leeds-310310"
   },
   {
+    "job_id": "9a7301607b3222",
+    "title": "Data Management Analyst",
+    "company": "Hargreaves Lansdown",
+    "bucket": "operations",
+    "score": 42,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/data-management-analyst-bristol-292700"
+  },
+  {
     "job_id": "10f96122c3a336",
     "title": "Talent Acquisition Specialist (12 months FTC)",
     "company": "Vinteden",
     "bucket": "operations",
     "score": 42,
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/vinteden/talent-acquisition-specialist-12-months-ftc-amsterdam-146321"
+  },
+  {
+    "job_id": "92ac53809af826",
+    "title": "Product Owner Werkplek & Support",
+    "company": "Univé",
+    "bucket": "technical",
+    "score": 40,
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/unive/product-owner-werkplek-support-zwolle-297654"
   },
   {
     "job_id": "7f0a4659eb8b03",
@@ -142,14 +174,6 @@
     "bucket": "operations",
     "score": 39,
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448"
-  },
-  {
-    "job_id": "7c9c40c5b2efac",
-    "title": "IT allrounder (m,w,d) mit KI-Fokus",
-    "company": "INKLUSIVA Leipzig e. V.",
-    "bucket": "technical",
-    "score": 37,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/inklusiva-leipzig-e-v/it-allrounder-mwd-mit-ki-fokus-leipzig-115378"
   },
   {
     "job_id": "82cf2595cf6622",
