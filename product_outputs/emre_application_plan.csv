@@ -1,8 +1,8 @@
 job_id,company,title,score,status,remote,location,contact_email,apply_url,salary_expectation
 0e2c92f40d05ef,Indeed Türkiye,Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları,81,queued_for_application,False,Pendik / İstanbul,,https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html,45000 TRY
 80fc556b99e944,ShyftOff,Customer Service Representative,61,queued_for_review,True,USA,,https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171,45000 TRY
-10e9659e319ee5,"Credit Wellness, LLC",Inside Sales Contractor,53,queued_for_review,True,Worldwide,,https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540,45000 TRY
 7fb69f1bfb0b62,iwoca,Data Scientist - Credit Risk Modelling,53,queued_for_review,False,London,,https://www.arbeitnow.co.uk/jobs/companies/iwoca/data-scientist-credit-risk-modelling-london-1310,45000 TRY
+10e9659e319ee5,"Credit Wellness, LLC",Inside Sales Contractor,53,queued_for_review,True,Worldwide,,https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540,45000 TRY
 e065ade4a7e3fd,The Config Team,Join our trusted contractor network,53,queued_for_review,True,Remote job,,https://www.arbeitnow.co.uk/jobs/companies/the-config-team/remote-join-our-trusted-contractor-network-skelmersdale-152448,45000 TRY
 4f4bb16249ff9a,Indeed Türkiye,Gebze Yetiştirilmek Üzere Personel İlanları,52,queued_for_review,False,Gebze / Kocaeli,,https://tr.indeed.com/q-yetistirilmek-uzere-personel-l-gebze-is-ilanlari.html,45000 TRY
 0e54ab2974107b,Synovolt AG,Elektroingenieur / Systemingenieur,52,queued_for_review,False,Thun,,https://www.arbeitnow.ch/jobs/companies/synovolt-ag/elektroingenieur-systemingenieur-thun-372621,45000 TRY
@@ -22,7 +22,6 @@ ca17f6a9c37157,Legal 500,Enterprise AI Product Owner,43,queued_for_review,False,
 59dbcfdc18cf6a,Mollie,Model Risk Officer,37,queued_for_review,False,Amsterdam,,https://www.arbeitnow.nl/jobs/companies/mollie/model-risk-officer-amsterdam-110764,45000 TRY
 a5b074c5776393,Nomios,Ingénieur Réseaux Sécurité support L2/L3 Palo Alto,35,queued_for_review,False,"Boulogne Billancourt, Île-de-France, France",,https://www.arbeitnow.fr/jobs/companies/nomios/ingenieur-reseaux-securite-support-l2-l3-palo-alto-boulogne-billancourt-230781,45000 TRY
 504e3d5a877744,Lio,Growth Strategist,35,queued_for_review,False,Munich Office,,https://www.arbeitnow.com/jobs/companies/lio/growth-strategist-munich-182844,45000 TRY
-bd3436e5e7425e,Informadis,Administrateur système réseau/Administratrice système réseau,34,queued_for_review,False,"Les Ulis, Île-de-France, France",,https://www.arbeitnow.fr/jobs/companies/informadis/administrateur-systeme-reseau-administratrice-systeme-reseau-les-ulis-161372,45000 TRY
 3a421f392e9670,Dataleap,"Founders Associate, Growth (Munich Office)",34,queued_for_review,False,Munich,,https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277,45000 TRY
 33071af2677e61,Sensmore,Robotics Operator - Working Student (20hrs / week),34,queued_for_review,False,Berlin Office,,https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784,45000 TRY
 8fdc609f124cae,Univé,Privacy & AI Officer,31,queued_for_review,False,"Sliedrecht, Zuid-Holland, Nederland",,https://www.arbeitnow.nl/jobs/companies/unive/privacy-ai-officer-sliedrecht-21972,45000 TRY
