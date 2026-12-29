@@ -114,12 +114,6 @@
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
-## Business Analyst, Client Data and Onboarding — SwissPeak Partners GmbH
-- Fit: Strong fit for Business Analyst, Client Data and Onboarding because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
-- Matched signals: None
-- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
-- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
 ## Model Risk Officer — Mollie
 - Fit: Strong fit for Model Risk Officer because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
