@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:01:20.324846+00:00",
+  "generated_at": "2026-12-29T13:15:52.887730+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -228,6 +228,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 35,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "4ee9a37593cb98",
+      "company": "Homie AG",
+      "title": "Mitarbeiter:in Kundendienst & Administration 60-100% (DE/FR)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 34,
       "resume_attached": true,
       "apply_threshold": 55
     },
