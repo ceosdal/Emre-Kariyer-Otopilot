@@ -1,6 +1,6 @@
 # Emre Daily Career Report
 
-- Generated: 2026-12-29T10:45:50.696860+00:00
+- Generated: 2026-12-29T11:01:15.571199+00:00
 - Candidate: Emre Coşa
 - Jobs seen: 27
 - Ready for application: 1
