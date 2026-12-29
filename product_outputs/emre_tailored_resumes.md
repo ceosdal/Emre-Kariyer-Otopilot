@@ -1,4 +1,4 @@
-# Emre Coşa - İlana Özel ATS Özgeçmişleri (29 Adet)
+# Emre Coşa - İlana Özel ATS Özgeçmişleri (28 Adet)
 
 ---
 **Başvuru Linki:** https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html
@@ -71,18 +71,18 @@ Müşteri İlişkileri, Etkili İletişim, Problem Çözme, Hızlı Tempo Yönet
 
 
 ---
-**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/iwoca/data-scientist-credit-risk-modelling-london-1310
+**Başvuru Linki:** https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540
 
 # Emre Coşa
-**Data Scientist - Credit Risk Modelling Adayı** | Pendik / İstanbul
+**Inside Sales Contractor Adayı** | Pendik / İstanbul
 E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
 > *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
 ## Profesyonel Özet
-iwoca bünyesindeki Data Scientist - Credit Risk Modelling pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+Credit Wellness, LLC bünyesindeki Inside Sales Contractor pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
 
 ## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
-Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş Sağlığı ve Güvenliği, Data, Scientist, Credit, Risk, Modelling
+Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş Sağlığı ve Güvenliği, Inside, Sales, Contractor
 
 ## İlgili Deneyim ve Güçlü Yönler
 - Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
@@ -106,18 +106,18 @@ Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş S
 
 
 ---
-**Başvuru Linki:** https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540
+**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/iwoca/data-scientist-credit-risk-modelling-london-1310
 
 # Emre Coşa
-**Inside Sales Contractor Adayı** | Pendik / İstanbul
+**Data Scientist - Credit Risk Modelling Adayı** | Pendik / İstanbul
 E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
 > *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
 ## Profesyonel Özet
-Credit Wellness, LLC bünyesindeki Inside Sales Contractor pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+iwoca bünyesindeki Data Scientist - Credit Risk Modelling pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
 
 ## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
-Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş Sağlığı ve Güvenliği, Inside, Sales, Contractor
+Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş Sağlığı ve Güvenliği, Data, Scientist, Credit, Risk, Modelling
 
 ## İlgili Deneyim ve Güçlü Yönler
 - Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
@@ -503,41 +503,6 @@ Vinteden bünyesindeki Talent Acquisition Specialist (12 months FTC) pozisyonu i
 
 ## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
 Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Talent, Acquisition, Specialist, months, FTC
-
-## İlgili Deneyim ve Güçlü Yönler
-- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
-- Dil: Turkish native; English A2
-- Ehliyet: B sınıfı
-- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Protokol, zaman yönetimi, rota planlama ve gizlilik)
-- KARACA - Montaj Personeli (Operasyonel düzen, ekip koordinasyonu ve iş takibi)
-- Norse Shipyard - Teknik Personel (Saha operasyonlarında disiplin ve raporlama)
-
-## Diğer Deneyimler
-- Dürümle - Mutfak Personeli
-- KFC - Mutfak Personeli
-- Seltas Shipyard - Tersane İşçisi
-- Sak Denizcilik - Teknik Personel
-
-## Eğitim & Belgeler
-- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- B sınıfı
-- Dil: Turkish native; English A2
-
-
----
-**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/laminar-projects/innovative-project-planner-data-centres-buildings-high-tech-infrastructure-north-and-south-uk-hybrid-london-219105
-
-# Emre Coşa
-**Innovative Project Planner (Data Centres / Buildings / High-tech / Infrastructure) - North and South UK (Hybrid) Adayı** | Pendik / İstanbul
-E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
-> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
-## Profesyonel Özet
-Laminar Projects bünyesindeki Innovative Project Planner (Data Centres / Buildings / High-tech / Infrastructure) - North and South UK (Hybrid) pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
-
-## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
-Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Innovative, Project, Planner, Data, Centres
 
 ## İlgili Deneyim ve Güçlü Yönler
 - Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır

@@ -46,29 +46,6 @@ Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta 
 Best,
 Emre Coşa
 
-## Data Scientist - Credit Risk Modelling — iwoca
-Hello iwoca team,
-
-I am excited to apply for Data Scientist - Credit Risk Modelling. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
----
-
-Hello iwoca team,
-
-I am applying for Data Scientist - Credit Risk Modelling because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
-
-I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
 ## Inside Sales Contractor — Credit Wellness, LLC
 Hello Credit Wellness, LLC team,
 
@@ -84,6 +61,29 @@ Emre Coşa
 Hello Credit Wellness, LLC team,
 
 I am applying for Inside Sales Contractor because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+
+I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+## Data Scientist - Credit Risk Modelling — iwoca
+Hello iwoca team,
+
+I am excited to apply for Data Scientist - Credit Risk Modelling. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+---
+
+Hello iwoca team,
+
+I am applying for Data Scientist - Credit Risk Modelling because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
 
 I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
 
@@ -337,29 +337,6 @@ Emre Coşa
 Hello Vinteden team,
 
 I am applying for Talent Acquisition Specialist (12 months FTC) because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
-
-I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
-## Innovative Project Planner (Data Centres / Buildings / High-tech / Infrastructure) - North and South UK (Hybrid) — Laminar Projects
-Hello Laminar Projects team,
-
-I am excited to apply for Innovative Project Planner (Data Centres / Buildings / High-tech / Infrastructure) - North and South UK (Hybrid). I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
----
-
-Hello Laminar Projects team,
-
-I am applying for Innovative Project Planner (Data Centres / Buildings / High-tech / Infrastructure) - North and South UK (Hybrid) because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
 
 I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
 

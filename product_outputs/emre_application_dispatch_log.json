@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:31:05.234892+00:00",
+  "generated_at": "2026-12-29T16:45:51.538345+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -22,9 +22,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "7fb69f1bfb0b62",
-      "company": "iwoca",
-      "title": "Data Scientist - Credit Risk Modelling",
+      "job_id": "10e9659e319ee5",
+      "company": "Credit Wellness, LLC",
+      "title": "Inside Sales Contractor",
       "status": "skipped",
       "contact_email": "",
       "score": 53,
@@ -32,9 +32,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "10e9659e319ee5",
-      "company": "Credit Wellness, LLC",
-      "title": "Inside Sales Contractor",
+      "job_id": "7fb69f1bfb0b62",
+      "company": "iwoca",
+      "title": "Data Scientist - Credit Risk Modelling",
       "status": "skipped",
       "contact_email": "",
       "score": 53,
@@ -145,16 +145,6 @@
       "job_id": "10f96122c3a336",
       "company": "Vinteden",
       "title": "Talent Acquisition Specialist (12 months FTC)",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 42,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "f353f035748510",
-      "company": "Laminar Projects",
-      "title": "Innovative Project Planner (Data Centres / Buildings / High-tech / Infrastructure) - North and South UK (Hybrid)",
       "status": "skipped",
       "contact_email": "",
       "score": 42,
