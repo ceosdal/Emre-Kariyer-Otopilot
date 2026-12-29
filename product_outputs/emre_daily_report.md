@@ -1,16 +1,16 @@
 # Emre Daily Career Report
 
-- Generated: 2026-12-29T10:15:47.867065+00:00
+- Generated: 2026-12-29T10:31:10.419400+00:00
 - Candidate: Emre Coşa
-- Jobs seen: 29
+- Jobs seen: 28
 - Ready for application: 1
 - Communication note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
 ## Top Matches
 - Indeed Türkiye — Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları | Score: 81 | Remote: False | Location: Pendik / İstanbul
 - ShyftOff — Customer Service Representative | Score: 61 | Remote: True | Location: USA
-- iwoca — Data Scientist - Credit Risk Modelling | Score: 53 | Remote: False | Location: London
 - Credit Wellness, LLC — Inside Sales Contractor | Score: 53 | Remote: True | Location: Worldwide
+- iwoca — Data Scientist - Credit Risk Modelling | Score: 53 | Remote: False | Location: London
 - The Config Team — Join our trusted contractor network | Score: 53 | Remote: True | Location: Remote job
 - Indeed Türkiye — Gebze Yetiştirilmek Üzere Personel İlanları | Score: 52 | Remote: False | Location: Gebze / Kocaeli
 - Synovolt AG — Elektroingenieur / Systemingenieur | Score: 52 | Remote: False | Location: Thun

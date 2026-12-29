@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T10:15:47.867065+00:00",
+  "generated_at": "2026-12-29T10:31:10.419400+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 29,
+  "seen_jobs": 28,
   "ready_for_application": 1,
   "top_jobs": [
     {
@@ -23,15 +23,6 @@
       "apply_url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171"
     },
     {
-      "company": "iwoca",
-      "title": "Data Scientist - Credit Risk Modelling",
-      "score": 53,
-      "remote": false,
-      "location": "London",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/data-scientist-credit-risk-modelling-london-1310"
-    },
-    {
       "company": "Credit Wellness, LLC",
       "title": "Inside Sales Contractor",
       "score": 53,
@@ -39,6 +30,15 @@
       "location": "Worldwide",
       "contact_email": "",
       "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540"
+    },
+    {
+      "company": "iwoca",
+      "title": "Data Scientist - Credit Risk Modelling",
+      "score": 53,
+      "remote": false,
+      "location": "London",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/data-scientist-credit-risk-modelling-london-1310"
     },
     {
       "company": "The Config Team",
