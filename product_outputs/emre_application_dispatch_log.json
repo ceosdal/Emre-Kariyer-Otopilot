@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:01:21.554402+00:00",
+  "generated_at": "2026-12-29T10:15:48.359229+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -145,6 +145,16 @@
       "job_id": "10f96122c3a336",
       "company": "Vinteden",
       "title": "Talent Acquisition Specialist (12 months FTC)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 42,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "f353f035748510",
+      "company": "Laminar Projects",
+      "title": "Innovative Project Planner (Data Centres / Buildings / High-tech / Infrastructure) - North and South UK (Hybrid)",
       "status": "skipped",
       "contact_email": "",
       "score": 42,
