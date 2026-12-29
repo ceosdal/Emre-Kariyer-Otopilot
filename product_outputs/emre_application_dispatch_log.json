@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:15:52.981668+00:00",
+  "generated_at": "2026-12-29T22:31:04.343191+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -98,6 +98,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 48,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "a310438a4b6025",
+      "company": "Tandem Health",
+      "title": "Medical Operations - Netherlands",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
       "resume_attached": true,
       "apply_threshold": 55
     },
