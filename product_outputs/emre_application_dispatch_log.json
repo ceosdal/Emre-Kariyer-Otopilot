@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:15:49.628983+00:00",
+  "generated_at": "2026-12-29T11:31:05.320149+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -148,16 +148,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 42,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "cf5c8e38afbce7",
-      "company": "OTO TECHNOLOGY",
-      "title": "Technicien (ne) Support IT - Anglais",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 39,
       "resume_attached": true,
       "apply_threshold": 55
     },
