@@ -230,52 +230,6 @@ Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta 
 Best,
 Emre Coşa
 
-## Research Scientist, Causal Inference — Relay
-Hello Relay team,
-
-I am excited to apply for Research Scientist, Causal Inference. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
----
-
-Hello Relay team,
-
-I am applying for Research Scientist, Causal Inference because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
-
-I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
-## CRM Specialist | Dutch-speaking | gn | Remote — Oktoberagency
-Hello Oktoberagency team,
-
-I am excited to apply for CRM Specialist | Dutch-speaking | gn | Remote. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
----
-
-Hello Oktoberagency team,
-
-I am applying for CRM Specialist | Dutch-speaking | gn | Remote because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
-
-I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
 ## İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar) — İŞKUR E-Şube
 Hello İŞKUR E-Şube team,
 
@@ -299,29 +253,6 @@ Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta 
 Best,
 Emre Coşa
 
-## Finance Specialist (20–24h) | Scale-up Agency | Remote (NL) or Amsterdam — Oktoberagency
-Hello Oktoberagency team,
-
-I am excited to apply for Finance Specialist (20–24h) | Scale-up Agency | Remote (NL) or Amsterdam. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
----
-
-Hello Oktoberagency team,
-
-I am applying for Finance Specialist (20–24h) | Scale-up Agency | Remote (NL) or Amsterdam because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
-
-I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
 ## Medical Operations - Netherlands — Tandem Health
 Hello Tandem Health team,
 
@@ -337,29 +268,6 @@ Emre Coşa
 Hello Tandem Health team,
 
 I am applying for Medical Operations - Netherlands because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
-
-I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
-## Finance Specialist (20–24h) | Scale-up Agency | Remote EU — Oktoberagency
-Hello Oktoberagency team,
-
-I am excited to apply for Finance Specialist (20–24h) | Scale-up Agency | Remote EU. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
----
-
-Hello Oktoberagency team,
-
-I am applying for Finance Specialist (20–24h) | Scale-up Agency | Remote EU because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
 
 I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
 
@@ -751,6 +659,29 @@ Emre Coşa
 Hello Lio team,
 
 I am applying for Growth Strategist because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+
+I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+## Mitarbeiter:in Kundendienst & Administration 60-100% (DE/FR) — Homie AG
+Hello Homie AG team,
+
+I am excited to apply for Mitarbeiter:in Kundendienst & Administration 60-100% (DE/FR). I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+---
+
+Hello Homie AG team,
+
+I am applying for Mitarbeiter:in Kundendienst & Administration 60-100% (DE/FR) because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
 
 I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
 
