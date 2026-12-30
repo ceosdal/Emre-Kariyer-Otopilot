@@ -141,6 +141,41 @@ Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş S
 
 
 ---
+**Başvuru Linki:** https://www.arbeitnow.com/jobs/companies/constructor/people-business-partner-munich-357149
+
+# Emre Coşa
+**People Business Partner Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Constructor bünyesindeki People Business Partner pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, People, Business, Partner
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Protokol, zaman yönetimi, rota planlama ve gizlilik)
+- KARACA - Montaj Personeli (Operasyonel düzen, ekip koordinasyonu ve iş takibi)
+- Norse Shipyard - Teknik Personel (Saha operasyonlarında disiplin ve raporlama)
+
+## Diğer Deneyimler
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
+- Sak Denizcilik - Teknik Personel
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
 **Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/iwoca/data-scientist-credit-risk-modelling-london-1310
 
 # Emre Coşa
@@ -573,41 +608,6 @@ Hargreaves Lansdown bünyesindeki Data Management Analyst pozisyonu için uyarla
 
 ## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
 Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Data, Management, Analyst
-
-## İlgili Deneyim ve Güçlü Yönler
-- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
-- Dil: Turkish native; English A2
-- Ehliyet: B sınıfı
-- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Protokol, zaman yönetimi, rota planlama ve gizlilik)
-- KARACA - Montaj Personeli (Operasyonel düzen, ekip koordinasyonu ve iş takibi)
-- Norse Shipyard - Teknik Personel (Saha operasyonlarında disiplin ve raporlama)
-
-## Diğer Deneyimler
-- Dürümle - Mutfak Personeli
-- KFC - Mutfak Personeli
-- Seltas Shipyard - Tersane İşçisi
-- Sak Denizcilik - Teknik Personel
-
-## Eğitim & Belgeler
-- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- B sınıfı
-- Dil: Turkish native; English A2
-
-
----
-**Başvuru Linki:** https://www.arbeitnow.nl/jobs/companies/vinteden/talent-acquisition-specialist-12-months-ftc-amsterdam-146321
-
-# Emre Coşa
-**Talent Acquisition Specialist (12 months FTC) Adayı** | Pendik / İstanbul
-E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
-> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
-## Profesyonel Özet
-Vinteden bünyesindeki Talent Acquisition Specialist (12 months FTC) pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
-
-## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
-Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Talent, Acquisition, Specialist, months, FTC
 
 ## İlgili Deneyim ve Güçlü Yönler
 - Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır

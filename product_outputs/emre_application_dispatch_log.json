@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:01:20.939835+00:00",
+  "generated_at": "2026-12-30T10:15:50.345696+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -35,6 +35,16 @@
       "job_id": "10e9659e319ee5",
       "company": "Credit Wellness, LLC",
       "title": "Inside Sales Contractor",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 53,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "46e00cc241262b",
+      "company": "Constructor",
+      "title": "People Business Partner",
       "status": "skipped",
       "contact_email": "",
       "score": 53,
@@ -165,16 +175,6 @@
       "job_id": "9a7301607b3222",
       "company": "Hargreaves Lansdown",
       "title": "Data Management Analyst",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 42,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "10f96122c3a336",
-      "company": "Vinteden",
-      "title": "Talent Acquisition Specialist (12 months FTC)",
       "status": "skipped",
       "contact_email": "",
       "score": 42,
