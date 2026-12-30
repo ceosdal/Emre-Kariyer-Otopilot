@@ -56,6 +56,14 @@
     "apply_url": "https://tr.indeed.com/q-yetistirilmek-uzere-personel-l-gebze-is-ilanlari.html"
   },
   {
+    "job_id": "0e54ab2974107b",
+    "title": "Elektroingenieur / Systemingenieur",
+    "company": "Synovolt AG",
+    "bucket": "operations",
+    "score": 52,
+    "apply_url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/elektroingenieur-systemingenieur-thun-372621"
+  },
+  {
     "job_id": "44effb43d89aec",
     "title": "Sales Overlay, Offsite Discovery (Global)",
     "company": "Constructor",
@@ -120,20 +128,20 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/legal-500/enterprise-ai-product-owner-leeds-310310"
   },
   {
-    "job_id": "9a7301607b3222",
-    "title": "Data Management Analyst",
-    "company": "Hargreaves Lansdown",
-    "bucket": "operations",
-    "score": 42,
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/data-management-analyst-bristol-292700"
-  },
-  {
     "job_id": "10f96122c3a336",
     "title": "Talent Acquisition Specialist (12 months FTC)",
     "company": "Vinteden",
     "bucket": "operations",
     "score": 42,
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/vinteden/talent-acquisition-specialist-12-months-ftc-amsterdam-146321"
+  },
+  {
+    "job_id": "9a7301607b3222",
+    "title": "Data Management Analyst",
+    "company": "Hargreaves Lansdown",
+    "bucket": "operations",
+    "score": 42,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/data-management-analyst-bristol-292700"
   },
   {
     "job_id": "f353f035748510",
@@ -174,6 +182,14 @@
     "bucket": "operations",
     "score": 39,
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448"
+  },
+  {
+    "job_id": "c4311d7d511f78",
+    "title": "Credit Analyst - German Speaking",
+    "company": "Wayflyer",
+    "bucket": "technical",
+    "score": 38,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/wayflyer/credit-analyst-german-speaking-london-441440"
   },
   {
     "job_id": "82cf2595cf6622",

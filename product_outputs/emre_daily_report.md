@@ -1,8 +1,8 @@
 # Emre Daily Career Report
 
-- Generated: 2026-12-30T16:45:50.472424+00:00
+- Generated: 2026-12-30T17:01:14.913248+00:00
 - Candidate: Emre Coşa
-- Jobs seen: 32
+- Jobs seen: 34
 - Ready for application: 1
 - Communication note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
@@ -14,6 +14,6 @@
 - iwoca — Data Scientist - Credit Risk Modelling | Score: 53 | Remote: False | Location: London
 - The Config Team — Join our trusted contractor network | Score: 53 | Remote: True | Location: Remote job
 - Indeed Türkiye — Gebze Yetiştirilmek Üzere Personel İlanları | Score: 52 | Remote: False | Location: Gebze / Kocaeli
+- Synovolt AG — Elektroingenieur / Systemingenieur | Score: 52 | Remote: False | Location: Thun
 - Constructor — Sales Overlay, Offsite Discovery (Global) | Score: 50 | Remote: False | Location: Remote
 - Nivoda — Junior Financial Controller | Score: 50 | Remote: False | Location: Remote - European timezone
-- İŞKUR E-Şube — İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar) | Score: 48 | Remote: False | Location: İstanbul Anadolu

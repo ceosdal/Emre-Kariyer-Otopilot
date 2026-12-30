@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:45:51.198869+00:00",
+  "generated_at": "2026-12-30T17:01:15.926894+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -65,6 +65,16 @@
       "job_id": "4f4bb16249ff9a",
       "company": "Indeed Türkiye",
       "title": "Gebze Yetiştirilmek Üzere Personel İlanları",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 52,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "0e54ab2974107b",
+      "company": "Synovolt AG",
+      "title": "Elektroingenieur / Systemingenieur",
       "status": "skipped",
       "contact_email": "",
       "score": 52,
@@ -152,9 +162,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "9a7301607b3222",
-      "company": "Hargreaves Lansdown",
-      "title": "Data Management Analyst",
+      "job_id": "10f96122c3a336",
+      "company": "Vinteden",
+      "title": "Talent Acquisition Specialist (12 months FTC)",
       "status": "skipped",
       "contact_email": "",
       "score": 42,
@@ -162,9 +172,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "10f96122c3a336",
-      "company": "Vinteden",
-      "title": "Talent Acquisition Specialist (12 months FTC)",
+      "job_id": "9a7301607b3222",
+      "company": "Hargreaves Lansdown",
+      "title": "Data Management Analyst",
       "status": "skipped",
       "contact_email": "",
       "score": 42,
@@ -218,6 +228,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 39,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "c4311d7d511f78",
+      "company": "Wayflyer",
+      "title": "Credit Analyst - German Speaking",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 38,
       "resume_attached": true,
       "apply_threshold": 55
     },
