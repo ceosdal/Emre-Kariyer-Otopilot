@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T06:31:20.717572+00:00",
+  "generated_at": "2026-12-30T06:45:50.079087+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 32,
+  "seen_jobs": 33,
   "ready_for_application": 1,
   "top_jobs": [
     {
@@ -21,6 +21,15 @@
       "location": "USA",
       "contact_email": "",
       "apply_url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171"
+    },
+    {
+      "company": "Medienberatung Blome",
+      "title": "Social Media Marketing",
+      "score": 54,
+      "remote": true,
+      "location": "Berlin",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734"
     },
     {
       "company": "Credit Wellness, LLC",
@@ -84,15 +93,6 @@
       "location": "Remote - European timezone",
       "contact_email": "",
       "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608"
-    },
-    {
-      "company": "İŞKUR E-Şube",
-      "title": "İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar)",
-      "score": 48,
-      "remote": false,
-      "location": "İstanbul Anadolu",
-      "contact_email": "",
-      "apply_url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=11258&il=34"
     }
   ],
   "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",

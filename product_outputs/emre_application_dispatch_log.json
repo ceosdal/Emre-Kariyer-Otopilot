@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:31:21.267614+00:00",
+  "generated_at": "2026-12-30T06:45:50.646236+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -18,6 +18,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 61,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "2d493002a4938d",
+      "company": "Medienberatung Blome",
+      "title": "Social Media Marketing",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 54,
       "resume_attached": true,
       "apply_threshold": 55
     },
