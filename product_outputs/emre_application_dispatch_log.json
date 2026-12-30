@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:01:16.346885+00:00",
+  "generated_at": "2026-12-30T22:16:13.919026+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -102,6 +102,26 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "c5149b3209aac9",
+      "company": "Relay",
+      "title": "Research Scientist, Causal Inference",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 49,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "351d3dd25cbf3d",
+      "company": "Oktoberagency",
+      "title": "CRM Specialist | Dutch-speaking | gn | Remote",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 49,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "2f3a6591f62e49",
       "company": "İŞKUR E-Şube",
       "title": "İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar)",
@@ -112,9 +132,29 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "43ae3f76736525",
+      "company": "Oktoberagency",
+      "title": "Finance Specialist (20–24h) | Scale-up Agency | Remote (NL) or Amsterdam",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 47,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "a310438a4b6025",
       "company": "Tandem Health",
       "title": "Medical Operations - Netherlands",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "cff5a3429e8e79",
+      "company": "Oktoberagency",
+      "title": "Finance Specialist (20–24h) | Scale-up Agency | Remote EU",
       "status": "skipped",
       "contact_email": "",
       "score": 43,
@@ -288,16 +328,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 35,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "4ee9a37593cb98",
-      "company": "Homie AG",
-      "title": "Mitarbeiter:in Kundendienst & Administration 60-100% (DE/FR)",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 34,
       "resume_attached": true,
       "apply_threshold": 55
     },
