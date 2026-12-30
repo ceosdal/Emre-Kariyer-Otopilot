@@ -184,6 +184,29 @@ Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta 
 Best,
 Emre Coşa
 
+## Email Copywriter | Remote EU — Oktoberagency
+Hello Oktoberagency team,
+
+I am excited to apply for Email Copywriter | Remote EU. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+---
+
+Hello Oktoberagency team,
+
+I am applying for Email Copywriter | Remote EU because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+
+I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
 ## Sales Overlay, Offsite Discovery (Global) — Constructor
 Hello Constructor team,
 
@@ -245,6 +268,29 @@ Emre Coşa
 Hello İŞKUR E-Şube team,
 
 I am applying for İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar) because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+
+I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+## Email Copywriter | Dutch-speaking | Remote EU — Oktoberagency
+Hello Oktoberagency team,
+
+I am excited to apply for Email Copywriter | Dutch-speaking | Remote EU. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+---
+
+Hello Oktoberagency team,
+
+I am applying for Email Copywriter | Dutch-speaking | Remote EU because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
 
 I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
 
