@@ -667,29 +667,6 @@ Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta 
 Best,
 Emre Coşa
 
-## Data Protection & Quality Management Officer — orcristtechnologies
-Hello orcristtechnologies team,
-
-I am excited to apply for Data Protection & Quality Management Officer. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
----
-
-Hello orcristtechnologies team,
-
-I am applying for Data Protection & Quality Management Officer because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
-
-I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
 ## Founders Associate, Growth (Munich Office) — Dataleap
 Hello Dataleap team,
 

@@ -174,12 +174,6 @@
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
-## Data Protection & Quality Management Officer — orcristtechnologies
-- Fit: Strong fit for Data Protection & Quality Management Officer because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
-- Matched signals: None
-- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
-- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
 ## Founders Associate, Growth (Munich Office) — Dataleap
 - Fit: Strong fit for Founders Associate, Growth (Munich Office) because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None

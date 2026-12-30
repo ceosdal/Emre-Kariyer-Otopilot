@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:45:49.457850+00:00",
+  "generated_at": "2026-12-30T08:01:22.618037+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -285,16 +285,6 @@
       "job_id": "4ee9a37593cb98",
       "company": "Homie AG",
       "title": "Mitarbeiter:in Kundendienst & Administration 60-100% (DE/FR)",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 34,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "48214ad57ce7c1",
-      "company": "orcristtechnologies",
-      "title": "Data Protection & Quality Management Officer",
       "status": "skipped",
       "contact_email": "",
       "score": 34,
