@@ -32,14 +32,6 @@
     "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540"
   },
   {
-    "job_id": "46e00cc241262b",
-    "title": "People Business Partner",
-    "company": "Constructor",
-    "bucket": "operations",
-    "score": 53,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/constructor/people-business-partner-munich-357149"
-  },
-  {
     "job_id": "7fb69f1bfb0b62",
     "title": "Data Scientist - Credit Risk Modelling",
     "company": "iwoca",
@@ -144,6 +136,14 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/data-management-analyst-bristol-292700"
   },
   {
+    "job_id": "10f96122c3a336",
+    "title": "Talent Acquisition Specialist (12 months FTC)",
+    "company": "Vinteden",
+    "bucket": "operations",
+    "score": 42,
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/vinteden/talent-acquisition-specialist-12-months-ftc-amsterdam-146321"
+  },
+  {
     "job_id": "f353f035748510",
     "title": "Innovative Project Planner (Data Centres / Buildings / High-tech / Infrastructure) - North and South UK (Hybrid)",
     "company": "Laminar Projects",
@@ -184,20 +184,20 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448"
   },
   {
-    "job_id": "7c9c40c5b2efac",
-    "title": "IT allrounder (m,w,d) mit KI-Fokus",
-    "company": "INKLUSIVA Leipzig e. V.",
-    "bucket": "technical",
-    "score": 37,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/inklusiva-leipzig-e-v/it-allrounder-mwd-mit-ki-fokus-leipzig-115378"
-  },
-  {
     "job_id": "82cf2595cf6622",
     "title": "Business Analyst, Client Data and Onboarding",
     "company": "SwissPeak Partners GmbH",
     "bucket": "customer",
     "score": 37,
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/business-analyst-client-data-and-onboarding-geneve-375761"
+  },
+  {
+    "job_id": "7c9c40c5b2efac",
+    "title": "IT allrounder (m,w,d) mit KI-Fokus",
+    "company": "INKLUSIVA Leipzig e. V.",
+    "bucket": "technical",
+    "score": 37,
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/inklusiva-leipzig-e-v/it-allrounder-mwd-mit-ki-fokus-leipzig-115378"
   },
   {
     "job_id": "59dbcfdc18cf6a",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:45:49.824066+00:00",
+  "generated_at": "2026-12-30T11:01:20.073686+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -35,16 +35,6 @@
       "job_id": "10e9659e319ee5",
       "company": "Credit Wellness, LLC",
       "title": "Inside Sales Contractor",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 53,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "46e00cc241262b",
-      "company": "Constructor",
-      "title": "People Business Partner",
       "status": "skipped",
       "contact_email": "",
       "score": 53,
@@ -182,6 +172,16 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "10f96122c3a336",
+      "company": "Vinteden",
+      "title": "Talent Acquisition Specialist (12 months FTC)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 42,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "f353f035748510",
       "company": "Laminar Projects",
       "title": "Innovative Project Planner (Data Centres / Buildings / High-tech / Infrastructure) - North and South UK (Hybrid)",
@@ -232,9 +232,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "7c9c40c5b2efac",
-      "company": "INKLUSIVA Leipzig e. V.",
-      "title": "IT allrounder (m,w,d) mit KI-Fokus",
+      "job_id": "82cf2595cf6622",
+      "company": "SwissPeak Partners GmbH",
+      "title": "Business Analyst, Client Data and Onboarding",
       "status": "skipped",
       "contact_email": "",
       "score": 37,
@@ -242,9 +242,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "82cf2595cf6622",
-      "company": "SwissPeak Partners GmbH",
-      "title": "Business Analyst, Client Data and Onboarding",
+      "job_id": "7c9c40c5b2efac",
+      "company": "INKLUSIVA Leipzig e. V.",
+      "title": "IT allrounder (m,w,d) mit KI-Fokus",
       "status": "skipped",
       "contact_email": "",
       "score": 37,

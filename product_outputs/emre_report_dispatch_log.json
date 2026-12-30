@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T10:45:49.824417+00:00",
+  "generated_at": "2026-12-30T11:01:20.074009+00:00",
   "report": {
-    "generated_at": "2026-12-30T10:45:49.823786+00:00",
+    "generated_at": "2026-12-30T11:01:20.073430+00:00",
     "candidate": "Emre Coşa",
     "report_sent": false,
     "report_recipient": "cosaemre@gmail.com",
@@ -10,7 +10,7 @@
     "apply_threshold": 55
   },
   "report_meta": {
-    "generated_at": "2026-12-30T10:45:49.140387+00:00",
+    "generated_at": "2026-12-30T11:01:19.505126+00:00",
     "candidate_name": "Emre Coşa",
     "seen_jobs": 33,
     "ready_for_application": 1,
@@ -50,15 +50,6 @@
         "location": "Worldwide",
         "contact_email": "",
         "apply_url": "https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540"
-      },
-      {
-        "company": "Constructor",
-        "title": "People Business Partner",
-        "score": 53,
-        "remote": false,
-        "location": "Remote",
-        "contact_email": "",
-        "apply_url": "https://www.arbeitnow.com/jobs/companies/constructor/people-business-partner-munich-357149"
       },
       {
         "company": "iwoca",
@@ -104,6 +95,15 @@
         "location": "Remote",
         "contact_email": "",
         "apply_url": "https://www.arbeitnow.com/jobs/companies/constructor/sales-overlay-offsite-discovery-global-munich-13569"
+      },
+      {
+        "company": "Nivoda",
+        "title": "Junior Financial Controller",
+        "score": 50,
+        "remote": false,
+        "location": "Remote - European timezone",
+        "contact_email": "",
+        "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608"
       }
     ],
     "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
