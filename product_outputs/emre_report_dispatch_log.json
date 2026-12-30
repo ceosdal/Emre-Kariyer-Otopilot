@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T16:01:31.252151+00:00",
+  "generated_at": "2026-12-30T16:15:56.674704+00:00",
   "report": {
-    "generated_at": "2026-12-30T16:01:31.251402+00:00",
+    "generated_at": "2026-12-30T16:15:56.673634+00:00",
     "candidate": "Emre Coşa",
     "report_sent": false,
     "report_recipient": "cosaemre@gmail.com",
@@ -10,9 +10,9 @@
     "apply_threshold": 55
   },
   "report_meta": {
-    "generated_at": "2026-12-30T16:01:30.761804+00:00",
+    "generated_at": "2026-12-30T16:15:56.018068+00:00",
     "candidate_name": "Emre Coşa",
-    "seen_jobs": 34,
+    "seen_jobs": 32,
     "ready_for_application": 1,
     "top_jobs": [
       {
@@ -79,15 +79,6 @@
         "apply_url": "https://tr.indeed.com/q-yetistirilmek-uzere-personel-l-gebze-is-ilanlari.html"
       },
       {
-        "company": "Synovolt AG",
-        "title": "Elektroingenieur / Systemingenieur",
-        "score": 52,
-        "remote": false,
-        "location": "Thun",
-        "contact_email": "",
-        "apply_url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/elektroingenieur-systemingenieur-thun-372621"
-      },
-      {
         "company": "Constructor",
         "title": "Sales Overlay, Offsite Discovery (Global)",
         "score": 50,
@@ -104,6 +95,15 @@
         "location": "Remote - European timezone",
         "contact_email": "",
         "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608"
+      },
+      {
+        "company": "İŞKUR E-Şube",
+        "title": "İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar)",
+        "score": 48,
+        "remote": false,
+        "location": "İstanbul Anadolu",
+        "contact_email": "",
+        "apply_url": "https://esube.iskur.gov.tr/Istihdam/AcikIsIlanAra.aspx?mid=11258&il=34"
       }
     ],
     "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
