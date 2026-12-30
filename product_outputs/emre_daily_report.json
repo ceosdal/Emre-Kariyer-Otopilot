@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T19:45:52.877485+00:00",
+  "generated_at": "2026-12-30T20:01:18.319130+00:00",
   "candidate_name": "Emre Coşa",
-  "seen_jobs": 36,
+  "seen_jobs": 34,
   "ready_for_application": 1,
   "top_jobs": [
     {
@@ -77,15 +77,6 @@
       "apply_url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/elektroingenieur-systemingenieur-thun-372621"
     },
     {
-      "company": "Oktoberagency",
-      "title": "Email Copywriter | Remote EU",
-      "score": 51,
-      "remote": false,
-      "location": "Amsterdam",
-      "contact_email": "",
-      "apply_url": "https://www.arbeitnow.nl/jobs/companies/oktoberagency/email-copywriter-remote-eu-amsterdam-411282"
-    },
-    {
       "company": "Constructor",
       "title": "Sales Overlay, Offsite Discovery (Global)",
       "score": 50,
@@ -93,6 +84,15 @@
       "location": "Remote",
       "contact_email": "",
       "apply_url": "https://www.arbeitnow.com/jobs/companies/constructor/sales-overlay-offsite-discovery-global-munich-13569"
+    },
+    {
+      "company": "Nivoda",
+      "title": "Junior Financial Controller",
+      "score": 50,
+      "remote": false,
+      "location": "Remote - European timezone",
+      "contact_email": "",
+      "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/nivoda/junior-financial-controller-amsterdam-247608"
     }
   ],
   "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",
