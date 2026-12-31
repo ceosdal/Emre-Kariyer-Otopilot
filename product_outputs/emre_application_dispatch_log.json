@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:01:19.745098+00:00",
+  "generated_at": "2026-12-31T07:15:51.341866+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -118,6 +118,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 48,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "fab0ddc1323ae0",
+      "company": "Oviva",
+      "title": "Eid. anerkannte:r Psychotherapeut:in (a) - Hybrid / Region St. Gallen / Wil (40-100%)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
       "resume_attached": true,
       "apply_threshold": 55
     },
@@ -248,6 +258,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 39,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "22d079216edee8",
+      "company": "Checkout.com",
+      "title": "Legal Operations Specialist",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 38,
       "resume_attached": true,
       "apply_threshold": 55
     },
