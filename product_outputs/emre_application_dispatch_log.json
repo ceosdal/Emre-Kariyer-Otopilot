@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:01:27.219026+00:00",
+  "generated_at": "2026-12-31T13:15:50.754618+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -132,6 +132,16 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "ad8643272a1bc6",
+      "company": "HomeOfficeClub.ch",
+      "title": "Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 47,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "fab0ddc1323ae0",
       "company": "Oviva",
       "title": "Eid. anerkannte:r Psychotherapeut:in (a) - Hybrid / Region St. Gallen / Wil (40-100%)",
@@ -145,6 +155,16 @@
       "job_id": "a310438a4b6025",
       "company": "Tandem Health",
       "title": "Medical Operations - Netherlands",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "93a4c6a416b32d",
+      "company": "Jobgether",
+      "title": "Business & Data Analyst",
       "status": "skipped",
       "contact_email": "",
       "score": 43,
