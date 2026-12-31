@@ -216,14 +216,6 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448"
   },
   {
-    "job_id": "22d079216edee8",
-    "title": "Legal Operations Specialist",
-    "company": "Checkout.com",
-    "bucket": "operations",
-    "score": 38,
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/legal-operations-specialist-london-403590"
-  },
-  {
     "job_id": "82cf2595cf6622",
     "title": "Business Analyst, Client Data and Onboarding",
     "company": "SwissPeak Partners GmbH",
@@ -238,6 +230,14 @@
     "bucket": "office",
     "score": 37,
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/mollie/model-risk-officer-amsterdam-110764"
+  },
+  {
+    "job_id": "da8b0769b829ff",
+    "title": "Payments Optimization Consultant",
+    "company": "Airwallex",
+    "bucket": "operations",
+    "score": 35,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/airwallex/payments-optimization-consultant-london-432976"
   },
   {
     "job_id": "a5b074c5776393",

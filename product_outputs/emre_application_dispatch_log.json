@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:01:17.693959+00:00",
+  "generated_at": "2026-12-31T10:15:52.631672+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -272,16 +272,6 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "22d079216edee8",
-      "company": "Checkout.com",
-      "title": "Legal Operations Specialist",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 38,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
       "job_id": "82cf2595cf6622",
       "company": "SwissPeak Partners GmbH",
       "title": "Business Analyst, Client Data and Onboarding",
@@ -298,6 +288,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 37,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "da8b0769b829ff",
+      "company": "Airwallex",
+      "title": "Payments Optimization Consultant",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 35,
       "resume_attached": true,
       "apply_threshold": 55
     },
