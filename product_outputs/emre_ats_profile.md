@@ -60,6 +60,12 @@
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
+## Research Scientist, Causal Inference — Relay
+- Fit: Strong fit for Research Scientist, Causal Inference because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
+- Matched signals: None
+- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
+- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
 ## İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar) — İŞKUR E-Şube
 - Fit: Strong fit for İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar) because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
@@ -162,8 +168,8 @@
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
-## Business Analyst, Client Data and Onboarding — SwissPeak Partners GmbH
-- Fit: Strong fit for Business Analyst, Client Data and Onboarding because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
+## Legal Operations Specialist — Checkout.com
+- Fit: Strong fit for Legal Operations Specialist because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
@@ -194,6 +200,12 @@
 
 ## Mitarbeiter:in Kundendienst & Administration 60-100% (DE/FR) — Homie AG
 - Fit: Strong fit for Mitarbeiter:in Kundendienst & Administration 60-100% (DE/FR) because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
+- Matched signals: None
+- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
+- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Data Protection & Quality Management Officer — orcristtechnologies
+- Fit: Strong fit for Data Protection & Quality Management Officer because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.

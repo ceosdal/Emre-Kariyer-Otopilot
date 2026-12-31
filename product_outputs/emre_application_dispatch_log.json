@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:45:52.126340+00:00",
+  "generated_at": "2026-12-31T11:01:20.555624+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -98,6 +98,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 50,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "c5149b3209aac9",
+      "company": "Relay",
+      "title": "Research Scientist, Causal Inference",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 49,
       "resume_attached": true,
       "apply_threshold": 55
     },
@@ -272,12 +282,12 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "82cf2595cf6622",
-      "company": "SwissPeak Partners GmbH",
-      "title": "Business Analyst, Client Data and Onboarding",
+      "job_id": "22d079216edee8",
+      "company": "Checkout.com",
+      "title": "Legal Operations Specialist",
       "status": "skipped",
       "contact_email": "",
-      "score": 37,
+      "score": 38,
       "resume_attached": true,
       "apply_threshold": 55
     },
@@ -325,6 +335,16 @@
       "job_id": "4ee9a37593cb98",
       "company": "Homie AG",
       "title": "Mitarbeiter:in Kundendienst & Administration 60-100% (DE/FR)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 34,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "48214ad57ce7c1",
+      "company": "orcristtechnologies",
+      "title": "Data Protection & Quality Management Officer",
       "status": "skipped",
       "contact_email": "",
       "score": 34,
