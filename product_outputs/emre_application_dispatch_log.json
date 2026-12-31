@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:01:34.327933+00:00",
+  "generated_at": "2026-12-31T01:15:51.464795+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -105,6 +105,16 @@
       "job_id": "2f3a6591f62e49",
       "company": "İŞKUR E-Şube",
       "title": "İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 48,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "2dd1889e7e8f48",
+      "company": "JustPlay GmbH",
+      "title": "Founders Associate - Initiative Application (all genders)",
       "status": "skipped",
       "contact_email": "",
       "score": 48,
