@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:45:55.252575+00:00",
+  "generated_at": "2026-12-31T20:01:37.528285+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -165,6 +165,16 @@
       "job_id": "a310438a4b6025",
       "company": "Tandem Health",
       "title": "Medical Operations - Netherlands",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "04793c159905d3",
+      "company": "Tebi",
+      "title": "Support Specialist",
       "status": "skipped",
       "contact_email": "",
       "score": 43,
@@ -438,16 +448,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 31,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "4409ba60e86096",
-      "company": "LessonUp",
-      "title": "Werkstudent Office & Event Management (8-12 uur pw)",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 30,
       "resume_attached": true,
       "apply_threshold": 55
     }
