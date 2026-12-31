@@ -552,6 +552,29 @@ Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta 
 Best,
 Emre Coşa
 
+## Junior Credit Analyst - German Speaking — iwoca
+Hello iwoca team,
+
+I am excited to apply for Junior Credit Analyst - German Speaking. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+---
+
+Hello iwoca team,
+
+I am applying for Junior Credit Analyst - German Speaking because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+
+I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
 ## Product Owner Werkplek & Support — Univé
 Hello Univé team,
 
@@ -713,6 +736,29 @@ Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta 
 Best,
 Emre Coşa
 
+## Product Support Consultant (x/f/m) — Doctolib
+Hello Doctolib team,
+
+I am excited to apply for Product Support Consultant (x/f/m). I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+---
+
+Hello Doctolib team,
+
+I am applying for Product Support Consultant (x/f/m) because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+
+I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
 ## Model Risk Officer — Mollie
 Hello Mollie team,
 
@@ -728,6 +774,29 @@ Emre Coşa
 Hello Mollie team,
 
 I am applying for Model Risk Officer because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+
+I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+## Neuroscientist — Netholabs
+Hello Netholabs team,
+
+I am excited to apply for Neuroscientist. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+---
+
+Hello Netholabs team,
+
+I am applying for Neuroscientist because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
 
 I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
 
@@ -935,6 +1004,29 @@ Emre Coşa
 Hello Lio team,
 
 I am applying for SAP Ariba Expert – AI Procurement Integration (all genders) because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+
+I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+## Werkstudent Office & Event Management (8-12 uur pw) — LessonUp
+Hello LessonUp team,
+
+I am excited to apply for Werkstudent Office & Event Management (8-12 uur pw). I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+---
+
+Hello LessonUp team,
+
+I am applying for Werkstudent Office & Event Management (8-12 uur pw) because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
 
 I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
 

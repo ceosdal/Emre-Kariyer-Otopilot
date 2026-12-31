@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:01:15.201013+00:00",
+  "generated_at": "2026-12-31T19:15:49.784006+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -242,6 +242,16 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "e48ebd01ba8bed",
+      "company": "iwoca",
+      "title": "Junior Credit Analyst - German Speaking",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 41,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "92ac53809af826",
       "company": "Univé",
       "title": "Product Owner Werkplek & Support",
@@ -312,12 +322,32 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "7b3759c65c0685",
+      "company": "Doctolib",
+      "title": "Product Support Consultant (x/f/m)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 37,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "59dbcfdc18cf6a",
       "company": "Mollie",
       "title": "Model Risk Officer",
       "status": "skipped",
       "contact_email": "",
       "score": 37,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "fdfe60189e4a35",
+      "company": "Netholabs",
+      "title": "Neuroscientist",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 36,
       "resume_attached": true,
       "apply_threshold": 55
     },
@@ -408,6 +438,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 31,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "4409ba60e86096",
+      "company": "LessonUp",
+      "title": "Werkstudent Office & Event Management (8-12 uur pw)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 30,
       "resume_attached": true,
       "apply_threshold": 55
     }

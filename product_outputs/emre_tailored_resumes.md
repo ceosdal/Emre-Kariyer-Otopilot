@@ -1,4 +1,4 @@
-# Emre Coşa - İlana Özel ATS Özgeçmişleri (41 Adet)
+# Emre Coşa - İlana Özel ATS Özgeçmişleri (45 Adet)
 
 ---
 **Başvuru Linki:** https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html
@@ -842,6 +842,41 @@ Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, W
 
 
 ---
+**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/iwoca/junior-credit-analyst-german-speaking-london-176507
+
+# Emre Coşa
+**Junior Credit Analyst - German Speaking Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+iwoca bünyesindeki Junior Credit Analyst - German Speaking pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş Sağlığı ve Güvenliği, Junior, Credit, Analyst, German, Speaking
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Norse Shipyard - Teknik Personel (Teknik saha desteği, ekip koordinasyonu ve bakım süreçleri)
+- Sak Denizcilik - Teknik Personel (Teknik uygulama, arıza tespiti ve iş güvenliği)
+- KARACA - Montaj Personeli (Montaj ve donanım kurulumunda dikkat ve hassasiyet)
+
+## Diğer Deneyimler
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
 **Başvuru Linki:** https://www.arbeitnow.nl/jobs/companies/unive/product-owner-werkplek-support-zwolle-297654
 
 # Emre Coşa
@@ -1087,6 +1122,41 @@ Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, W
 
 
 ---
+**Başvuru Linki:** https://www.arbeitnow.com/jobs/companies/doctolib/product-support-consultant-berlin-15480
+
+# Emre Coşa
+**Product Support Consultant (x/f/m) Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Doctolib bünyesindeki Product Support Consultant (x/f/m) pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş Sağlığı ve Güvenliği, Product, Support, Consultant, x/f/m
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Norse Shipyard - Teknik Personel (Teknik saha desteği, ekip koordinasyonu ve bakım süreçleri)
+- Sak Denizcilik - Teknik Personel (Teknik uygulama, arıza tespiti ve iş güvenliği)
+- KARACA - Montaj Personeli (Montaj ve donanım kurulumunda dikkat ve hassasiyet)
+
+## Diğer Deneyimler
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
 **Başvuru Linki:** https://www.arbeitnow.nl/jobs/companies/mollie/model-risk-officer-amsterdam-110764
 
 # Emre Coşa
@@ -1113,6 +1183,41 @@ MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takib
 - Dürümle - Mutfak Personeli
 - KFC - Mutfak Personeli
 - Norse Shipyard - Teknik Personel
+- Seltas Shipyard - Tersane İşçisi
+- Sak Denizcilik - Teknik Personel
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
+**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/netholabs/neuroscientist-brighton-133886
+
+# Emre Coşa
+**Neuroscientist Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Netholabs bünyesindeki Neuroscientist pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Neuroscientist
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Protokol, zaman yönetimi, rota planlama ve gizlilik)
+- KARACA - Montaj Personeli (Operasyonel düzen, ekip koordinasyonu ve iş takibi)
+- Norse Shipyard - Teknik Personel (Saha operasyonlarında disiplin ve raporlama)
+
+## Diğer Deneyimler
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
 - Seltas Shipyard - Tersane İşçisi
 - Sak Denizcilik - Teknik Personel
 
@@ -1434,6 +1539,42 @@ Rota ve Zaman Planlama, Sevkiyat Takibi, Depo / Malzeme Düzeni, Ekip Koordinasy
 - KFC - Mutfak Personeli
 - Norse Shipyard - Teknik Personel
 - Seltas Shipyard - Tersane İşçisi
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
+**Başvuru Linki:** https://www.arbeitnow.nl/jobs/companies/lessonup/werkstudent-office-event-management-8-12-uur-pw-den-haag-384700
+
+# Emre Coşa
+**Werkstudent Office & Event Management (8-12 uur pw) Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+LessonUp bünyesindeki Werkstudent Office & Event Management (8-12 uur pw) pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takibi, Zaman Yönetimi, Werkstudent, Office, Event, Management, 8-12
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Kurumsal temsil, gizlilik disiplini ve düzenli iletişim)
+- KARACA - Montaj Personeli (Süreç takibi, kayıt ve iş düzeni)
+- Microsoft Office (Excel, Word, PowerPoint, Outlook) ile günlük operasyon ve dokümantasyon desteği
+
+## Diğer Deneyimler
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Norse Shipyard - Teknik Personel
+- Seltas Shipyard - Tersane İşçisi
+- Sak Denizcilik - Teknik Personel
 
 ## Eğitim & Belgeler
 - İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)

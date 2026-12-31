@@ -336,6 +336,20 @@
 - **Work Style**: I do best in roles with clear routines, dependable management, and a respectful team environment.
 - **Why Me**: I bring a practical mindset, operational discipline, and a willingness to take responsibility and learn quickly.
 
+## Junior Credit Analyst - German Speaking — iwoca
+- **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
+- **Why This Role**: I am applying for Junior Credit Analyst - German Speaking at iwoca because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
+- **Why This Company**: iwoca feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
+- **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
+- **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
+- **License**: I hold a B sınıfı driving license and I am comfortable with safe and punctual travel responsibilities.
+- **Language**: Turkish native; English A2. I communicate clearly in Turkish and I am improving my English.
+- **Strengths**: My strongest points are güvenli sürüş ve zaman yönetimi; kurumsal temsil ve gizlilik disiplini; ekip koordinasyonu. I am reliable, disciplined, and comfortable working with teams.
+- **Communication Note**: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+- **Contact Channels**: Please note that my phone line has a temporary issue; WhatsApp or e-mail is the best way to reach me quickly.
+- **Work Style**: I do best in roles with clear routines, dependable management, and a respectful team environment.
+- **Why Me**: I bring a practical mindset, operational discipline, and a willingness to take responsibility and learn quickly.
+
 ## Product Owner Werkplek & Support — Univé
 - **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
 - **Why This Role**: I am applying for Product Owner Werkplek & Support at Univé because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
@@ -434,10 +448,38 @@
 - **Work Style**: I do best in roles with clear routines, dependable management, and a respectful team environment.
 - **Why Me**: I bring a practical mindset, operational discipline, and a willingness to take responsibility and learn quickly.
 
+## Product Support Consultant (x/f/m) — Doctolib
+- **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
+- **Why This Role**: I am applying for Product Support Consultant (x/f/m) at Doctolib because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
+- **Why This Company**: Doctolib feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
+- **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
+- **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
+- **License**: I hold a B sınıfı driving license and I am comfortable with safe and punctual travel responsibilities.
+- **Language**: Turkish native; English A2. I communicate clearly in Turkish and I am improving my English.
+- **Strengths**: My strongest points are güvenli sürüş ve zaman yönetimi; kurumsal temsil ve gizlilik disiplini; ekip koordinasyonu. I am reliable, disciplined, and comfortable working with teams.
+- **Communication Note**: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+- **Contact Channels**: Please note that my phone line has a temporary issue; WhatsApp or e-mail is the best way to reach me quickly.
+- **Work Style**: I do best in roles with clear routines, dependable management, and a respectful team environment.
+- **Why Me**: I bring a practical mindset, operational discipline, and a willingness to take responsibility and learn quickly.
+
 ## Model Risk Officer — Mollie
 - **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
 - **Why This Role**: I am applying for Model Risk Officer at Mollie because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
 - **Why This Company**: Mollie feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
+- **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
+- **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
+- **License**: I hold a B sınıfı driving license and I am comfortable with safe and punctual travel responsibilities.
+- **Language**: Turkish native; English A2. I communicate clearly in Turkish and I am improving my English.
+- **Strengths**: My strongest points are güvenli sürüş ve zaman yönetimi; kurumsal temsil ve gizlilik disiplini; ekip koordinasyonu. I am reliable, disciplined, and comfortable working with teams.
+- **Communication Note**: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+- **Contact Channels**: Please note that my phone line has a temporary issue; WhatsApp or e-mail is the best way to reach me quickly.
+- **Work Style**: I do best in roles with clear routines, dependable management, and a respectful team environment.
+- **Why Me**: I bring a practical mindset, operational discipline, and a willingness to take responsibility and learn quickly.
+
+## Neuroscientist — Netholabs
+- **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
+- **Why This Role**: I am applying for Neuroscientist at Netholabs because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
+- **Why This Company**: Netholabs feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
 - **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
 - **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
 - **License**: I hold a B sınıfı driving license and I am comfortable with safe and punctual travel responsibilities.
@@ -564,6 +606,20 @@
 - **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
 - **Why This Role**: I am applying for SAP Ariba Expert – AI Procurement Integration (all genders) at Lio because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
 - **Why This Company**: Lio feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
+- **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
+- **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
+- **License**: I hold a B sınıfı driving license and I am comfortable with safe and punctual travel responsibilities.
+- **Language**: Turkish native; English A2. I communicate clearly in Turkish and I am improving my English.
+- **Strengths**: My strongest points are güvenli sürüş ve zaman yönetimi; kurumsal temsil ve gizlilik disiplini; ekip koordinasyonu. I am reliable, disciplined, and comfortable working with teams.
+- **Communication Note**: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+- **Contact Channels**: Please note that my phone line has a temporary issue; WhatsApp or e-mail is the best way to reach me quickly.
+- **Work Style**: I do best in roles with clear routines, dependable management, and a respectful team environment.
+- **Why Me**: I bring a practical mindset, operational discipline, and a willingness to take responsibility and learn quickly.
+
+## Werkstudent Office & Event Management (8-12 uur pw) — LessonUp
+- **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
+- **Why This Role**: I am applying for Werkstudent Office & Event Management (8-12 uur pw) at LessonUp because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
+- **Why This Company**: LessonUp feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
 - **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
 - **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
 - **License**: I hold a B sınıfı driving license and I am comfortable with safe and punctual travel responsibilities.

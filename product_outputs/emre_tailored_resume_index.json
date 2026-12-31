@@ -192,6 +192,14 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/laminar-projects/innovative-project-planner-data-centres-buildings-high-tech-infrastructure-north-and-south-uk-hybrid-london-219105"
   },
   {
+    "job_id": "e48ebd01ba8bed",
+    "title": "Junior Credit Analyst - German Speaking",
+    "company": "iwoca",
+    "bucket": "technical",
+    "score": 41,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/junior-credit-analyst-german-speaking-london-176507"
+  },
+  {
     "job_id": "92ac53809af826",
     "title": "Product Owner Werkplek & Support",
     "company": "Univé",
@@ -248,12 +256,28 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/checkoutcom/legal-operations-specialist-london-403590"
   },
   {
+    "job_id": "7b3759c65c0685",
+    "title": "Product Support Consultant (x/f/m)",
+    "company": "Doctolib",
+    "bucket": "technical",
+    "score": 37,
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/doctolib/product-support-consultant-berlin-15480"
+  },
+  {
     "job_id": "59dbcfdc18cf6a",
     "title": "Model Risk Officer",
     "company": "Mollie",
     "bucket": "office",
     "score": 37,
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/mollie/model-risk-officer-amsterdam-110764"
+  },
+  {
+    "job_id": "fdfe60189e4a35",
+    "title": "Neuroscientist",
+    "company": "Netholabs",
+    "bucket": "operations",
+    "score": 36,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/netholabs/neuroscientist-brighton-133886"
   },
   {
     "job_id": "da8b0769b829ff",
@@ -326,5 +350,13 @@
     "bucket": "logistics",
     "score": 31,
     "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/sap-ariba-expert-ai-procurement-integration-all-genders-munich-339774"
+  },
+  {
+    "job_id": "4409ba60e86096",
+    "title": "Werkstudent Office & Event Management (8-12 uur pw)",
+    "company": "LessonUp",
+    "bucket": "office",
+    "score": 30,
+    "apply_url": "https://www.arbeitnow.nl/jobs/companies/lessonup/werkstudent-office-event-management-8-12-uur-pw-den-haag-384700"
   }
 ]
