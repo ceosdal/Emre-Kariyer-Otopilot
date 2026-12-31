@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:46:09.925405+00:00",
+  "generated_at": "2026-12-31T14:01:13.629524+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -155,16 +155,6 @@
       "job_id": "a310438a4b6025",
       "company": "Tandem Health",
       "title": "Medical Operations - Netherlands",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 43,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "93a4c6a416b32d",
-      "company": "Jobgether",
-      "title": "Business & Data Analyst",
       "status": "skipped",
       "contact_email": "",
       "score": 43,
