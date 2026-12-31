@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:45:55.101221+00:00",
+  "generated_at": "2026-12-31T05:01:18.749810+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -208,6 +208,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 40,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "7fae37eed761ae",
+      "company": "LUMIBIRD",
+      "title": "Technicien Support Informatique H/F",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 39,
       "resume_attached": true,
       "apply_threshold": 55
     },

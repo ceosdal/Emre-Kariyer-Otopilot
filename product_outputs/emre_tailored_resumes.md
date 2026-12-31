@@ -1,4 +1,4 @@
-# Emre Coşa - İlana Özel ATS Özgeçmişleri (33 Adet)
+# Emre Coşa - İlana Özel ATS Özgeçmişleri (34 Adet)
 
 ---
 **Başvuru Linki:** https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html
@@ -713,6 +713,41 @@ Univé bünyesindeki Product Owner Werkplek & Support pozisyonu için uyarlanmı
 
 ## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
 Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş Sağlığı ve Güvenliği, Product, Owner, Werkplek, Support
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Norse Shipyard - Teknik Personel (Teknik saha desteği, ekip koordinasyonu ve bakım süreçleri)
+- Sak Denizcilik - Teknik Personel (Teknik uygulama, arıza tespiti ve iş güvenliği)
+- KARACA - Montaj Personeli (Montaj ve donanım kurulumunda dikkat ve hassasiyet)
+
+## Diğer Deneyimler
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
+**Başvuru Linki:** https://www.arbeitnow.fr/jobs/companies/lumibird/technicien-support-informatique-h-f-lannion-169218
+
+# Emre Coşa
+**Technicien Support Informatique H/F Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+LUMIBIRD bünyesindeki Technicien Support Informatique H/F pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş Sağlığı ve Güvenliği, Technicien, Support, Informatique, H/F
 
 ## İlgili Deneyim ve Güçlü Yönler
 - Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
