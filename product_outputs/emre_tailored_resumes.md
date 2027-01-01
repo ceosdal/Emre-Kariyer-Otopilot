@@ -1,4 +1,4 @@
-# Emre Coşa - İlana Özel ATS Özgeçmişleri (46 Adet)
+# Emre Coşa - İlana Özel ATS Özgeçmişleri (48 Adet)
 
 ---
 **Başvuru Linki:** https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html
@@ -624,6 +624,41 @@ Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, W
 - KFC - Mutfak Personeli
 - Seltas Shipyard - Tersane İşçisi
 - Sak Denizcilik - Teknik Personel
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
+**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/healthtech-1/support-specialist-london-120844
+
+# Emre Coşa
+**Support Specialist Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Healthtech 1 bünyesindeki Support Specialist pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş Sağlığı ve Güvenliği, Support, Specialist
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Norse Shipyard - Teknik Personel (Teknik saha desteği, ekip koordinasyonu ve bakım süreçleri)
+- Sak Denizcilik - Teknik Personel (Teknik uygulama, arıza tespiti ve iş güvenliği)
+- KARACA - Montaj Personeli (Montaj ve donanım kurulumunda dikkat ve hassasiyet)
+
+## Diğer Deneyimler
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
 
 ## Eğitim & Belgeler
 - İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
@@ -1523,6 +1558,41 @@ Sensmore bünyesindeki Robotics Operator - Working Student (20hrs / week) pozisy
 
 ## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
 Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Robotics, Operator, Working, Student, 20hrs
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Protokol, zaman yönetimi, rota planlama ve gizlilik)
+- KARACA - Montaj Personeli (Operasyonel düzen, ekip koordinasyonu ve iş takibi)
+- Norse Shipyard - Teknik Personel (Saha operasyonlarında disiplin ve raporlama)
+
+## Diğer Deneyimler
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
+- Sak Denizcilik - Teknik Personel
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
+**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/netholabs/hardware-technician-preclinical-research-london-brighton-329865
+
+# Emre Coşa
+**Hardware Technician - Preclinical Research Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Netholabs bünyesindeki Hardware Technician - Preclinical Research pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Hardware, Technician, Preclinical, Research
 
 ## İlgili Deneyim ve Güçlü Yönler
 - Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır

@@ -144,6 +144,14 @@
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/oviva/remote-eid-anerkannter-psychotherapeutin-a-hybrid-region-st-gallen-wil-40-100-177559"
   },
   {
+    "job_id": "67af52c0b04aaf",
+    "title": "Support Specialist",
+    "company": "Healthtech 1",
+    "bucket": "technical",
+    "score": 43,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/healthtech-1/support-specialist-london-120844"
+  },
+  {
     "job_id": "93a4c6a416b32d",
     "title": "Business & Data Analyst",
     "company": "Jobgether",
@@ -350,6 +358,14 @@
     "bucket": "operations",
     "score": 34,
     "apply_url": "https://www.arbeitnow.com/jobs/companies/sensmore/robotics-operator-working-student-20hrs-week-berlin-339784"
+  },
+  {
+    "job_id": "ccfa2f0f98c7ef",
+    "title": "Hardware Technician - Preclinical Research",
+    "company": "Netholabs",
+    "bucket": "operations",
+    "score": 31,
+    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/netholabs/hardware-technician-preclinical-research-london-brighton-329865"
   },
   {
     "job_id": "8fdc609f124cae",
