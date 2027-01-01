@@ -1,7 +1,8 @@
 {
-  "last_run": "2027-01-01T01:01:10.577962+00:00",
+  "last_run": "2027-01-01T01:15:46.789238+00:00",
   "recent_job_ids": [
     "0e2c92f40d05ef",
+    "c727144bcba6c9",
     "80fc556b99e944",
     "2d493002a4938d",
     "10e9659e319ee5",
@@ -19,11 +20,11 @@
     "fab0ddc1323ae0",
     "04793c159905d3",
     "ffb26e271c6924",
-    "a9dac5a05e6e39",
-    "af52663d595790"
+    "a9dac5a05e6e39"
   ],
   "recent_companies": [
     "Indeed Türkiye",
+    "Seccl",
     "ShyftOff",
     "Medienberatung Blome",
     "Credit Wellness, LLC",
@@ -31,7 +32,6 @@
     "iwoca",
     "The Config Team",
     "Indeed Türkiye",
-    "Synovolt AG",
-    "Constructor"
+    "Synovolt AG"
   ]
 }

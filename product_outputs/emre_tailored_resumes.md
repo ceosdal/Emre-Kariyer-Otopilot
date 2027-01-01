@@ -36,6 +36,41 @@ Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, W
 
 
 ---
+**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/seccl/junior-it-support-analyst-edinburgh-380454
+
+# Emre Coşa
+**Junior IT support analyst Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Seccl bünyesindeki Junior IT support analyst pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş Sağlığı ve Güvenliği, Junior, support, analyst
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Norse Shipyard - Teknik Personel (Teknik saha desteği, ekip koordinasyonu ve bakım süreçleri)
+- Sak Denizcilik - Teknik Personel (Teknik uygulama, arıza tespiti ve iş güvenliği)
+- KARACA - Montaj Personeli (Montaj ve donanım kurulumunda dikkat ve hassasiyet)
+
+## Diğer Deneyimler
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
 **Başvuru Linki:** https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171
 
 # Emre Coşa
@@ -834,41 +869,6 @@ Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, W
 - KFC - Mutfak Personeli
 - Seltas Shipyard - Tersane İşçisi
 - Sak Denizcilik - Teknik Personel
-
-## Eğitim & Belgeler
-- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- B sınıfı
-- Dil: Turkish native; English A2
-
-
----
-**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/iwoca/junior-credit-analyst-german-speaking-london-176507
-
-# Emre Coşa
-**Junior Credit Analyst - German Speaking Adayı** | Pendik / İstanbul
-E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
-> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
-## Profesyonel Özet
-iwoca bünyesindeki Junior Credit Analyst - German Speaking pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
-
-## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
-Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş Sağlığı ve Güvenliği, Junior, Credit, Analyst, German, Speaking
-
-## İlgili Deneyim ve Güçlü Yönler
-- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
-- Dil: Turkish native; English A2
-- Ehliyet: B sınıfı
-- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- Norse Shipyard - Teknik Personel (Teknik saha desteği, ekip koordinasyonu ve bakım süreçleri)
-- Sak Denizcilik - Teknik Personel (Teknik uygulama, arıza tespiti ve iş güvenliği)
-- KARACA - Montaj Personeli (Montaj ve donanım kurulumunda dikkat ve hassasiyet)
-
-## Diğer Deneyimler
-- Milli Savunma Bakanlığı - Koruma / Makam Şoförü
-- Dürümle - Mutfak Personeli
-- KFC - Mutfak Personeli
-- Seltas Shipyard - Tersane İşçisi
 
 ## Eğitim & Belgeler
 - İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:01:11.145142+00:00",
+  "generated_at": "2027-01-01T01:15:47.455012+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -8,6 +8,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 81,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "c727144bcba6c9",
+      "company": "Seccl",
+      "title": "Junior IT support analyst",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 64,
       "resume_attached": true,
       "apply_threshold": 55
     },
@@ -238,16 +248,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 42,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "e48ebd01ba8bed",
-      "company": "iwoca",
-      "title": "Junior Credit Analyst - German Speaking",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 41,
       "resume_attached": true,
       "apply_threshold": 55
     },

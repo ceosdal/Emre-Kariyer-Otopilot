@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T01:01:11.145452+00:00",
+  "generated_at": "2027-01-01T01:15:47.455487+00:00",
   "report": {
-    "generated_at": "2027-01-01T01:01:11.144911+00:00",
+    "generated_at": "2027-01-01T01:15:47.454673+00:00",
     "candidate": "Emre Coşa",
     "report_sent": false,
     "report_recipient": "cosaemre@gmail.com",
@@ -10,7 +10,7 @@
     "apply_threshold": 55
   },
   "report_meta": {
-    "generated_at": "2027-01-01T01:01:10.577946+00:00",
+    "generated_at": "2027-01-01T01:15:46.789216+00:00",
     "candidate_name": "Emre Coşa",
     "seen_jobs": 44,
     "ready_for_application": 1,
@@ -23,6 +23,15 @@
         "location": "Pendik / İstanbul",
         "contact_email": "",
         "apply_url": "https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html"
+      },
+      {
+        "company": "Seccl",
+        "title": "Junior IT support analyst",
+        "score": 64,
+        "remote": false,
+        "location": "Edinburgh",
+        "contact_email": "",
+        "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/seccl/junior-it-support-analyst-edinburgh-380454"
       },
       {
         "company": "ShyftOff",
@@ -95,15 +104,6 @@
         "location": "Thun",
         "contact_email": "",
         "apply_url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/elektroingenieur-systemingenieur-thun-372621"
-      },
-      {
-        "company": "Constructor",
-        "title": "Sales Overlay, Offsite Discovery (Global)",
-        "score": 50,
-        "remote": false,
-        "location": "Remote",
-        "contact_email": "",
-        "apply_url": "https://www.arbeitnow.com/jobs/companies/constructor/sales-overlay-offsite-discovery-global-munich-13569"
       }
     ],
     "communication_note": "Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.",

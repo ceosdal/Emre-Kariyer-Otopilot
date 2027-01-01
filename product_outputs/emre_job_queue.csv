@@ -1,5 +1,6 @@
 job_id,company,title,score,status,remote,location,contact_email,apply_url,salary_expectation
 0e2c92f40d05ef,Indeed Türkiye,Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları,81,queued_for_application,False,Pendik / İstanbul,,https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html,45000 TRY
+c727144bcba6c9,Seccl,Junior IT support analyst,64,queued_for_review,False,Edinburgh,,https://www.arbeitnow.co.uk/jobs/companies/seccl/junior-it-support-analyst-edinburgh-380454,45000 TRY
 80fc556b99e944,ShyftOff,Customer Service Representative,61,queued_for_review,True,USA,,https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171,45000 TRY
 2d493002a4938d,Medienberatung Blome,Social Media Marketing,54,queued_for_review,True,Berlin,,https://www.arbeitnow.com/jobs/companies/medienberatung-blome/social-media-marketing-berlin-111734,45000 TRY
 10e9659e319ee5,"Credit Wellness, LLC",Inside Sales Contractor,53,queued_for_review,True,Worldwide,,https://remotive.com/remote-jobs/sales/inside-sales-contractor-2086540,45000 TRY
@@ -23,7 +24,6 @@ ca17f6a9c37157,Legal 500,Enterprise AI Product Owner,43,queued_for_review,False,
 10f96122c3a336,Vinteden,Talent Acquisition Specialist (12 months FTC),42,queued_for_review,False,Amsterdam,,https://www.arbeitnow.nl/jobs/companies/vinteden/talent-acquisition-specialist-12-months-ftc-amsterdam-146321,45000 TRY
 9a7301607b3222,Hargreaves Lansdown,Data Management Analyst,42,queued_for_review,False,Bristol,,https://www.arbeitnow.co.uk/jobs/companies/hargreaves-lansdown/data-management-analyst-bristol-292700,45000 TRY
 f353f035748510,Laminar Projects,Innovative Project Planner (Data Centres / Buildings / High-tech / Infrastructure) - North and South UK (Hybrid),42,queued_for_review,False,London,,https://www.arbeitnow.co.uk/jobs/companies/laminar-projects/innovative-project-planner-data-centres-buildings-high-tech-infrastructure-north-and-south-uk-hybrid-london-219105,45000 TRY
-e48ebd01ba8bed,iwoca,Junior Credit Analyst - German Speaking,41,queued_for_review,False,London,,https://www.arbeitnow.co.uk/jobs/companies/iwoca/junior-credit-analyst-german-speaking-london-176507,45000 TRY
 92ac53809af826,Univé,Product Owner Werkplek & Support,40,queued_for_review,False,"Zwolle, Overijssel, Nederland",,https://www.arbeitnow.nl/jobs/companies/unive/product-owner-werkplek-support-zwolle-297654,45000 TRY
 cf5c8e38afbce7,OTO TECHNOLOGY,Technicien (ne) Support IT - Anglais,39,queued_for_review,False,Levallois-Perret,,https://www.arbeitnow.fr/jobs/companies/oto-technology/technicien-ne-support-it-anglais-levallois-perret-436849,45000 TRY
 7fae37eed761ae,LUMIBIRD,Technicien Support Informatique H/F,39,queued_for_review,False,Lannion,,https://www.arbeitnow.fr/jobs/companies/lumibird/technicien-support-informatique-h-f-lannion-169218,45000 TRY

@@ -1,6 +1,6 @@
 # Emre Daily Career Report
 
-- Generated: 2027-01-01T01:01:10.577946+00:00
+- Generated: 2027-01-01T01:15:46.789216+00:00
 - Candidate: Emre Coşa
 - Jobs seen: 44
 - Ready for application: 1
@@ -8,6 +8,7 @@
 
 ## Top Matches
 - Indeed Türkiye — Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları | Score: 81 | Remote: False | Location: Pendik / İstanbul
+- Seccl — Junior IT support analyst | Score: 64 | Remote: False | Location: Edinburgh
 - ShyftOff — Customer Service Representative | Score: 61 | Remote: True | Location: USA
 - Medienberatung Blome — Social Media Marketing | Score: 54 | Remote: True | Location: Berlin
 - Credit Wellness, LLC — Inside Sales Contractor | Score: 53 | Remote: True | Location: Worldwide
@@ -16,4 +17,3 @@
 - The Config Team — Join our trusted contractor network | Score: 53 | Remote: True | Location: Remote job
 - Indeed Türkiye — Gebze Yetiştirilmek Üzere Personel İlanları | Score: 52 | Remote: False | Location: Gebze / Kocaeli
 - Synovolt AG — Elektroingenieur / Systemingenieur | Score: 52 | Remote: False | Location: Thun
-- Constructor — Sales Overlay, Offsite Discovery (Global) | Score: 50 | Remote: False | Location: Remote
