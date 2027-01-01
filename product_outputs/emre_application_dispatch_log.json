@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:46:10.548341+00:00",
+  "generated_at": "2027-01-01T02:01:18.605490+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -248,6 +248,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 42,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "e48ebd01ba8bed",
+      "company": "iwoca",
+      "title": "Junior Credit Analyst - German Speaking",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 41,
       "resume_attached": true,
       "apply_threshold": 55
     },
