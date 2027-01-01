@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:45:49.101436+00:00",
+  "generated_at": "2027-01-01T05:01:17.132290+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -165,16 +165,6 @@
       "job_id": "fab0ddc1323ae0",
       "company": "Oviva",
       "title": "Eid. anerkannte:r Psychotherapeut:in (a) - Hybrid / Region St. Gallen / Wil (40-100%)",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 43,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "67af52c0b04aaf",
-      "company": "Healthtech 1",
-      "title": "Support Specialist",
       "status": "skipped",
       "contact_email": "",
       "score": 43,

@@ -1,8 +1,8 @@
 # Emre Daily Career Report
 
-- Generated: 2027-01-01T04:45:48.383693+00:00
+- Generated: 2027-01-01T05:01:16.561462+00:00
 - Candidate: Emre Coşa
-- Jobs seen: 46
+- Jobs seen: 45
 - Ready for application: 1
 - Communication note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
