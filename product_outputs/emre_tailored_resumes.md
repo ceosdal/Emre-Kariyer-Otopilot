@@ -1,4 +1,4 @@
-# Emre Coşa - İlana Özel ATS Özgeçmişleri (45 Adet)
+# Emre Coşa - İlana Özel ATS Özgeçmişleri (47 Adet)
 
 ---
 **Başvuru Linki:** https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html
@@ -1255,6 +1255,76 @@ MS Excel, MS Word, MS PowerPoint, Outlook, Veri Girişi, Evrak ve Doküman Takib
 - Norse Shipyard - Teknik Personel
 - Seltas Shipyard - Tersane İşçisi
 - Sak Denizcilik - Teknik Personel
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
+**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/quantexa/technology-account-partner-public-sector-uk-london-267629
+
+# Emre Coşa
+**Technology Account Partner - Public Sector - UK Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Quantexa bünyesindeki Technology Account Partner - Public Sector - UK pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Technology, Account, Partner, Public, Sector
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Protokol, zaman yönetimi, rota planlama ve gizlilik)
+- KARACA - Montaj Personeli (Operasyonel düzen, ekip koordinasyonu ve iş takibi)
+- Norse Shipyard - Teknik Personel (Saha operasyonlarında disiplin ve raporlama)
+
+## Diğer Deneyimler
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
+- Sak Denizcilik - Teknik Personel
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
+**Başvuru Linki:** https://www.arbeitnow.co.uk/jobs/companies/deliveroo/warehouse-supervisor-randall-road-london-353103
+
+# Emre Coşa
+**Warehouse Supervisor - Randall Road Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Deliveroo bünyesindeki Warehouse Supervisor - Randall Road pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Rota ve Zaman Planlama, Sevkiyat Takibi, Depo / Malzeme Düzeni, Ekip Koordinasyonu, B Sınıfı Ehliyet, Warehouse, Supervisor, Randall, Road
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Rota optimizasyonu, zamanlama ve güvenli sevkiyat)
+- KARACA - Montaj Personeli (Malzeme düzeni, envanter ve süreç takibi)
+- Sak Denizcilik - Teknik Personel (Saha koordinasyonu ve operasyonel destek)
+
+## Diğer Deneyimler
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Norse Shipyard - Teknik Personel
+- Seltas Shipyard - Tersane İşçisi
 
 ## Eğitim & Belgeler
 - İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)

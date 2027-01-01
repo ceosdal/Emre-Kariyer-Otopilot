@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:01:10.013309+00:00",
+  "generated_at": "2027-01-01T13:15:57.880253+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -358,6 +358,26 @@
       "status": "skipped",
       "contact_email": "",
       "score": 37,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "8d6f2fb78cdda4",
+      "company": "Quantexa",
+      "title": "Technology Account Partner - Public Sector - UK",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 36,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "219344f0e12c4d",
+      "company": "Deliveroo",
+      "title": "Warehouse Supervisor - Randall Road",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 36,
       "resume_attached": true,
       "apply_threshold": 55
     },
