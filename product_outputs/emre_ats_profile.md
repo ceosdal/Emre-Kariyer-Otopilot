@@ -90,6 +90,12 @@
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
+## Selbstständiger Finanzberater — DeinFinanzexperte24.de
+- Fit: Strong fit for Selbstständiger Finanzberater because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
+- Matched signals: None
+- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
+- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
 ## Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in — HomeOfficeClub.ch
 - Fit: Strong fit for Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None

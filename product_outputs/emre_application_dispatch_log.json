@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:01:25.282985+00:00",
+  "generated_at": "2027-01-01T12:14:00.764211+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -148,6 +148,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 48,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "79064a7e709f2f",
+      "company": "DeinFinanzexperte24.de",
+      "title": "Selbstständiger Finanzberater",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 47,
       "resume_attached": true,
       "apply_threshold": 55
     },
