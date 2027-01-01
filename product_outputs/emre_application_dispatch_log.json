@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:01:15.842491+00:00",
+  "generated_at": "2027-01-01T04:31:06.240821+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -172,6 +172,16 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "67af52c0b04aaf",
+      "company": "Healthtech 1",
+      "title": "Support Specialist",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "04793c159905d3",
       "company": "Tebi",
       "title": "Support Specialist",
@@ -318,6 +328,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 39,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "54aef1c9005d02",
+      "company": "Heidi",
+      "title": "GTM (DACH)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 37,
       "resume_attached": true,
       "apply_threshold": 55
     },
