@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:46:01.621785+00:00",
+  "generated_at": "2027-01-01T04:01:15.842491+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -318,16 +318,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 39,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "22d079216edee8",
-      "company": "Checkout.com",
-      "title": "Legal Operations Specialist",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 38,
       "resume_attached": true,
       "apply_threshold": 55
     },
