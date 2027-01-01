@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:45:47.075206+00:00",
+  "generated_at": "2027-01-01T08:01:15.300649+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -165,6 +165,16 @@
       "job_id": "fab0ddc1323ae0",
       "company": "Oviva",
       "title": "Eid. anerkannte:r Psychotherapeut:in (a) - Hybrid / Region St. Gallen / Wil (40-100%)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "93a4c6a416b32d",
+      "company": "Jobgether",
+      "title": "Business & Data Analyst",
       "status": "skipped",
       "contact_email": "",
       "score": 43,
@@ -358,16 +368,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 36,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "da8b0769b829ff",
-      "company": "Airwallex",
-      "title": "Payments Optimization Consultant",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 35,
       "resume_attached": true,
       "apply_threshold": 55
     },
