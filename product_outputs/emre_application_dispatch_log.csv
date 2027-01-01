@@ -1,49 +1,49 @@
 job_id,company,title,score,contact_email,status,auto_apply,dry_run,sent,generated_at,resume_attached,apply_threshold
-0e2c92f40d05ef,Indeed Türkiye,Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları,81,,skipped,True,False,False,2027-01-01T20:45:49.067697+00:00,True,55
-c727144bcba6c9,Seccl,Junior IT support analyst,64,,skipped,True,False,False,2027-01-01T20:45:49.067715+00:00,True,55
-80fc556b99e944,ShyftOff,Customer Service Representative,61,,skipped,True,False,False,2027-01-01T20:45:49.067722+00:00,True,55
-2d493002a4938d,Medienberatung Blome,Social Media Marketing,54,,skipped,True,False,False,2027-01-01T20:45:49.067727+00:00,True,55
-10e9659e319ee5,"Credit Wellness, LLC",Inside Sales Contractor,53,,skipped,True,False,False,2027-01-01T20:45:49.067731+00:00,True,55
-46e00cc241262b,Constructor,People Business Partner,53,,skipped,True,False,False,2027-01-01T20:45:49.067735+00:00,True,55
-7fb69f1bfb0b62,iwoca,Data Scientist - Credit Risk Modelling,53,,skipped,True,False,False,2027-01-01T20:45:49.067739+00:00,True,55
-e065ade4a7e3fd,The Config Team,Join our trusted contractor network,53,,skipped,True,False,False,2027-01-01T20:45:49.067744+00:00,True,55
-4f4bb16249ff9a,Indeed Türkiye,Gebze Yetiştirilmek Üzere Personel İlanları,52,,skipped,True,False,False,2027-01-01T20:45:49.067753+00:00,True,55
-0e54ab2974107b,Synovolt AG,Elektroingenieur / Systemingenieur,52,,skipped,True,False,False,2027-01-01T20:45:49.067763+00:00,True,55
-44effb43d89aec,Constructor,"Sales Overlay, Offsite Discovery (Global)",50,,skipped,True,False,False,2027-01-01T20:45:49.067767+00:00,True,55
-212945c7f88014,Nivoda,Junior Financial Controller,50,,skipped,True,False,False,2027-01-01T20:45:49.067771+00:00,True,55
-c5149b3209aac9,Relay,"Research Scientist, Causal Inference",49,,skipped,True,False,False,2027-01-01T20:45:49.067774+00:00,True,55
-2f3a6591f62e49,İŞKUR E-Şube,İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar),48,,skipped,True,False,False,2027-01-01T20:45:49.067779+00:00,True,55
-2dd1889e7e8f48,JustPlay GmbH,Founders Associate - Initiative Application (all genders),48,,skipped,True,False,False,2027-01-01T20:45:49.067784+00:00,True,55
-79064a7e709f2f,DeinFinanzexperte24.de,Selbstständiger Finanzberater,47,,skipped,True,False,False,2027-01-01T20:45:49.067859+00:00,True,55
-ad8643272a1bc6,HomeOfficeClub.ch,Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in,47,,skipped,True,False,False,2027-01-01T20:45:49.067869+00:00,True,55
-fab0ddc1323ae0,Oviva,Eid. anerkannte:r Psychotherapeut:in (a) - Hybrid / Region St. Gallen / Wil (40-100%),43,,skipped,True,False,False,2027-01-01T20:45:49.067876+00:00,True,55
-67af52c0b04aaf,Healthtech 1,Support Specialist,43,,skipped,True,False,False,2027-01-01T20:45:49.067882+00:00,True,55
-93a4c6a416b32d,Jobgether,Business & Data Analyst,43,,skipped,True,False,False,2027-01-01T20:45:49.067886+00:00,True,55
-04793c159905d3,Tebi,Support Specialist,43,,skipped,True,False,False,2027-01-01T20:45:49.067890+00:00,True,55
-ffb26e271c6924,Avepoint,Data Analyst,43,,skipped,True,False,False,2027-01-01T20:45:49.067893+00:00,True,55
-a9dac5a05e6e39,Checkatrade,Trade Support Associate,43,,skipped,True,False,False,2027-01-01T20:45:49.067896+00:00,True,55
-af52663d595790,Legal 500,Enterprise AI Product Owner,43,,skipped,True,False,False,2027-01-01T20:45:49.067900+00:00,True,55
-ca17f6a9c37157,Legal 500,Enterprise AI Product Owner,43,,skipped,True,False,False,2027-01-01T20:45:49.067904+00:00,True,55
-9a7301607b3222,Hargreaves Lansdown,Data Management Analyst,42,,skipped,True,False,False,2027-01-01T20:45:49.067910+00:00,True,55
-f353f035748510,Laminar Projects,Innovative Project Planner (Data Centres / Buildings / High-tech / Infrastructure) - North and South UK (Hybrid),42,,skipped,True,False,False,2027-01-01T20:45:49.067915+00:00,True,55
-92ac53809af826,Univé,Product Owner Werkplek & Support,40,,skipped,True,False,False,2027-01-01T20:45:49.067918+00:00,True,55
-cf5c8e38afbce7,OTO TECHNOLOGY,Technicien (ne) Support IT - Anglais,39,,skipped,True,False,False,2027-01-01T20:45:49.067925+00:00,True,55
-7fae37eed761ae,LUMIBIRD,Technicien Support Informatique H/F,39,,skipped,True,False,False,2027-01-01T20:45:49.067947+00:00,True,55
-7f0a4659eb8b03,Xdesign,"Learning / Instructional Designer, AI Enablement",39,,skipped,True,False,False,2027-01-01T20:45:49.067950+00:00,True,55
-7b27eaca7a2f85,The Exploration Company,Non-Destructive Testing Technician – Level 2,39,,skipped,True,False,False,2027-01-01T20:45:49.067955+00:00,True,55
-3c15a5f4018dba,Modal,GTM Associate,39,,skipped,True,False,False,2027-01-01T20:45:49.067959+00:00,True,55
-54aef1c9005d02,Heidi,GTM (DACH),37,,skipped,True,False,False,2027-01-01T20:45:49.067963+00:00,True,55
-7b3759c65c0685,Doctolib,Product Support Consultant (x/f/m),37,,skipped,True,False,False,2027-01-01T20:45:49.067966+00:00,True,55
-59dbcfdc18cf6a,Mollie,Model Risk Officer,37,,skipped,True,False,False,2027-01-01T20:45:49.067972+00:00,True,55
-8d6f2fb78cdda4,Quantexa,Technology Account Partner - Public Sector - UK,36,,skipped,True,False,False,2027-01-01T20:45:49.067976+00:00,True,55
-219344f0e12c4d,Deliveroo,Warehouse Supervisor - Randall Road,36,,skipped,True,False,False,2027-01-01T20:45:49.067980+00:00,True,55
-fdfe60189e4a35,Netholabs,Neuroscientist,36,,skipped,True,False,False,2027-01-01T20:45:49.067985+00:00,True,55
-a5b074c5776393,Nomios,Ingénieur Réseaux Sécurité support L2/L3 Palo Alto,35,,skipped,True,False,False,2027-01-01T20:45:49.067989+00:00,True,55
-504e3d5a877744,Lio,Growth Strategist,35,,skipped,True,False,False,2027-01-01T20:45:49.067993+00:00,True,55
-4ee9a37593cb98,Homie AG,Mitarbeiter:in Kundendienst & Administration 60-100% (DE/FR),34,,skipped,True,False,False,2027-01-01T20:45:49.067997+00:00,True,55
-48214ad57ce7c1,orcristtechnologies,Data Protection & Quality Management Officer,34,,skipped,True,False,False,2027-01-01T20:45:49.068001+00:00,True,55
-3a421f392e9670,Dataleap,"Founders Associate, Growth (Munich Office)",34,,skipped,True,False,False,2027-01-01T20:45:49.068004+00:00,True,55
-33071af2677e61,Sensmore,Robotics Operator - Working Student (20hrs / week),34,,skipped,True,False,False,2027-01-01T20:45:49.068008+00:00,True,55
-ccfa2f0f98c7ef,Netholabs,Hardware Technician - Preclinical Research,31,,skipped,True,False,False,2027-01-01T20:45:49.068011+00:00,True,55
-8fdc609f124cae,Univé,Privacy & AI Officer,31,,skipped,True,False,False,2027-01-01T20:45:49.068016+00:00,True,55
-9117e4d032a386,Lio,SAP Ariba Expert – AI Procurement Integration (all genders),31,,skipped,True,False,False,2027-01-01T20:45:49.068021+00:00,True,55
+0e2c92f40d05ef,Indeed Türkiye,Pendik Yetiştirilmek Üzere Lojistik ve Operasyon İlanları,81,,skipped,True,False,False,2027-01-01T21:01:13.008416+00:00,True,55
+c727144bcba6c9,Seccl,Junior IT support analyst,64,,skipped,True,False,False,2027-01-01T21:01:13.008433+00:00,True,55
+80fc556b99e944,ShyftOff,Customer Service Representative,61,,skipped,True,False,False,2027-01-01T21:01:13.008440+00:00,True,55
+2d493002a4938d,Medienberatung Blome,Social Media Marketing,54,,skipped,True,False,False,2027-01-01T21:01:13.008445+00:00,True,55
+10e9659e319ee5,"Credit Wellness, LLC",Inside Sales Contractor,53,,skipped,True,False,False,2027-01-01T21:01:13.008449+00:00,True,55
+46e00cc241262b,Constructor,People Business Partner,53,,skipped,True,False,False,2027-01-01T21:01:13.008453+00:00,True,55
+7fb69f1bfb0b62,iwoca,Data Scientist - Credit Risk Modelling,53,,skipped,True,False,False,2027-01-01T21:01:13.008457+00:00,True,55
+e065ade4a7e3fd,The Config Team,Join our trusted contractor network,53,,skipped,True,False,False,2027-01-01T21:01:13.008461+00:00,True,55
+4f4bb16249ff9a,Indeed Türkiye,Gebze Yetiştirilmek Üzere Personel İlanları,52,,skipped,True,False,False,2027-01-01T21:01:13.008469+00:00,True,55
+0e54ab2974107b,Synovolt AG,Elektroingenieur / Systemingenieur,52,,skipped,True,False,False,2027-01-01T21:01:13.008474+00:00,True,55
+44effb43d89aec,Constructor,"Sales Overlay, Offsite Discovery (Global)",50,,skipped,True,False,False,2027-01-01T21:01:13.008483+00:00,True,55
+212945c7f88014,Nivoda,Junior Financial Controller,50,,skipped,True,False,False,2027-01-01T21:01:13.008487+00:00,True,55
+c5149b3209aac9,Relay,"Research Scientist, Causal Inference",49,,skipped,True,False,False,2027-01-01T21:01:13.008490+00:00,True,55
+2f3a6591f62e49,İŞKUR E-Şube,İstanbul Anadolu Lojistik ve Operasyon (Resmi İlanlar),48,,skipped,True,False,False,2027-01-01T21:01:13.008495+00:00,True,55
+2dd1889e7e8f48,JustPlay GmbH,Founders Associate - Initiative Application (all genders),48,,skipped,True,False,False,2027-01-01T21:01:13.008499+00:00,True,55
+79064a7e709f2f,DeinFinanzexperte24.de,Selbstständiger Finanzberater,47,,skipped,True,False,False,2027-01-01T21:01:13.008568+00:00,True,55
+ad8643272a1bc6,HomeOfficeClub.ch,Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in,47,,skipped,True,False,False,2027-01-01T21:01:13.008577+00:00,True,55
+fab0ddc1323ae0,Oviva,Eid. anerkannte:r Psychotherapeut:in (a) - Hybrid / Region St. Gallen / Wil (40-100%),43,,skipped,True,False,False,2027-01-01T21:01:13.008584+00:00,True,55
+67af52c0b04aaf,Healthtech 1,Support Specialist,43,,skipped,True,False,False,2027-01-01T21:01:13.008590+00:00,True,55
+93a4c6a416b32d,Jobgether,Business & Data Analyst,43,,skipped,True,False,False,2027-01-01T21:01:13.008594+00:00,True,55
+04793c159905d3,Tebi,Support Specialist,43,,skipped,True,False,False,2027-01-01T21:01:13.008597+00:00,True,55
+ffb26e271c6924,Avepoint,Data Analyst,43,,skipped,True,False,False,2027-01-01T21:01:13.008600+00:00,True,55
+a9dac5a05e6e39,Checkatrade,Trade Support Associate,43,,skipped,True,False,False,2027-01-01T21:01:13.008604+00:00,True,55
+af52663d595790,Legal 500,Enterprise AI Product Owner,43,,skipped,True,False,False,2027-01-01T21:01:13.008607+00:00,True,55
+ca17f6a9c37157,Legal 500,Enterprise AI Product Owner,43,,skipped,True,False,False,2027-01-01T21:01:13.008611+00:00,True,55
+9a7301607b3222,Hargreaves Lansdown,Data Management Analyst,42,,skipped,True,False,False,2027-01-01T21:01:13.008616+00:00,True,55
+f353f035748510,Laminar Projects,Innovative Project Planner (Data Centres / Buildings / High-tech / Infrastructure) - North and South UK (Hybrid),42,,skipped,True,False,False,2027-01-01T21:01:13.008623+00:00,True,55
+92ac53809af826,Univé,Product Owner Werkplek & Support,40,,skipped,True,False,False,2027-01-01T21:01:13.008627+00:00,True,55
+cf5c8e38afbce7,OTO TECHNOLOGY,Technicien (ne) Support IT - Anglais,39,,skipped,True,False,False,2027-01-01T21:01:13.008633+00:00,True,55
+7fae37eed761ae,LUMIBIRD,Technicien Support Informatique H/F,39,,skipped,True,False,False,2027-01-01T21:01:13.008636+00:00,True,55
+7f0a4659eb8b03,Xdesign,"Learning / Instructional Designer, AI Enablement",39,,skipped,True,False,False,2027-01-01T21:01:13.008640+00:00,True,55
+7b27eaca7a2f85,The Exploration Company,Non-Destructive Testing Technician – Level 2,39,,skipped,True,False,False,2027-01-01T21:01:13.008644+00:00,True,55
+3c15a5f4018dba,Modal,GTM Associate,39,,skipped,True,False,False,2027-01-01T21:01:13.008648+00:00,True,55
+54aef1c9005d02,Heidi,GTM (DACH),37,,skipped,True,False,False,2027-01-01T21:01:13.008651+00:00,True,55
+7b3759c65c0685,Doctolib,Product Support Consultant (x/f/m),37,,skipped,True,False,False,2027-01-01T21:01:13.008655+00:00,True,55
+59dbcfdc18cf6a,Mollie,Model Risk Officer,37,,skipped,True,False,False,2027-01-01T21:01:13.008660+00:00,True,55
+8d6f2fb78cdda4,Quantexa,Technology Account Partner - Public Sector - UK,36,,skipped,True,False,False,2027-01-01T21:01:13.008663+00:00,True,55
+219344f0e12c4d,Deliveroo,Warehouse Supervisor - Randall Road,36,,skipped,True,False,False,2027-01-01T21:01:13.008667+00:00,True,55
+fdfe60189e4a35,Netholabs,Neuroscientist,36,,skipped,True,False,False,2027-01-01T21:01:13.008672+00:00,True,55
+a5b074c5776393,Nomios,Ingénieur Réseaux Sécurité support L2/L3 Palo Alto,35,,skipped,True,False,False,2027-01-01T21:01:13.008676+00:00,True,55
+504e3d5a877744,Lio,Growth Strategist,35,,skipped,True,False,False,2027-01-01T21:01:13.008680+00:00,True,55
+4ee9a37593cb98,Homie AG,Mitarbeiter:in Kundendienst & Administration 60-100% (DE/FR),34,,skipped,True,False,False,2027-01-01T21:01:13.008684+00:00,True,55
+48214ad57ce7c1,orcristtechnologies,Data Protection & Quality Management Officer,34,,skipped,True,False,False,2027-01-01T21:01:13.008687+00:00,True,55
+3a421f392e9670,Dataleap,"Founders Associate, Growth (Munich Office)",34,,skipped,True,False,False,2027-01-01T21:01:13.008691+00:00,True,55
+33071af2677e61,Sensmore,Robotics Operator - Working Student (20hrs / week),34,,skipped,True,False,False,2027-01-01T21:01:13.008694+00:00,True,55
+ccfa2f0f98c7ef,Netholabs,Hardware Technician - Preclinical Research,31,,skipped,True,False,False,2027-01-01T21:01:13.008700+00:00,True,55
+8fdc609f124cae,Univé,Privacy & AI Officer,31,,skipped,True,False,False,2027-01-01T21:01:13.008703+00:00,True,55
+9117e4d032a386,Lio,SAP Ariba Expert – AI Procurement Integration (all genders),31,,skipped,True,False,False,2027-01-01T21:01:13.008708+00:00,True,55
