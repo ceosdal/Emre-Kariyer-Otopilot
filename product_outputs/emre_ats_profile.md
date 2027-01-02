@@ -78,12 +78,6 @@
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
-## Customer Success Associate — Aphex
-- Fit: Strong fit for Customer Success Associate because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
-- Matched signals: None
-- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
-- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
 ## CRM Specialist | Dutch-speaking | gn | Remote — Oktoberagency
 - Fit: Strong fit for CRM Specialist | Dutch-speaking | gn | Remote because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None

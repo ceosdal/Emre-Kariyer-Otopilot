@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:45:46.640841+00:00",
+  "generated_at": "2027-01-02T14:01:17.166109+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -128,16 +128,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 50,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "9a7582b5e6b3a2",
-      "company": "Aphex",
-      "title": "Customer Success Associate",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 49,
       "resume_attached": true,
       "apply_threshold": 55
     },
