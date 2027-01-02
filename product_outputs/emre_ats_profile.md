@@ -78,6 +78,12 @@
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
+## CRM Specialist | Dutch-speaking | gn | Remote — Oktoberagency
+- Fit: Strong fit for CRM Specialist | Dutch-speaking | gn | Remote because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
+- Matched signals: None
+- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
+- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
 ## Research Scientist, Causal Inference — Relay
 - Fit: Strong fit for Research Scientist, Causal Inference because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
@@ -216,12 +222,6 @@
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
-## Value Consultant — Workerbase
-- Fit: Strong fit for Value Consultant because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
-- Matched signals: None
-- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
-- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
 ## GTM (DACH) — Heidi
 - Fit: Strong fit for GTM (DACH) because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
@@ -236,6 +236,12 @@
 
 ## Model Risk Officer — Mollie
 - Fit: Strong fit for Model Risk Officer because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
+- Matched signals: None
+- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
+- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Technology Account Partner - Public Sector - UK — Quantexa
+- Fit: Strong fit for Technology Account Partner - Public Sector - UK because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.

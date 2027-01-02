@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:45:44.788459+00:00",
+  "generated_at": "2027-01-02T08:01:09.950651+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -128,6 +128,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 50,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "351d3dd25cbf3d",
+      "company": "Oktoberagency",
+      "title": "CRM Specialist | Dutch-speaking | gn | Remote",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 49,
       "resume_attached": true,
       "apply_threshold": 55
     },
@@ -362,16 +372,6 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "2c1dadf0f9cb74",
-      "company": "Workerbase",
-      "title": "Value Consultant",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 38,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
       "job_id": "54aef1c9005d02",
       "company": "Heidi",
       "title": "GTM (DACH)",
@@ -398,6 +398,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 37,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "8d6f2fb78cdda4",
+      "company": "Quantexa",
+      "title": "Technology Account Partner - Public Sector - UK",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 36,
       "resume_attached": true,
       "apply_threshold": 55
     },
