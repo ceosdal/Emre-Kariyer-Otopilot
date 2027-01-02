@@ -1,4 +1,4 @@
-# Emre Coşa - İlana Özel ATS Özgeçmişleri (52 Adet)
+# Emre Coşa - İlana Özel ATS Özgeçmişleri (54 Adet)
 
 ---
 **Başvuru Linki:** https://tr.indeed.com/q-yeti%C5%9Ftirilmek-%C3%9Czere-lojistik-l-34903-pendik-is-ilanlari.html
@@ -667,6 +667,41 @@ Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, W
 
 
 ---
+**Başvuru Linki:** https://www.arbeitnow.nl/jobs/companies/oktoberagency/finance-specialist-20-24h-scale-up-agency-remote-nl-or-amsterdam-11017
+
+# Emre Coşa
+**Finance Specialist (20–24h) | Scale-up Agency | Remote (NL) or Amsterdam Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Oktoberagency bünyesindeki Finance Specialist (20–24h) | Scale-up Agency | Remote (NL) or Amsterdam pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Finance, Specialist, 24h, Scale-up, Agency
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Protokol, zaman yönetimi, rota planlama ve gizlilik)
+- KARACA - Montaj Personeli (Operasyonel düzen, ekip koordinasyonu ve iş takibi)
+- Norse Shipyard - Teknik Personel (Saha operasyonlarında disiplin ve raporlama)
+
+## Diğer Deneyimler
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
+- Sak Denizcilik - Teknik Personel
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
 **Başvuru Linki:** https://www.arbeitnow.nl/jobs/companies/oktoberagency/email-copywriter-dutch-speaking-remote-eu-amsterdam-248198
 
 # Emre Coşa
@@ -749,6 +784,41 @@ Oviva bünyesindeki Eid. anerkannte:r Psychotherapeut:in (a) - Hybrid / Region S
 
 ## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
 Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Eid, anerkannte, Psychotherapeut, Hybrid, Region
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü (Protokol, zaman yönetimi, rota planlama ve gizlilik)
+- KARACA - Montaj Personeli (Operasyonel düzen, ekip koordinasyonu ve iş takibi)
+- Norse Shipyard - Teknik Personel (Saha operasyonlarında disiplin ve raporlama)
+
+## Diğer Deneyimler
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
+- Sak Denizcilik - Teknik Personel
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
+**Başvuru Linki:** https://www.arbeitnow.nl/jobs/companies/oktoberagency/finance-specialist-20-24h-scale-up-agency-remote-eu-amsterdam-289067
+
+# Emre Coşa
+**Finance Specialist (20–24h) | Scale-up Agency | Remote EU Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Oktoberagency bünyesindeki Finance Specialist (20–24h) | Scale-up Agency | Remote EU pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, Word, Outlook), Kurumsal Temsil, Prosedür Uyumu, Finance, Specialist, 24h, Scale-up, Agency
 
 ## İlgili Deneyim ve Güçlü Yönler
 - Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır

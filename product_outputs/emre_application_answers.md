@@ -266,6 +266,20 @@
 - **Work Style**: I do best in roles with clear routines, dependable management, and a respectful team environment.
 - **Why Me**: I bring a practical mindset, operational discipline, and a willingness to take responsibility and learn quickly.
 
+## Finance Specialist (20–24h) | Scale-up Agency | Remote (NL) or Amsterdam — Oktoberagency
+- **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
+- **Why This Role**: I am applying for Finance Specialist (20–24h) | Scale-up Agency | Remote (NL) or Amsterdam at Oktoberagency because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
+- **Why This Company**: Oktoberagency feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
+- **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
+- **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
+- **License**: I hold a B sınıfı driving license and I am comfortable with safe and punctual travel responsibilities.
+- **Language**: Turkish native; English A2. I communicate clearly in Turkish and I am improving my English.
+- **Strengths**: My strongest points are güvenli sürüş ve zaman yönetimi; kurumsal temsil ve gizlilik disiplini; ekip koordinasyonu. I am reliable, disciplined, and comfortable working with teams.
+- **Communication Note**: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+- **Contact Channels**: Please note that my phone line has a temporary issue; WhatsApp or e-mail is the best way to reach me quickly.
+- **Work Style**: I do best in roles with clear routines, dependable management, and a respectful team environment.
+- **Why Me**: I bring a practical mindset, operational discipline, and a willingness to take responsibility and learn quickly.
+
 ## Email Copywriter | Dutch-speaking | Remote EU — Oktoberagency
 - **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
 - **Why This Role**: I am applying for Email Copywriter | Dutch-speaking | Remote EU at Oktoberagency because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
@@ -298,6 +312,20 @@
 - **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
 - **Why This Role**: I am applying for Eid. anerkannte:r Psychotherapeut:in (a) - Hybrid / Region St. Gallen / Wil (40-100%) at Oviva because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
 - **Why This Company**: Oviva feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
+- **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
+- **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
+- **License**: I hold a B sınıfı driving license and I am comfortable with safe and punctual travel responsibilities.
+- **Language**: Turkish native; English A2. I communicate clearly in Turkish and I am improving my English.
+- **Strengths**: My strongest points are güvenli sürüş ve zaman yönetimi; kurumsal temsil ve gizlilik disiplini; ekip koordinasyonu. I am reliable, disciplined, and comfortable working with teams.
+- **Communication Note**: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+- **Contact Channels**: Please note that my phone line has a temporary issue; WhatsApp or e-mail is the best way to reach me quickly.
+- **Work Style**: I do best in roles with clear routines, dependable management, and a respectful team environment.
+- **Why Me**: I bring a practical mindset, operational discipline, and a willingness to take responsibility and learn quickly.
+
+## Finance Specialist (20–24h) | Scale-up Agency | Remote EU — Oktoberagency
+- **Introduce Yourself**: I am Emre Coşa. I have experience in corporate operations, driving, assembly, and technical support, and I like stable environments where I can be dependable and useful.
+- **Why This Role**: I am applying for Finance Specialist (20–24h) | Scale-up Agency | Remote EU at Oktoberagency because it fits the type of work I do best: practical operations, clear communication, and steady execution. I work well in hybrid environments and I bring strengths such as güvenli sürüş ve zaman yönetimi, kurumsal temsil ve gizlilik disiplini, ekip koordinasyonu.
+- **Why This Company**: Oktoberagency feels like a good fit because I prefer organized teams, clear expectations, and respectful working culture.
 - **Why Remote**: I am open to remote or hybrid roles when the work is structured and communication is clear, but I also value nearby office or operational roles in Pendik and surrounding areas.
 - **Salary Expectation**: My salary expectation is around 45000 TRY, depending on the scope and the overall package.
 - **License**: I hold a B sınıfı driving license and I am comfortable with safe and punctual travel responsibilities.

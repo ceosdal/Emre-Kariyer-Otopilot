@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:46:06.262256+00:00",
+  "generated_at": "2027-01-02T11:01:07.541083+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -192,6 +192,16 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "43ae3f76736525",
+      "company": "Oktoberagency",
+      "title": "Finance Specialist (20–24h) | Scale-up Agency | Remote (NL) or Amsterdam",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 47,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "85969be6544bf6",
       "company": "Oktoberagency",
       "title": "Email Copywriter | Dutch-speaking | Remote EU",
@@ -215,6 +225,16 @@
       "job_id": "fab0ddc1323ae0",
       "company": "Oviva",
       "title": "Eid. anerkannte:r Psychotherapeut:in (a) - Hybrid / Region St. Gallen / Wil (40-100%)",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 43,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "cff5a3429e8e79",
+      "company": "Oktoberagency",
+      "title": "Finance Specialist (20–24h) | Scale-up Agency | Remote EU",
       "status": "skipped",
       "contact_email": "",
       "score": 43,
