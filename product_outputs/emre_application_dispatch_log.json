@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:01:09.950651+00:00",
+  "generated_at": "2027-01-02T08:15:47.073929+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -205,6 +205,16 @@
       "job_id": "12417f03f059fa",
       "company": "Camunda",
       "title": "Product Builder",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 46,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "23806bd0eeb2c7",
+      "company": "Jobgether",
+      "title": "Asesor de ventas Entel Remarketing / Trabaja desde casa / Descanso fijo Domingos y feriados",
       "status": "skipped",
       "contact_email": "",
       "score": 46,
