@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:01:16.099688+00:00",
+  "generated_at": "2027-01-02T04:16:08.550892+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -332,9 +332,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "54aef1c9005d02",
-      "company": "Heidi",
-      "title": "GTM (DACH)",
+      "job_id": "7b3759c65c0685",
+      "company": "Doctolib",
+      "title": "Product Support Consultant (x/f/m)",
       "status": "skipped",
       "contact_email": "",
       "score": 37,
@@ -342,9 +342,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "7b3759c65c0685",
-      "company": "Doctolib",
-      "title": "Product Support Consultant (x/f/m)",
+      "job_id": "54aef1c9005d02",
+      "company": "Heidi",
+      "title": "GTM (DACH)",
       "status": "skipped",
       "contact_email": "",
       "score": 37,

@@ -264,20 +264,20 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448"
   },
   {
-    "job_id": "54aef1c9005d02",
-    "title": "GTM (DACH)",
-    "company": "Heidi",
-    "bucket": "operations",
-    "score": 37,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/heidi/gtm-dach-berlin-223850"
-  },
-  {
     "job_id": "7b3759c65c0685",
     "title": "Product Support Consultant (x/f/m)",
     "company": "Doctolib",
     "bucket": "technical",
     "score": 37,
     "apply_url": "https://www.arbeitnow.com/jobs/companies/doctolib/product-support-consultant-berlin-15480"
+  },
+  {
+    "job_id": "54aef1c9005d02",
+    "title": "GTM (DACH)",
+    "company": "Heidi",
+    "bucket": "operations",
+    "score": 37,
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/heidi/gtm-dach-berlin-223850"
   },
   {
     "job_id": "59dbcfdc18cf6a",
