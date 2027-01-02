@@ -368,29 +368,6 @@ Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta 
 Best,
 Emre Coşa
 
-## Selbstständiger Finanzberater — DeinFinanzexperte24.de
-Hello DeinFinanzexperte24.de team,
-
-I am excited to apply for Selbstständiger Finanzberater. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
----
-
-Hello DeinFinanzexperte24.de team,
-
-I am applying for Selbstständiger Finanzberater because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
-
-I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
 ## Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in — HomeOfficeClub.ch
 Hello HomeOfficeClub.ch team,
 
@@ -414,6 +391,29 @@ Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta 
 Best,
 Emre Coşa
 
+## Selbstständiger Finanzberater — DeinFinanzexperte24.de
+Hello DeinFinanzexperte24.de team,
+
+I am excited to apply for Selbstständiger Finanzberater. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+---
+
+Hello DeinFinanzexperte24.de team,
+
+I am applying for Selbstständiger Finanzberater because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+
+I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
 ## Email Copywriter | Dutch-speaking | Remote EU — Oktoberagency
 Hello Oktoberagency team,
 
@@ -429,6 +429,29 @@ Emre Coşa
 Hello Oktoberagency team,
 
 I am applying for Email Copywriter | Dutch-speaking | Remote EU because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+
+I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+## Product Builder — Camunda
+Hello Camunda team,
+
+I am excited to apply for Product Builder. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+---
+
+Hello Camunda team,
+
+I am applying for Product Builder because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
 
 I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
 
@@ -805,6 +828,29 @@ Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta 
 Best,
 Emre Coşa
 
+## Value Consultant — Workerbase
+Hello Workerbase team,
+
+I am excited to apply for Value Consultant. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
+---
+
+Hello Workerbase team,
+
+I am applying for Value Consultant because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
+
+I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
+
+Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
+
+Best,
+Emre Coşa
+
 ## GTM (DACH) — Heidi
 Hello Heidi team,
 
@@ -866,29 +912,6 @@ Emre Coşa
 Hello Mollie team,
 
 I am applying for Model Risk Officer because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
-
-I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
-## Technology Account Partner - Public Sector - UK — Quantexa
-Hello Quantexa team,
-
-I am excited to apply for Technology Account Partner - Public Sector - UK. I bring a practical background in corporate operations, driving, assembly, and technical support, and I value stable, well-organized teams.
-
-Please note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin. Merhaba, ben Emre Coşa. Telefon hattımda geçici bir sorun olduğu için WhatsApp veya e-posta üzerinden iletişime geçmenizi rica ederim.
-
-Best,
-Emre Coşa
-
----
-
-Hello Quantexa team,
-
-I am applying for Technology Account Partner - Public Sector - UK because it aligns with the kind of work I do best: being reliable, communicating clearly, and supporting operations with discipline. I have experience in corporate driving, assembly, food service operations, and technical field work.
 
 I am based in Pendik / İstanbul and I prefer roles that are easy to commute to or suitable for remote/hybrid work. My current salary expectation is around 45000 TRY, depending on scope and package.
 

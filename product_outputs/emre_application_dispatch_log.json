@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:01:11.589689+00:00",
+  "generated_at": "2027-01-02T07:15:49.116252+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -162,9 +162,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "79064a7e709f2f",
-      "company": "DeinFinanzexperte24.de",
-      "title": "Selbstständiger Finanzberater",
+      "job_id": "ad8643272a1bc6",
+      "company": "HomeOfficeClub.ch",
+      "title": "Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in",
       "status": "skipped",
       "contact_email": "",
       "score": 47,
@@ -172,9 +172,9 @@
       "apply_threshold": 55
     },
     {
-      "job_id": "ad8643272a1bc6",
-      "company": "HomeOfficeClub.ch",
-      "title": "Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in",
+      "job_id": "79064a7e709f2f",
+      "company": "DeinFinanzexperte24.de",
+      "title": "Selbstständiger Finanzberater",
       "status": "skipped",
       "contact_email": "",
       "score": 47,
@@ -188,6 +188,16 @@
       "status": "skipped",
       "contact_email": "",
       "score": 47,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "12417f03f059fa",
+      "company": "Camunda",
+      "title": "Product Builder",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 46,
       "resume_attached": true,
       "apply_threshold": 55
     },
@@ -352,6 +362,16 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "2c1dadf0f9cb74",
+      "company": "Workerbase",
+      "title": "Value Consultant",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 38,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "54aef1c9005d02",
       "company": "Heidi",
       "title": "GTM (DACH)",
@@ -378,16 +398,6 @@
       "status": "skipped",
       "contact_email": "",
       "score": 37,
-      "resume_attached": true,
-      "apply_threshold": 55
-    },
-    {
-      "job_id": "8d6f2fb78cdda4",
-      "company": "Quantexa",
-      "title": "Technology Account Partner - Public Sector - UK",
-      "status": "skipped",
-      "contact_email": "",
-      "score": 36,
       "resume_attached": true,
       "apply_threshold": 55
     },

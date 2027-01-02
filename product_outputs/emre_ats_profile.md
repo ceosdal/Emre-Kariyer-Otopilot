@@ -96,20 +96,26 @@
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
-## Selbstständiger Finanzberater — DeinFinanzexperte24.de
-- Fit: Strong fit for Selbstständiger Finanzberater because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
-- Matched signals: None
-- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
-- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
 ## Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in — HomeOfficeClub.ch
 - Fit: Strong fit for Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
+## Selbstständiger Finanzberater — DeinFinanzexperte24.de
+- Fit: Strong fit for Selbstständiger Finanzberater because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
+- Matched signals: None
+- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
+- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
 ## Email Copywriter | Dutch-speaking | Remote EU — Oktoberagency
 - Fit: Strong fit for Email Copywriter | Dutch-speaking | Remote EU because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
+- Matched signals: None
+- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
+- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Product Builder — Camunda
+- Fit: Strong fit for Product Builder because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
@@ -210,6 +216,12 @@
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
 
+## Value Consultant — Workerbase
+- Fit: Strong fit for Value Consultant because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
+- Matched signals: None
+- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
+- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
 ## GTM (DACH) — Heidi
 - Fit: Strong fit for GTM (DACH) because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
@@ -224,12 +236,6 @@
 
 ## Model Risk Officer — Mollie
 - Fit: Strong fit for Model Risk Officer because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
-- Matched signals: None
-- Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
-- Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
-## Technology Account Partner - Public Sector - UK — Quantexa
-- Fit: Strong fit for Technology Account Partner - Public Sector - UK because it matches Emre's operational, driving, assembly, technical support and corporate discipline background.
 - Matched signals: None
 - Tailoring notes: Lead with responsibility, punctuality, and team coordination., Highlight Pendik, İstanbul proximity where relevant., Include WhatsApp/e-mail contact note so recruiters can reach out even if the phone line is temporarily limited.
 - Contact note: Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.

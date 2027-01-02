@@ -128,14 +128,6 @@
     "apply_url": "https://www.arbeitnow.com/jobs/companies/justplay-gmbh/founders-associate-initiative-application-all-genders-berlin-456968"
   },
   {
-    "job_id": "79064a7e709f2f",
-    "title": "Selbstständiger Finanzberater",
-    "company": "DeinFinanzexperte24.de",
-    "bucket": "operations",
-    "score": 47,
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/deinfinanzexperte24de/selbststandiger-finanzberater-berlin-496267"
-  },
-  {
     "job_id": "ad8643272a1bc6",
     "title": "Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in",
     "company": "HomeOfficeClub.ch",
@@ -144,12 +136,28 @@
     "apply_url": "https://www.arbeitnow.ch/jobs/companies/homeofficeclubch/remote-job-homeoffice-job-als-social-media-und-promo-mitarbeiter-in-zurich-314260"
   },
   {
+    "job_id": "79064a7e709f2f",
+    "title": "Selbstständiger Finanzberater",
+    "company": "DeinFinanzexperte24.de",
+    "bucket": "operations",
+    "score": 47,
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/deinfinanzexperte24de/selbststandiger-finanzberater-berlin-496267"
+  },
+  {
     "job_id": "85969be6544bf6",
     "title": "Email Copywriter | Dutch-speaking | Remote EU",
     "company": "Oktoberagency",
     "bucket": "operations",
     "score": 47,
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/oktoberagency/email-copywriter-dutch-speaking-remote-eu-amsterdam-248198"
+  },
+  {
+    "job_id": "12417f03f059fa",
+    "title": "Product Builder",
+    "company": "Camunda",
+    "bucket": "operations",
+    "score": 46,
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-product-builder-367497"
   },
   {
     "job_id": "fab0ddc1323ae0",
@@ -280,6 +288,14 @@
     "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/modal/gtm-associate-london-26448"
   },
   {
+    "job_id": "2c1dadf0f9cb74",
+    "title": "Value Consultant",
+    "company": "Workerbase",
+    "bucket": "operations",
+    "score": 38,
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/workerbase/value-consultant-munich-23178"
+  },
+  {
     "job_id": "54aef1c9005d02",
     "title": "GTM (DACH)",
     "company": "Heidi",
@@ -302,14 +318,6 @@
     "bucket": "office",
     "score": 37,
     "apply_url": "https://www.arbeitnow.nl/jobs/companies/mollie/model-risk-officer-amsterdam-110764"
-  },
-  {
-    "job_id": "8d6f2fb78cdda4",
-    "title": "Technology Account Partner - Public Sector - UK",
-    "company": "Quantexa",
-    "bucket": "operations",
-    "score": 36,
-    "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/quantexa/technology-account-partner-public-sector-uk-london-267629"
   },
   {
     "job_id": "219344f0e12c4d",
