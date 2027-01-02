@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:45:47.264028+00:00",
+  "generated_at": "2027-01-02T07:01:11.589689+00:00",
   "applications": [
     {
       "job_id": "0e2c92f40d05ef",
@@ -102,6 +102,16 @@
       "apply_threshold": 55
     },
     {
+      "job_id": "e8861831ea7119",
+      "company": "Oktoberagency",
+      "title": "Email Copywriter | Remote EU",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 51,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
       "job_id": "44effb43d89aec",
       "company": "Constructor",
       "title": "Sales Overlay, Offsite Discovery (Global)",
@@ -165,6 +175,16 @@
       "job_id": "ad8643272a1bc6",
       "company": "HomeOfficeClub.ch",
       "title": "Remote Job / Homeoffice Job als Social Media und Promo Mitarbeiter-/in",
+      "status": "skipped",
+      "contact_email": "",
+      "score": 47,
+      "resume_attached": true,
+      "apply_threshold": 55
+    },
+    {
+      "job_id": "85969be6544bf6",
+      "company": "Oktoberagency",
+      "title": "Email Copywriter | Dutch-speaking | Remote EU",
       "status": "skipped",
       "contact_email": "",
       "score": 47,

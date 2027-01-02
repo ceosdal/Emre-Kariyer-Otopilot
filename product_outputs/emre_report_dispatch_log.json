@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T06:45:47.264547+00:00",
+  "generated_at": "2027-01-02T07:01:11.590294+00:00",
   "report": {
-    "generated_at": "2027-01-02T06:45:47.263600+00:00",
+    "generated_at": "2027-01-02T07:01:11.589177+00:00",
     "candidate": "Emre Coşa",
     "report_sent": false,
     "report_recipient": "cosaemre@gmail.com",
@@ -10,9 +10,9 @@
     "apply_threshold": 55
   },
   "report_meta": {
-    "generated_at": "2027-01-02T06:45:46.494627+00:00",
+    "generated_at": "2027-01-02T07:01:11.028284+00:00",
     "candidate_name": "Emre Coşa",
-    "seen_jobs": 48,
+    "seen_jobs": 50,
     "ready_for_application": 1,
     "top_jobs": [
       {
