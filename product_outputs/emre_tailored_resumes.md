@@ -1157,41 +1157,6 @@ Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, W
 
 
 ---
-**Başvuru Linki:** https://www.arbeitnow.com/jobs/companies/doctolib/product-support-consultant-berlin-15480
-
-# Emre Coşa
-**Product Support Consultant (x/f/m) Adayı** | Pendik / İstanbul
-E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
-> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
-
-## Profesyonel Özet
-Doctolib bünyesindeki Product Support Consultant (x/f/m) pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
-
-## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
-Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş Sağlığı ve Güvenliği, Product, Support, Consultant, x/f/m
-
-## İlgili Deneyim ve Güçlü Yönler
-- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
-- Dil: Turkish native; English A2
-- Ehliyet: B sınıfı
-- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- Norse Shipyard - Teknik Personel (Teknik saha desteği, ekip koordinasyonu ve bakım süreçleri)
-- Sak Denizcilik - Teknik Personel (Teknik uygulama, arıza tespiti ve iş güvenliği)
-- KARACA - Montaj Personeli (Montaj ve donanım kurulumunda dikkat ve hassasiyet)
-
-## Diğer Deneyimler
-- Milli Savunma Bakanlığı - Koruma / Makam Şoförü
-- Dürümle - Mutfak Personeli
-- KFC - Mutfak Personeli
-- Seltas Shipyard - Tersane İşçisi
-
-## Eğitim & Belgeler
-- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
-- B sınıfı
-- Dil: Turkish native; English A2
-
-
----
 **Başvuru Linki:** https://www.arbeitnow.com/jobs/companies/heidi/gtm-dach-berlin-223850
 
 # Emre Coşa
@@ -1219,6 +1184,41 @@ Operasyon Takibi, Planlama ve Koordinasyon, Zaman Yönetimi, MS Office (Excel, W
 - KFC - Mutfak Personeli
 - Seltas Shipyard - Tersane İşçisi
 - Sak Denizcilik - Teknik Personel
+
+## Eğitim & Belgeler
+- İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- B sınıfı
+- Dil: Turkish native; English A2
+
+
+---
+**Başvuru Linki:** https://www.arbeitnow.com/jobs/companies/doctolib/product-support-consultant-berlin-15480
+
+# Emre Coşa
+**Product Support Consultant (x/f/m) Adayı** | Pendik / İstanbul
+E-posta: cosaemre@gmail.com | Telefon/WhatsApp: 0530 073 3558
+> *İletişim Notu:* Telefon hattında geçici sorun var; lütfen WhatsApp veya e-posta üzerinden iletişime geçin.
+
+## Profesyonel Özet
+Doctolib bünyesindeki Product Support Consultant (x/f/m) pozisyonu için uyarlanmış profesyonel özgeçmiş. Kurumsal operasyon, zaman yönetimi, saha disiplini ve ekip koordinasyonu deneyimiyle; düzenli, güvenilir ve prosedür odaklı çalışma disiplini sunar.
+
+## Öne Çıkan Yetkinlikler & ATS Anahtar Kelimeleri
+Teknik Destek, Mekatronik Altyapı, Montaj ve Bakım, Saha Koordinasyonu, İş Sağlığı ve Güvenliği, Product, Support, Consultant, x/f/m
+
+## İlgili Deneyim ve Güçlü Yönler
+- Pendik / İstanbul merkezli, ulaşımı kolay ve aktif çalışmaya hazır
+- Dil: Turkish native; English A2
+- Ehliyet: B sınıfı
+- Eğitim: İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
+- Norse Shipyard - Teknik Personel (Teknik saha desteği, ekip koordinasyonu ve bakım süreçleri)
+- Sak Denizcilik - Teknik Personel (Teknik uygulama, arıza tespiti ve iş güvenliği)
+- KARACA - Montaj Personeli (Montaj ve donanım kurulumunda dikkat ve hassasiyet)
+
+## Diğer Deneyimler
+- Milli Savunma Bakanlığı - Koruma / Makam Şoförü
+- Dürümle - Mutfak Personeli
+- KFC - Mutfak Personeli
+- Seltas Shipyard - Tersane İşçisi
 
 ## Eğitim & Belgeler
 - İstanbul Gedik Üniversitesi - Mekatronik (ara verildi)
